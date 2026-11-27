@@ -1,0 +1,33 @@
+.venv/
+.codex/
+__pycache__/
+*.py[cod]
+*.log
+*.cache
+*.pt
+*.3dm
+*.stl
+
+# Generated datasets and render caches; shared separately in collaboration_data/
+data/demo_v1/
+data/demo_v2/
+data/demo_v3/
+data/demo_v4/
+data/synthetic/
+data/yolo_parts/
+
+# Training runs and redundant predictions are kept locally
+runs/
+final_results/runs/
+final_results/logs/
+final_results/smoke_predictions/
+final_results/smoke_predictions_v2/
+final_results/predictions*/
+final_results/video_predictions*/
+final_results/synthetic_video_input.mp4
+
+# Bundled datasets are distributed outside Git
+collaboration_data/
+collaboration_data/*.zip
+collaboration_data/*.7z
+collaboration_data/*.part*

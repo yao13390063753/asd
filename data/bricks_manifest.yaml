@@ -1,0 +1,414 @@
+source_3dm: D:\WechatFiles\xwechat_files\wxid_f02pwf6wf7hc12_6884\msg\file\2026-11\11.25.3dm
+brep_count: 32
+physical_instance_count: 21
+class_count: 20
+reconstruction: Brep objects overlapping volumetrically on X/Y/Z are merged into one
+  physical brick.
+warning: Spatial grouping is automatic; confirm the corrected preview with the model
+  author before formal training.
+assets:
+- id: 0
+  name: brick_complete_01
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_01.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 1
+  name: brick_complete_02
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_02.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 2
+  name: brick_complete_03
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_03.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 3
+  name: brick_complete_04
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_04.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 4
+  name: brick_complete_05
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_05.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 5
+  name: brick_complete_06
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_06.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 6
+  name: brick_complete_07
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_07.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 7
+  name: brick_complete_08
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_08.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 8
+  name: brick_complete_09
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_09.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 9
+  name: brick_complete_10
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_10.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 10
+  name: brick_complete_11
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_11.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 11
+  name: brick_complete_12
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_12.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 12
+  name: brick_complete_13
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_13.stl
+  unit_scale: 0.001
+  physical_instance_count: 2
+  needs_human_name: true
+- id: 13
+  name: brick_complete_14
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_14.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 14
+  name: brick_complete_15
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_15.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 15
+  name: brick_complete_16
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_16.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 16
+  name: brick_complete_17
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_17.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 17
+  name: brick_complete_18
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_18.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 18
+  name: brick_complete_19
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_19.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+- id: 19
+  name: brick_complete_20
+  path: D:/ASD_BrickRecognition/data/bricks_corrected/brick_complete_20.stl
+  unit_scale: 0.001
+  physical_instance_count: 1
+  needs_human_name: true
+instances:
+- physical_instance_id: 6
+  class_id: 0
+  class_name: brick_complete_01
+  source_object_indices:
+  - 7
+  source_center:
+  - -22.9996
+  - 9.0
+  - 1.0
+  extents:
+  - 0.5992
+  - 0.5996
+  - 3.6
+- physical_instance_id: 9
+  class_id: 1
+  class_name: brick_complete_02
+  source_object_indices:
+  - 11
+  source_center:
+  - -11.99206
+  - 4.0
+  - 1.0
+  extents:
+  - 2.6
+  - 2.59998
+  - 1.6
+- physical_instance_id: 7
+  class_id: 2
+  class_name: brick_complete_03
+  source_object_indices:
+  - 8
+  source_center:
+  - -10.0
+  - 15.88657
+  - 1.0
+  extents:
+  - 2.54569
+  - 2.54569
+  - 1.8
+- physical_instance_id: 19
+  class_id: 3
+  class_name: brick_complete_04
+  source_object_indices:
+  - 27
+  source_center:
+  - -20.0
+  - 4.04542
+  - 1.0
+  extents:
+  - 1.81853
+  - 1.81244
+  - 1.81244
+- physical_instance_id: 17
+  class_id: 4
+  class_name: brick_complete_05
+  source_object_indices:
+  - 23
+  - 24
+  source_center:
+  - 5.48925
+  - 4.0
+  - 1.84616
+  extents:
+  - 3.0215
+  - 1.96753
+  - 3.69232
+- physical_instance_id: 3
+  class_id: 5
+  class_name: brick_complete_06
+  source_object_indices:
+  - 4
+  source_center:
+  - -16.0
+  - 4.0
+  - 1.0
+  extents:
+  - 2.0
+  - 2.0
+  - 2.0
+- physical_instance_id: 2
+  class_id: 6
+  class_name: brick_complete_07
+  source_object_indices:
+  - 3
+  source_center:
+  - 9.00381
+  - 8.96904
+  - -1.85139
+  extents:
+  - 3.19237
+  - 3.0
+  - 2.29721
+- physical_instance_id: 15
+  class_id: 7
+  class_name: brick_complete_08
+  source_object_indices:
+  - 21
+  source_center:
+  - -35.0
+  - 9.0
+  - 1.325
+  extents:
+  - 2.65
+  - 2.65
+  - 2.65
+- physical_instance_id: 20
+  class_id: 8
+  class_name: brick_complete_09
+  source_object_indices:
+  - 28
+  - 29
+  source_center:
+  - -20.0
+  - 1.0
+  - 1.0
+  extents:
+  - 2.65
+  - 2.65
+  - 2.65
+- physical_instance_id: 16
+  class_id: 9
+  class_name: brick_complete_10
+  source_object_indices:
+  - 22
+  - 31
+  source_center:
+  - -16.0
+  - 1.0
+  - 0.99168
+  extents:
+  - 2.65
+  - 2.65
+  - 2.65
+- physical_instance_id: 11
+  class_id: 10
+  class_name: brick_complete_11
+  source_object_indices:
+  - 14
+  - 15
+  source_center:
+  - -8.1353
+  - 9.0
+  - 1.0
+  extents:
+  - 3.21853
+  - 5.0
+  - 3.6
+- physical_instance_id: 14
+  class_id: 11
+  class_name: brick_complete_12
+  source_object_indices:
+  - 19
+  - 20
+  source_center:
+  - -2.84923
+  - 9.86394
+  - 0.5
+  extents:
+  - 5.17203
+  - 3.48376
+  - 5.0
+- physical_instance_id: 1
+  class_id: 12
+  class_name: brick_complete_13
+  source_object_indices:
+  - 2
+  source_center:
+  - 9.0
+  - 9.0
+  - 1.30019
+  extents:
+  - 3.5
+  - 5.0
+  - 3.6
+- physical_instance_id: 4
+  class_id: 12
+  class_name: brick_complete_13
+  source_object_indices:
+  - 5
+  source_center:
+  - -25.17948
+  - 9.0
+  - 1.0
+  extents:
+  - 3.5
+  - 5.0
+  - 3.6
+- physical_instance_id: 5
+  class_id: 13
+  class_name: brick_complete_14
+  source_object_indices:
+  - 6
+  - 30
+  source_center:
+  - -19.99993
+  - 9.15
+  - 1.0
+  extents:
+  - 3.5
+  - 5.0
+  - 3.6
+- physical_instance_id: 18
+  class_id: 14
+  class_name: brick_complete_15
+  source_object_indices:
+  - 25
+  - 26
+  source_center:
+  - -17.99386
+  - 19.0
+  - 1.0
+  extents:
+  - 3.5
+  - 5.0
+  - 3.6
+- physical_instance_id: 0
+  class_id: 15
+  class_name: brick_complete_16
+  source_object_indices:
+  - 0
+  - 1
+  source_center:
+  - -16.0
+  - 9.0
+  - 1.0
+  extents:
+  - 3.5
+  - 5.0
+  - 3.6
+- physical_instance_id: 10
+  class_id: 16
+  class_name: brick_complete_17
+  source_object_indices:
+  - 12
+  - 13
+  source_center:
+  - -12.0
+  - 8.94979
+  - 1.0
+  extents:
+  - 3.5
+  - 5.0
+  - 3.6
+- physical_instance_id: 8
+  class_id: 17
+  class_name: brick_complete_18
+  source_object_indices:
+  - 9
+  - 10
+  source_center:
+  - -10.00794
+  - 20.88636
+  - 1.0
+  extents:
+  - 3.5
+  - 5.0
+  - 3.6
+- physical_instance_id: 13
+  class_id: 18
+  class_name: brick_complete_19
+  source_object_indices:
+  - 17
+  - 18
+  source_center:
+  - 3.7
+  - 9.0
+  - 5.52777
+  extents:
+  - 5.6108
+  - 5.0
+  - 3.6
+- physical_instance_id: 12
+  class_id: 19
+  class_name: brick_complete_20
+  source_object_indices:
+  - 16
+  source_center:
+  - -30.0
+  - 9.0
+  - 1.0
+  extents:
+  - 5.0
+  - 5.0
+  - 5.0
