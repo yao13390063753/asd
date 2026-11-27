@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/asd/pose_frame.schema.json",
+  "title": "ASD Brick 3D Pose Frame",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "frame_id", "coordinate_frame", "bricks", "assembly"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "frame_id": {"type": "integer", "minimum": 0},
+    "timestamp_s": {"type": "number", "minimum": 0},
+    "coordinate_frame": {"type": "string", "minLength": 1},
+    "bricks": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/brick"}
+    },
+    "assembly": {"$ref": "#/$defs/assembly"}
+  },
+  "$defs": {
+    "vec3": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {"type": "number"}
+    },
+    "matrix3": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 3,
+        "items": {"type": "number"}
+      }
+    },
+    "matrix4": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "array",
+        "minItems": 4,
+        "maxItems": 4,
+        "items": {"type": "number"}
+      }
+    },
+    "pose": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["translation_m", "rotation_matrix", "transform_model_m_to_camera_m"],
+      "properties": {
+        "translation_m": {"$ref": "#/$defs/vec3"},
+        "rotation_matrix": {"$ref": "#/$defs/matrix3"},
+        "transform_model_m_to_camera_m": {"$ref": "#/$defs/matrix4"}
+      }
+    },
+    "brick": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["track_id", "class_id", "class_name", "confidence", "pose"],
+      "properties": {
+        "track_id": {"type": "integer", "minimum": 0},
+        "class_id": {"type": "integer", "minimum": 0, "maximum": 19},
+        "class_name": {"type": "string", "minLength": 1},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "color": {"type": ["string", "null"]},
+        "pose_source": {"type": "string"},
+        "reprojection_rmse_px": {"type": "number", "minimum": 0},
+        "keypoint_inliers": {"type": "integer", "minimum": 0},
+        "pose": {"$ref": "#/$defs/pose"}
+      }
+    },
+    "connection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_track_id", "source_connector", "target_track_id", "target_connector", "confidence"],
+      "properties": {
+        "source_track_id": {"type": "integer", "minimum": 0},
+        "source_connector": {"type": "string"},
+        "target_track_id": {"type": "integer", "minimum": 0},
+        "target_connector": {"type": "string"},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1}
+      }
+    },
+    "assembly": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["connections"],
+      "properties": {
+        "connections": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/connection"}
+        }
+      }
+    }
+  }
+}

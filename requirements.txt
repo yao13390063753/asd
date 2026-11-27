@@ -1,6 +1,6 @@
---extra-index-url https://download.pytorch.org/whl/cu128
-torch==2.9.1+cu128
-torchvision==0.24.1+cu128
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.9.1+cu126
+torchvision==0.24.1+cu126
 ultralytics==8.4.219
 pyrender==0.1.45
 trimesh==5.2.2
@@ -9,6 +9,7 @@ opencv-python==5.1.0.95
 Pillow==12.3.0
 PyYAML==6.0.4
 numpy==2.2.6
+scipy==1.15.3
 contourpy==1.3.2
 cycler==0.12.1
 fonttools==4.65.0

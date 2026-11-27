@@ -13,6 +13,8 @@ data/demo_v1/
 data/demo_v2/
 data/demo_v3/
 data/demo_v4/
+data/demo_3d*/
+data/demo_monocular_pose*/
 data/synthetic/
 data/yolo_parts/
 
@@ -31,3 +33,7 @@ collaboration_data/
 collaboration_data/*.zip
 collaboration_data/*.7z
 collaboration_data/*.part*
+
+# Local dependency installers and diagnostic preflight artifacts
+downloads/
+final_results/monocular_pose_*preflight*

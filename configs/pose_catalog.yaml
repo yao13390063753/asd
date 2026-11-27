@@ -1,0 +1,98 @@
+schema_version: '1.0'
+status: geometry_ready_connectors_pending
+coordinate_convention:
+  camera: opencv_x_right_y_down_z_forward
+  pose: transform_model_m_to_camera_m
+  length_unit: metre
+notes:
+- Mesh paths are repository-relative.
+- mesh_unit_to_meter is inherited from data/bricks_manifest.yaml.
+- Symmetry and connector definitions require confirmation from the model author.
+model_defaults: &model_defaults
+  mesh_unit_to_meter: 0.001
+  human_name: null
+  symmetry:
+    type: unknown
+    status: needs_review
+  connectors: []
+models:
+- <<: *model_defaults
+  class_id: 0
+  name: brick_complete_01
+  mesh: data/bricks_corrected/brick_complete_01.stl
+- <<: *model_defaults
+  class_id: 1
+  name: brick_complete_02
+  mesh: data/bricks_corrected/brick_complete_02.stl
+- <<: *model_defaults
+  class_id: 2
+  name: brick_complete_03
+  mesh: data/bricks_corrected/brick_complete_03.stl
+- <<: *model_defaults
+  class_id: 3
+  name: brick_complete_04
+  mesh: data/bricks_corrected/brick_complete_04.stl
+- <<: *model_defaults
+  class_id: 4
+  name: brick_complete_05
+  mesh: data/bricks_corrected/brick_complete_05.stl
+- <<: *model_defaults
+  class_id: 5
+  name: brick_complete_06
+  mesh: data/bricks_corrected/brick_complete_06.stl
+- <<: *model_defaults
+  class_id: 6
+  name: brick_complete_07
+  mesh: data/bricks_corrected/brick_complete_07.stl
+- <<: *model_defaults
+  class_id: 7
+  name: brick_complete_08
+  mesh: data/bricks_corrected/brick_complete_08.stl
+- <<: *model_defaults
+  class_id: 8
+  name: brick_complete_09
+  mesh: data/bricks_corrected/brick_complete_09.stl
+- <<: *model_defaults
+  class_id: 9
+  name: brick_complete_10
+  mesh: data/bricks_corrected/brick_complete_10.stl
+- <<: *model_defaults
+  class_id: 10
+  name: brick_complete_11
+  mesh: data/bricks_corrected/brick_complete_11.stl
+- <<: *model_defaults
+  class_id: 11
+  name: brick_complete_12
+  mesh: data/bricks_corrected/brick_complete_12.stl
+- <<: *model_defaults
+  class_id: 12
+  name: brick_complete_13
+  mesh: data/bricks_corrected/brick_complete_13.stl
+- <<: *model_defaults
+  class_id: 13
+  name: brick_complete_14
+  mesh: data/bricks_corrected/brick_complete_14.stl
+- <<: *model_defaults
+  class_id: 14
+  name: brick_complete_15
+  mesh: data/bricks_corrected/brick_complete_15.stl
+- <<: *model_defaults
+  class_id: 15
+  name: brick_complete_16
+  mesh: data/bricks_corrected/brick_complete_16.stl
+- <<: *model_defaults
+  class_id: 16
+  name: brick_complete_17
+  mesh: data/bricks_corrected/brick_complete_17.stl
+- <<: *model_defaults
+  class_id: 17
+  name: brick_complete_18
+  mesh: data/bricks_corrected/brick_complete_18.stl
+- <<: *model_defaults
+  class_id: 18
+  name: brick_complete_19
+  mesh: data/bricks_corrected/brick_complete_19.stl
+- <<: *model_defaults
+  class_id: 19
+  name: brick_complete_20
+  mesh: data/bricks_corrected/brick_complete_20.stl
