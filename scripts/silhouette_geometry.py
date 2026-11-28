@@ -134,4 +134,3 @@ def estimate_translation_from_mask(vertices_model_m: np.ndarray, rotation: np.nd
     )
     rmse = float(np.sqrt(np.mean(residual(result.x) ** 2)))
     return result.x, rmse
-

@@ -114,4 +114,3 @@ def homogeneous_symmetry(rotation: np.ndarray, center: np.ndarray) -> np.ndarray
     transform[:3, :3] = rotation
     transform[:3, 3] = center - rotation @ center
     return transform
-
