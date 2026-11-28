@@ -1,0 +1,9732 @@
+schema_version: '1.0'
+status: auto_candidates_need_human_review
+method: bidirectional_surface_chamfer_over_24_proper_axis_rotations
+thresholds:
+  median_diagonal_fraction: 0.012
+  p95_diagonal_fraction: 0.03
+notes:
+- Candidates are not authoritative symmetry annotations.
+- Only axis-aligned proper rotations are tested; continuous and oblique symmetries
+  are out of scope.
+- A model author must review candidates before runtime pose equivalence uses them.
+models:
+- class_id: 0
+  name: brick_complete_01
+  mesh: data/bricks_corrected/brick_complete_01.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 0.5991992950439453
+  - 0.5995998382568359
+  - 3.5999999046325684
+  raw_threshold_candidate_count: 8
+  candidate_count: 8
+  selected_rotation_ids:
+  - 0
+  - 1
+  - 4
+  - 5
+  - 8
+  - 17
+  - 20
+  - 21
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.0025539871582912
+    median_diagonal_fraction: 0.002393499083278258
+    p95_diagonal_fraction: 0.004957557517768547
+    max_diagonal_fraction: 0.008829086974670315
+  - rotation_id: 4
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 4
+    - 7
+    - 6
+    - 1
+    - 0
+    - 3
+    - 2
+    mean_diagonal_fraction: 0.002561217699311294
+    median_diagonal_fraction: 0.0024005101699304103
+    p95_diagonal_fraction: 0.004994503781101842
+    max_diagonal_fraction: 0.009176489481807533
+  - rotation_id: 5
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 5
+    - 4
+    - 7
+    - 2
+    - 1
+    - 0
+    - 3
+    mean_diagonal_fraction: 0.0025413098275832175
+    median_diagonal_fraction: 0.0023868474120479393
+    p95_diagonal_fraction: 0.0049147771201778325
+    max_diagonal_fraction: 0.008469092904264907
+  - rotation_id: 8
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 2
+    - 3
+    - 0
+    - 5
+    - 6
+    - 7
+    - 4
+    mean_diagonal_fraction: 0.0025552620018058692
+    median_diagonal_fraction: 0.002394410174698684
+    p95_diagonal_fraction: 0.004964060180261374
+    max_diagonal_fraction: 0.008619433867234298
+  - rotation_id: 17
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 0
+    - 1
+    - 2
+    - 7
+    - 4
+    - 5
+    - 6
+    mean_diagonal_fraction: 0.002555262001805869
+    median_diagonal_fraction: 0.002394410174698684
+    p95_diagonal_fraction: 0.004964060180261374
+    max_diagonal_fraction: 0.008619433867234298
+  - rotation_id: 20
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 7
+    - 6
+    - 5
+    - 0
+    - 3
+    - 2
+    - 1
+    mean_diagonal_fraction: 0.0025355734297393966
+    median_diagonal_fraction: 0.0023804771503430785
+    p95_diagonal_fraction: 0.004933121154392927
+    max_diagonal_fraction: 0.009390789083486284
+  - rotation_id: 21
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    mean_diagonal_fraction: 0.0025386626543541526
+    median_diagonal_fraction: 0.002378802598939359
+    p95_diagonal_fraction: 0.004928024565605334
+    max_diagonal_fraction: 0.008684699024707577
+- class_id: 1
+  name: brick_complete_02
+  mesh: data/bricks_corrected/brick_complete_02.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 2.6000003814697266
+  - 2.599982500076294
+  - 1.5999999046325684
+  raw_threshold_candidate_count: 8
+  candidate_count: 8
+  selected_rotation_ids:
+  - 0
+  - 1
+  - 4
+  - 5
+  - 8
+  - 17
+  - 20
+  - 21
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.007278181863132275
+    median_diagonal_fraction: 0.005497670500036332
+    p95_diagonal_fraction: 0.021572320705037944
+    max_diagonal_fraction: 0.02937730104024706
+  - rotation_id: 4
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 4
+    - 7
+    - 6
+    - 1
+    - 0
+    - 3
+    - 2
+    mean_diagonal_fraction: 0.004980197374553725
+    median_diagonal_fraction: 0.00470891816500738
+    p95_diagonal_fraction: 0.009512439999362951
+    max_diagonal_fraction: 0.016068322081082775
+  - rotation_id: 5
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 5
+    - 4
+    - 7
+    - 2
+    - 1
+    - 0
+    - 3
+    mean_diagonal_fraction: 0.0069305022537874805
+    median_diagonal_fraction: 0.005735678552096156
+    p95_diagonal_fraction: 0.016366082871206264
+    max_diagonal_fraction: 0.024373183898399393
+  - rotation_id: 8
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 2
+    - 3
+    - 0
+    - 5
+    - 6
+    - 7
+    - 4
+    mean_diagonal_fraction: 0.006592887933622454
+    median_diagonal_fraction: 0.005742288812265113
+    p95_diagonal_fraction: 0.014892781739544286
+    max_diagonal_fraction: 0.02227172963671772
+  - rotation_id: 17
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 0
+    - 1
+    - 2
+    - 7
+    - 4
+    - 5
+    - 6
+    mean_diagonal_fraction: 0.006592887933622454
+    median_diagonal_fraction: 0.005742288812265113
+    p95_diagonal_fraction: 0.014892781739544286
+    max_diagonal_fraction: 0.02227172963671772
+  - rotation_id: 20
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 7
+    - 6
+    - 5
+    - 0
+    - 3
+    - 2
+    - 1
+    mean_diagonal_fraction: 0.006162006767394503
+    median_diagonal_fraction: 0.005551874586770456
+    p95_diagonal_fraction: 0.012805806776145526
+    max_diagonal_fraction: 0.01936717219884
+  - rotation_id: 21
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    mean_diagonal_fraction: 0.007193489786172832
+    median_diagonal_fraction: 0.005406321159161384
+    p95_diagonal_fraction: 0.021511315782440688
+    max_diagonal_fraction: 0.029090685989995126
+- class_id: 2
+  name: brick_complete_03
+  mesh: data/bricks_corrected/brick_complete_03.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 2.5456905364990234
+  - 2.54569149017334
+  - 1.7999999523162842
+  raw_threshold_candidate_count: 4
+  candidate_count: 4
+  selected_rotation_ids:
+  - 0
+  - 1
+  - 8
+  - 17
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.005152377390664691
+    median_diagonal_fraction: 0.004865959585467264
+    p95_diagonal_fraction: 0.009827323490275477
+    max_diagonal_fraction: 0.0198513593216871
+  - rotation_id: 8
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 2
+    - 3
+    - 0
+    - 5
+    - 6
+    - 7
+    - 4
+    mean_diagonal_fraction: 0.005066170628132085
+    median_diagonal_fraction: 0.004772951246698593
+    p95_diagonal_fraction: 0.00976633853133908
+    max_diagonal_fraction: 0.021358523938914308
+  - rotation_id: 17
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 0
+    - 1
+    - 2
+    - 7
+    - 4
+    - 5
+    - 6
+    mean_diagonal_fraction: 0.005066170628132085
+    median_diagonal_fraction: 0.004772951246698593
+    p95_diagonal_fraction: 0.00976633853133908
+    max_diagonal_fraction: 0.021358523938914308
+- class_id: 3
+  name: brick_complete_04
+  mesh: data/bricks_corrected/brick_complete_04.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 1.8185291290283203
+  - 1.812436819076538
+  - 1.812436819076538
+  raw_threshold_candidate_count: 24
+  candidate_count: 24
+  selected_rotation_ids:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 20
+  - 21
+  - 22
+  - 23
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.004677507853044682
+    median_diagonal_fraction: 0.004390972379778504
+    p95_diagonal_fraction: 0.009024335969031495
+    max_diagonal_fraction: 0.01602922761102213
+  - rotation_id: 2
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 7
+    - 3
+    - 2
+    - 5
+    - 4
+    - 0
+    - 1
+    mean_diagonal_fraction: 0.004696687230625216
+    median_diagonal_fraction: 0.004422566051105262
+    p95_diagonal_fraction: 0.009150502089387723
+    max_diagonal_fraction: 0.01615699393266978
+  - rotation_id: 3
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 0
+    - 4
+    - 5
+    - 2
+    - 3
+    - 7
+    - 6
+    mean_diagonal_fraction: 0.004711482289123364
+    median_diagonal_fraction: 0.004434214056721902
+    p95_diagonal_fraction: 0.009078100032944469
+    max_diagonal_fraction: 0.015985563938738356
+  - rotation_id: 4
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 4
+    - 7
+    - 6
+    - 1
+    - 0
+    - 3
+    - 2
+    mean_diagonal_fraction: 0.00464550382152383
+    median_diagonal_fraction: 0.004367938375946274
+    p95_diagonal_fraction: 0.009039289351816754
+    max_diagonal_fraction: 0.01625704160465228
+  - rotation_id: 5
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 5
+    - 4
+    - 7
+    - 2
+    - 1
+    - 0
+    - 3
+    mean_diagonal_fraction: 0.004703081269501898
+    median_diagonal_fraction: 0.004428610714677945
+    p95_diagonal_fraction: 0.009115359497381105
+    max_diagonal_fraction: 0.016822115188506414
+  - rotation_id: 6
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 6
+    - 7
+    - 3
+    - 1
+    - 5
+    - 4
+    - 0
+    mean_diagonal_fraction: 0.004719347451609653
+    median_diagonal_fraction: 0.004450295890315566
+    p95_diagonal_fraction: 0.0090841264948254
+    max_diagonal_fraction: 0.016214566809489583
+  - rotation_id: 7
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 1
+    - 0
+    - 4
+    - 6
+    - 2
+    - 3
+    - 7
+    mean_diagonal_fraction: 0.004707429212539226
+    median_diagonal_fraction: 0.0044466551018918325
+    p95_diagonal_fraction: 0.009049022356604673
+    max_diagonal_fraction: 0.01609032158978326
+  - rotation_id: 8
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 2
+    - 3
+    - 0
+    - 5
+    - 6
+    - 7
+    - 4
+    mean_diagonal_fraction: 0.004719096436849787
+    median_diagonal_fraction: 0.004454288652053339
+    p95_diagonal_fraction: 0.009102132385608015
+    max_diagonal_fraction: 0.016217612401804592
+  - rotation_id: 9
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 1
+    - 5
+    - 6
+    - 3
+    - 0
+    - 4
+    - 7
+    mean_diagonal_fraction: 0.004707429212539226
+    median_diagonal_fraction: 0.0044466551018918325
+    p95_diagonal_fraction: 0.009049022356604673
+    max_diagonal_fraction: 0.01609032158978326
+  - rotation_id: 10
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 2
+    - 1
+    - 5
+    - 7
+    - 3
+    - 0
+    - 4
+    mean_diagonal_fraction: 0.004723153127125484
+    median_diagonal_fraction: 0.004415075436850736
+    p95_diagonal_fraction: 0.009142889520224155
+    max_diagonal_fraction: 0.017545850540248358
+  - rotation_id: 11
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 5
+    - 6
+    - 2
+    - 0
+    - 4
+    - 7
+    - 3
+    mean_diagonal_fraction: 0.004666792337433709
+    median_diagonal_fraction: 0.004369620287970545
+    p95_diagonal_fraction: 0.009042896497288573
+    max_diagonal_fraction: 0.016811552339446787
+  - rotation_id: 12
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 6
+    - 2
+    - 1
+    - 4
+    - 7
+    - 3
+    - 0
+    mean_diagonal_fraction: 0.004709075177708799
+    median_diagonal_fraction: 0.0044305812969793025
+    p95_diagonal_fraction: 0.009104465109563874
+    max_diagonal_fraction: 0.016006137294467385
+  - rotation_id: 13
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 4
+    - 0
+    - 3
+    - 6
+    - 5
+    - 1
+    - 2
+    mean_diagonal_fraction: 0.004719347451609653
+    median_diagonal_fraction: 0.004450295890315567
+    p95_diagonal_fraction: 0.0090841264948254
+    max_diagonal_fraction: 0.016214566809489583
+  - rotation_id: 14
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 7
+    - 4
+    - 0
+    - 2
+    - 6
+    - 5
+    - 1
+    mean_diagonal_fraction: 0.004745240971740698
+    median_diagonal_fraction: 0.004481254337154136
+    p95_diagonal_fraction: 0.009168052331087181
+    max_diagonal_fraction: 0.015543982253283987
+  - rotation_id: 15
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 0
+    - 3
+    - 7
+    - 5
+    - 1
+    - 2
+    - 6
+    mean_diagonal_fraction: 0.004666792337433708
+    median_diagonal_fraction: 0.004369620287970545
+    p95_diagonal_fraction: 0.009042896497288573
+    max_diagonal_fraction: 0.016811552339446787
+  - rotation_id: 16
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 3
+    - 7
+    - 4
+    - 1
+    - 2
+    - 6
+    - 5
+    mean_diagonal_fraction: 0.004687376457418398
+    median_diagonal_fraction: 0.004395085060583959
+    p95_diagonal_fraction: 0.009071258767753759
+    max_diagonal_fraction: 0.017210613189489417
+  - rotation_id: 17
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 0
+    - 1
+    - 2
+    - 7
+    - 4
+    - 5
+    - 6
+    mean_diagonal_fraction: 0.004719096436849787
+    median_diagonal_fraction: 0.004454288652053339
+    p95_diagonal_fraction: 0.009102132385608015
+    max_diagonal_fraction: 0.016217612401804592
+  - rotation_id: 18
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 3
+    - 2
+    - 6
+    - 4
+    - 0
+    - 1
+    - 5
+    mean_diagonal_fraction: 0.004709075177708799
+    median_diagonal_fraction: 0.0044305812969793025
+    p95_diagonal_fraction: 0.009104465109563874
+    max_diagonal_fraction: 0.016006137294467385
+  - rotation_id: 19
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 4
+    - 5
+    - 1
+    - 3
+    - 7
+    - 6
+    - 2
+    mean_diagonal_fraction: 0.004687376457418398
+    median_diagonal_fraction: 0.004395085060583959
+    p95_diagonal_fraction: 0.009071258767753759
+    max_diagonal_fraction: 0.017210613189489417
+  - rotation_id: 20
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 7
+    - 6
+    - 5
+    - 0
+    - 3
+    - 2
+    - 1
+    mean_diagonal_fraction: 0.004705284832810711
+    median_diagonal_fraction: 0.0044010867023116474
+    p95_diagonal_fraction: 0.009128141433267694
+    max_diagonal_fraction: 0.0175991447901544
+  - rotation_id: 21
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    mean_diagonal_fraction: 0.00466899776577186
+    median_diagonal_fraction: 0.004344064002560212
+    p95_diagonal_fraction: 0.00909898825779719
+    max_diagonal_fraction: 0.0154337602836408
+  - rotation_id: 22
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 2
+    - 6
+    - 7
+    - 0
+    - 1
+    - 5
+    - 4
+    mean_diagonal_fraction: 0.004690451046282918
+    median_diagonal_fraction: 0.004388092638768606
+    p95_diagonal_fraction: 0.009085158919998466
+    max_diagonal_fraction: 0.016560040405233352
+  - rotation_id: 23
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 5
+    - 1
+    - 0
+    - 7
+    - 6
+    - 2
+    - 3
+    mean_diagonal_fraction: 0.004690451046282918
+    median_diagonal_fraction: 0.004388092638768605
+    p95_diagonal_fraction: 0.009085158919998466
+    max_diagonal_fraction: 0.016560040405233352
+- class_id: 4
+  name: brick_complete_05
+  mesh: data/bricks_corrected/brick_complete_05.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 3.021503448486328
+  - 1.9675273895263672
+  - 3.6923234462738037
+  raw_threshold_candidate_count: 1
+  candidate_count: 1
+  selected_rotation_ids:
+  - 0
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+- class_id: 5
+  name: brick_complete_06
+  mesh: data/bricks_corrected/brick_complete_06.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 2.0
+  - 2.0
+  - 2.0
+  raw_threshold_candidate_count: 24
+  candidate_count: 24
+  selected_rotation_ids:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 20
+  - 21
+  - 22
+  - 23
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.005477486791151606
+    median_diagonal_fraction: 0.005123477833763728
+    p95_diagonal_fraction: 0.010842083137898313
+    max_diagonal_fraction: 0.02132473394846092
+  - rotation_id: 2
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 7
+    - 3
+    - 2
+    - 5
+    - 4
+    - 0
+    - 1
+    mean_diagonal_fraction: 0.005543101122493928
+    median_diagonal_fraction: 0.005164841692007984
+    p95_diagonal_fraction: 0.010884288188413223
+    max_diagonal_fraction: 0.02077110279964586
+  - rotation_id: 3
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 0
+    - 4
+    - 5
+    - 2
+    - 3
+    - 7
+    - 6
+    mean_diagonal_fraction: 0.00553564802646718
+    median_diagonal_fraction: 0.00516646571519391
+    p95_diagonal_fraction: 0.010845096395048971
+    max_diagonal_fraction: 0.021285243650803264
+  - rotation_id: 4
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 4
+    - 7
+    - 6
+    - 1
+    - 0
+    - 3
+    - 2
+    mean_diagonal_fraction: 0.005513452748332792
+    median_diagonal_fraction: 0.0051585250806552695
+    p95_diagonal_fraction: 0.010881267913926653
+    max_diagonal_fraction: 0.019805256269566803
+  - rotation_id: 5
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 5
+    - 4
+    - 7
+    - 2
+    - 1
+    - 0
+    - 3
+    mean_diagonal_fraction: 0.005574755245295829
+    median_diagonal_fraction: 0.005211062582352999
+    p95_diagonal_fraction: 0.01093592030400105
+    max_diagonal_fraction: 0.022750073762293332
+  - rotation_id: 6
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 6
+    - 7
+    - 3
+    - 1
+    - 5
+    - 4
+    - 0
+    mean_diagonal_fraction: 0.005549560939981414
+    median_diagonal_fraction: 0.005166173666059166
+    p95_diagonal_fraction: 0.010945758896966421
+    max_diagonal_fraction: 0.023311084739673093
+  - rotation_id: 7
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 1
+    - 0
+    - 4
+    - 6
+    - 2
+    - 3
+    - 7
+    mean_diagonal_fraction: 0.005569027877775671
+    median_diagonal_fraction: 0.005168577495921061
+    p95_diagonal_fraction: 0.010878707557114871
+    max_diagonal_fraction: 0.022258646303668108
+  - rotation_id: 8
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 2
+    - 3
+    - 0
+    - 5
+    - 6
+    - 7
+    - 4
+    mean_diagonal_fraction: 0.0055625431953434555
+    median_diagonal_fraction: 0.005184612476209672
+    p95_diagonal_fraction: 0.010946288377100252
+    max_diagonal_fraction: 0.021296610869584863
+  - rotation_id: 9
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 1
+    - 5
+    - 6
+    - 3
+    - 0
+    - 4
+    - 7
+    mean_diagonal_fraction: 0.005569027877775671
+    median_diagonal_fraction: 0.005168577495921061
+    p95_diagonal_fraction: 0.010878707557114871
+    max_diagonal_fraction: 0.022258646303668108
+  - rotation_id: 10
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 2
+    - 1
+    - 5
+    - 7
+    - 3
+    - 0
+    - 4
+    mean_diagonal_fraction: 0.00557094793106497
+    median_diagonal_fraction: 0.00517761655101739
+    p95_diagonal_fraction: 0.01099670346850387
+    max_diagonal_fraction: 0.021467165204763678
+  - rotation_id: 11
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 5
+    - 6
+    - 2
+    - 0
+    - 4
+    - 7
+    - 3
+    mean_diagonal_fraction: 0.005575821696541575
+    median_diagonal_fraction: 0.005200175529215709
+    p95_diagonal_fraction: 0.010950031605860047
+    max_diagonal_fraction: 0.0220619261405599
+  - rotation_id: 12
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 6
+    - 2
+    - 1
+    - 4
+    - 7
+    - 3
+    - 0
+    mean_diagonal_fraction: 0.005513422559917652
+    median_diagonal_fraction: 0.005108201441525219
+    p95_diagonal_fraction: 0.010894667478873177
+    max_diagonal_fraction: 0.02197979348485565
+  - rotation_id: 13
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 4
+    - 0
+    - 3
+    - 6
+    - 5
+    - 1
+    - 2
+    mean_diagonal_fraction: 0.005549560939981414
+    median_diagonal_fraction: 0.005166173666059166
+    p95_diagonal_fraction: 0.010945758896966421
+    max_diagonal_fraction: 0.023311084739673093
+  - rotation_id: 14
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 7
+    - 4
+    - 0
+    - 2
+    - 6
+    - 5
+    - 1
+    mean_diagonal_fraction: 0.005574768086729367
+    median_diagonal_fraction: 0.005195876515270724
+    p95_diagonal_fraction: 0.010840254600998193
+    max_diagonal_fraction: 0.021392502083723508
+  - rotation_id: 15
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 0
+    - 3
+    - 7
+    - 5
+    - 1
+    - 2
+    - 6
+    mean_diagonal_fraction: 0.005575821696541575
+    median_diagonal_fraction: 0.005200175529215709
+    p95_diagonal_fraction: 0.010950031605860047
+    max_diagonal_fraction: 0.022061926140559896
+  - rotation_id: 16
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 3
+    - 7
+    - 4
+    - 1
+    - 2
+    - 6
+    - 5
+    mean_diagonal_fraction: 0.005507389143705013
+    median_diagonal_fraction: 0.005138550102502868
+    p95_diagonal_fraction: 0.01086470768184085
+    max_diagonal_fraction: 0.02179710109575023
+  - rotation_id: 17
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 0
+    - 1
+    - 2
+    - 7
+    - 4
+    - 5
+    - 6
+    mean_diagonal_fraction: 0.0055625431953434555
+    median_diagonal_fraction: 0.005184612476209672
+    p95_diagonal_fraction: 0.010946288377100252
+    max_diagonal_fraction: 0.021296610869584863
+  - rotation_id: 18
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 3
+    - 2
+    - 6
+    - 4
+    - 0
+    - 1
+    - 5
+    mean_diagonal_fraction: 0.005513422559917652
+    median_diagonal_fraction: 0.005108201441525219
+    p95_diagonal_fraction: 0.010894667478873177
+    max_diagonal_fraction: 0.02197979348485565
+  - rotation_id: 19
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 4
+    - 5
+    - 1
+    - 3
+    - 7
+    - 6
+    - 2
+    mean_diagonal_fraction: 0.005507389143705013
+    median_diagonal_fraction: 0.005138550102502868
+    p95_diagonal_fraction: 0.01086470768184085
+    max_diagonal_fraction: 0.02179710109575023
+  - rotation_id: 20
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 7
+    - 6
+    - 5
+    - 0
+    - 3
+    - 2
+    - 1
+    mean_diagonal_fraction: 0.005544786326225465
+    median_diagonal_fraction: 0.005170118826371931
+    p95_diagonal_fraction: 0.01089894416705518
+    max_diagonal_fraction: 0.02106720096707874
+  - rotation_id: 21
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    mean_diagonal_fraction: 0.005425786903078236
+    median_diagonal_fraction: 0.005101133828422826
+    p95_diagonal_fraction: 0.010488072468852753
+    max_diagonal_fraction: 0.019243306480512753
+  - rotation_id: 22
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 2
+    - 6
+    - 7
+    - 0
+    - 1
+    - 5
+    - 4
+    mean_diagonal_fraction: 0.005449471253687019
+    median_diagonal_fraction: 0.005126859809209412
+    p95_diagonal_fraction: 0.010549312754410865
+    max_diagonal_fraction: 0.02006011262674753
+  - rotation_id: 23
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 5
+    - 1
+    - 0
+    - 7
+    - 6
+    - 2
+    - 3
+    mean_diagonal_fraction: 0.005449471253687019
+    median_diagonal_fraction: 0.005126859809209412
+    p95_diagonal_fraction: 0.010549312754410865
+    max_diagonal_fraction: 0.02006011262674753
+- class_id: 6
+  name: brick_complete_07
+  mesh: data/bricks_corrected/brick_complete_07.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 3.1923727989196777
+  - 3.000000476837158
+  - 2.2972137928009033
+  raw_threshold_candidate_count: 1
+  candidate_count: 1
+  selected_rotation_ids:
+  - 0
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+- class_id: 7
+  name: brick_complete_08
+  mesh: data/bricks_corrected/brick_complete_08.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 2.6500015258789062
+  - 2.6499996185302734
+  - 2.6500000953674316
+  raw_threshold_candidate_count: 24
+  candidate_count: 24
+  selected_rotation_ids:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 20
+  - 21
+  - 22
+  - 23
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.002745679855857587
+    median_diagonal_fraction: 0.0025659361769969015
+    p95_diagonal_fraction: 0.00535428709577537
+    max_diagonal_fraction: 0.010704293334804042
+  - rotation_id: 2
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 7
+    - 3
+    - 2
+    - 5
+    - 4
+    - 0
+    - 1
+    mean_diagonal_fraction: 0.002768393639170613
+    median_diagonal_fraction: 0.0026037288127321425
+    p95_diagonal_fraction: 0.005359377609373618
+    max_diagonal_fraction: 0.011172231726791918
+  - rotation_id: 3
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 0
+    - 4
+    - 5
+    - 2
+    - 3
+    - 7
+    - 6
+    mean_diagonal_fraction: 0.002750654662051817
+    median_diagonal_fraction: 0.002589449046843399
+    p95_diagonal_fraction: 0.005370014232526605
+    max_diagonal_fraction: 0.009762676146123873
+  - rotation_id: 4
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 4
+    - 7
+    - 6
+    - 1
+    - 0
+    - 3
+    - 2
+    mean_diagonal_fraction: 0.002748831317745355
+    median_diagonal_fraction: 0.002571454587841693
+    p95_diagonal_fraction: 0.005404804739871322
+    max_diagonal_fraction: 0.010683710737638146
+  - rotation_id: 5
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 5
+    - 4
+    - 7
+    - 2
+    - 1
+    - 0
+    - 3
+    mean_diagonal_fraction: 0.002746733814066474
+    median_diagonal_fraction: 0.0025724266599382525
+    p95_diagonal_fraction: 0.005383542175934744
+    max_diagonal_fraction: 0.010101760097783859
+  - rotation_id: 6
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 6
+    - 7
+    - 3
+    - 1
+    - 5
+    - 4
+    - 0
+    mean_diagonal_fraction: 0.002770731403163534
+    median_diagonal_fraction: 0.0026058582967126154
+    p95_diagonal_fraction: 0.0053887267605616926
+    max_diagonal_fraction: 0.009882660345727313
+  - rotation_id: 7
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 1
+    - 0
+    - 4
+    - 6
+    - 2
+    - 3
+    - 7
+    mean_diagonal_fraction: 0.0027616210068765854
+    median_diagonal_fraction: 0.0025948754566858913
+    p95_diagonal_fraction: 0.0053925126794197
+    max_diagonal_fraction: 0.011293566364477108
+  - rotation_id: 8
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 2
+    - 3
+    - 0
+    - 5
+    - 6
+    - 7
+    - 4
+    mean_diagonal_fraction: 0.002772126570475986
+    median_diagonal_fraction: 0.0026032313558081114
+    p95_diagonal_fraction: 0.005389953380309895
+    max_diagonal_fraction: 0.010965542364558175
+  - rotation_id: 9
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 1
+    - 5
+    - 6
+    - 3
+    - 0
+    - 4
+    - 7
+    mean_diagonal_fraction: 0.0027616210068765854
+    median_diagonal_fraction: 0.0025948754566858913
+    p95_diagonal_fraction: 0.0053925126794197
+    max_diagonal_fraction: 0.01129356636447711
+  - rotation_id: 10
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 2
+    - 1
+    - 5
+    - 7
+    - 3
+    - 0
+    - 4
+    mean_diagonal_fraction: 0.0027590121990826136
+    median_diagonal_fraction: 0.0025985254459423976
+    p95_diagonal_fraction: 0.005387969344067457
+    max_diagonal_fraction: 0.009910303128793674
+  - rotation_id: 11
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 5
+    - 6
+    - 2
+    - 0
+    - 4
+    - 7
+    - 3
+    mean_diagonal_fraction: 0.0027632241780743277
+    median_diagonal_fraction: 0.0025957297300003464
+    p95_diagonal_fraction: 0.00541183986775375
+    max_diagonal_fraction: 0.011114945642581116
+  - rotation_id: 12
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 6
+    - 2
+    - 1
+    - 4
+    - 7
+    - 3
+    - 0
+    mean_diagonal_fraction: 0.002778036384723105
+    median_diagonal_fraction: 0.0026071309698118272
+    p95_diagonal_fraction: 0.005448397315245344
+    max_diagonal_fraction: 0.009894575801482315
+  - rotation_id: 13
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 4
+    - 0
+    - 3
+    - 6
+    - 5
+    - 1
+    - 2
+    mean_diagonal_fraction: 0.0027707314031635345
+    median_diagonal_fraction: 0.0026058582967126154
+    p95_diagonal_fraction: 0.0053887267605616926
+    max_diagonal_fraction: 0.009882660345727313
+  - rotation_id: 14
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 7
+    - 4
+    - 0
+    - 2
+    - 6
+    - 5
+    - 1
+    mean_diagonal_fraction: 0.002742191908331169
+    median_diagonal_fraction: 0.0025779131457267994
+    p95_diagonal_fraction: 0.005319354773109884
+    max_diagonal_fraction: 0.010436958731603442
+  - rotation_id: 15
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 0
+    - 3
+    - 7
+    - 5
+    - 1
+    - 2
+    - 6
+    mean_diagonal_fraction: 0.0027632241780743277
+    median_diagonal_fraction: 0.0025957297300003464
+    p95_diagonal_fraction: 0.00541183986775375
+    max_diagonal_fraction: 0.011114945642581116
+  - rotation_id: 16
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 3
+    - 7
+    - 4
+    - 1
+    - 2
+    - 6
+    - 5
+    mean_diagonal_fraction: 0.0027655927161059687
+    median_diagonal_fraction: 0.002600050007206321
+    p95_diagonal_fraction: 0.005391393000078288
+    max_diagonal_fraction: 0.010199879040268738
+  - rotation_id: 17
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 0
+    - 1
+    - 2
+    - 7
+    - 4
+    - 5
+    - 6
+    mean_diagonal_fraction: 0.0027721265704759865
+    median_diagonal_fraction: 0.0026032313558081114
+    p95_diagonal_fraction: 0.005389953380309895
+    max_diagonal_fraction: 0.010965542364558175
+  - rotation_id: 18
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 3
+    - 2
+    - 6
+    - 4
+    - 0
+    - 1
+    - 5
+    mean_diagonal_fraction: 0.0027780363847231056
+    median_diagonal_fraction: 0.002607130969811827
+    p95_diagonal_fraction: 0.005448397315245344
+    max_diagonal_fraction: 0.009894575801482315
+  - rotation_id: 19
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 4
+    - 5
+    - 1
+    - 3
+    - 7
+    - 6
+    - 2
+    mean_diagonal_fraction: 0.0027655927161059687
+    median_diagonal_fraction: 0.002600050007206321
+    p95_diagonal_fraction: 0.005391393000078287
+    max_diagonal_fraction: 0.010199879040268738
+  - rotation_id: 20
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 7
+    - 6
+    - 5
+    - 0
+    - 3
+    - 2
+    - 1
+    mean_diagonal_fraction: 0.00277900215650819
+    median_diagonal_fraction: 0.002616896942675789
+    p95_diagonal_fraction: 0.00540391624718576
+    max_diagonal_fraction: 0.01034230610324011
+  - rotation_id: 21
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    mean_diagonal_fraction: 0.002756758394809703
+    median_diagonal_fraction: 0.0025798431810721383
+    p95_diagonal_fraction: 0.00538385333404597
+    max_diagonal_fraction: 0.01037885745632483
+  - rotation_id: 22
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 2
+    - 6
+    - 7
+    - 0
+    - 1
+    - 5
+    - 4
+    mean_diagonal_fraction: 0.0027709874080920423
+    median_diagonal_fraction: 0.0026112692425270204
+    p95_diagonal_fraction: 0.005411634866810186
+    max_diagonal_fraction: 0.009474368536864721
+  - rotation_id: 23
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 5
+    - 1
+    - 0
+    - 7
+    - 6
+    - 2
+    - 3
+    mean_diagonal_fraction: 0.0027709874080920423
+    median_diagonal_fraction: 0.0026112692425270204
+    p95_diagonal_fraction: 0.005411634866810186
+    max_diagonal_fraction: 0.009474368536864721
+- class_id: 8
+  name: brick_complete_09
+  mesh: data/bricks_corrected/brick_complete_09.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 2.6500015258789062
+  - 2.6499996185302734
+  - 2.6500000953674316
+  raw_threshold_candidate_count: 24
+  candidate_count: 24
+  selected_rotation_ids:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 20
+  - 21
+  - 22
+  - 23
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.0037008113128135646
+    median_diagonal_fraction: 0.0034109683673493535
+    p95_diagonal_fraction: 0.007471625613566635
+    max_diagonal_fraction: 0.013707266443352907
+  - rotation_id: 2
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 7
+    - 3
+    - 2
+    - 5
+    - 4
+    - 0
+    - 1
+    mean_diagonal_fraction: 0.0037080278779088806
+    median_diagonal_fraction: 0.0034227491507872617
+    p95_diagonal_fraction: 0.007424022228572037
+    max_diagonal_fraction: 0.013745172175091374
+  - rotation_id: 3
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 0
+    - 4
+    - 5
+    - 2
+    - 3
+    - 7
+    - 6
+    mean_diagonal_fraction: 0.003709463195815485
+    median_diagonal_fraction: 0.003410605403187779
+    p95_diagonal_fraction: 0.0074750252704908005
+    max_diagonal_fraction: 0.014622394967007018
+  - rotation_id: 4
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 4
+    - 7
+    - 6
+    - 1
+    - 0
+    - 3
+    - 2
+    mean_diagonal_fraction: 0.0037016551988897748
+    median_diagonal_fraction: 0.003431354565839184
+    p95_diagonal_fraction: 0.007470700155612763
+    max_diagonal_fraction: 0.01285979447888163
+  - rotation_id: 5
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 5
+    - 4
+    - 7
+    - 2
+    - 1
+    - 0
+    - 3
+    mean_diagonal_fraction: 0.0036914371194535
+    median_diagonal_fraction: 0.003365998140838829
+    p95_diagonal_fraction: 0.007498120062196087
+    max_diagonal_fraction: 0.014200338688926638
+  - rotation_id: 6
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 6
+    - 7
+    - 3
+    - 1
+    - 5
+    - 4
+    - 0
+    mean_diagonal_fraction: 0.0037145362072535677
+    median_diagonal_fraction: 0.0034167252207321194
+    p95_diagonal_fraction: 0.007452604488625658
+    max_diagonal_fraction: 0.013572096181024066
+  - rotation_id: 7
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 1
+    - 0
+    - 4
+    - 6
+    - 2
+    - 3
+    - 7
+    mean_diagonal_fraction: 0.0037103954992967992
+    median_diagonal_fraction: 0.0034282641496530828
+    p95_diagonal_fraction: 0.007415185730788053
+    max_diagonal_fraction: 0.014305348628917074
+  - rotation_id: 8
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 2
+    - 3
+    - 0
+    - 5
+    - 6
+    - 7
+    - 4
+    mean_diagonal_fraction: 0.003695274755783867
+    median_diagonal_fraction: 0.0033985616470844004
+    p95_diagonal_fraction: 0.0074540754876949306
+    max_diagonal_fraction: 0.013861676960376277
+  - rotation_id: 9
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 1
+    - 5
+    - 6
+    - 3
+    - 0
+    - 4
+    - 7
+    mean_diagonal_fraction: 0.0037103954992967992
+    median_diagonal_fraction: 0.0034282641496530828
+    p95_diagonal_fraction: 0.007415185730788053
+    max_diagonal_fraction: 0.014305348628917074
+  - rotation_id: 10
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 2
+    - 1
+    - 5
+    - 7
+    - 3
+    - 0
+    - 4
+    mean_diagonal_fraction: 0.0037165475434217327
+    median_diagonal_fraction: 0.003415629704898562
+    p95_diagonal_fraction: 0.0074921731889254035
+    max_diagonal_fraction: 0.0141422642588338
+  - rotation_id: 11
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 5
+    - 6
+    - 2
+    - 0
+    - 4
+    - 7
+    - 3
+    mean_diagonal_fraction: 0.00369835156982249
+    median_diagonal_fraction: 0.003420520975515576
+    p95_diagonal_fraction: 0.00740694928194579
+    max_diagonal_fraction: 0.014037168991708567
+  - rotation_id: 12
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 6
+    - 2
+    - 1
+    - 4
+    - 7
+    - 3
+    - 0
+    mean_diagonal_fraction: 0.0037333728709958627
+    median_diagonal_fraction: 0.003448416017421648
+    p95_diagonal_fraction: 0.007483764343161593
+    max_diagonal_fraction: 0.014534386894160672
+  - rotation_id: 13
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 4
+    - 0
+    - 3
+    - 6
+    - 5
+    - 1
+    - 2
+    mean_diagonal_fraction: 0.0037145362072535677
+    median_diagonal_fraction: 0.0034167252207321194
+    p95_diagonal_fraction: 0.007452604488625658
+    max_diagonal_fraction: 0.013572096181024066
+  - rotation_id: 14
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 7
+    - 4
+    - 0
+    - 2
+    - 6
+    - 5
+    - 1
+    mean_diagonal_fraction: 0.003713126870547221
+    median_diagonal_fraction: 0.0034217143270794436
+    p95_diagonal_fraction: 0.007487239272955806
+    max_diagonal_fraction: 0.013395937274352272
+  - rotation_id: 15
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 0
+    - 3
+    - 7
+    - 5
+    - 1
+    - 2
+    - 6
+    mean_diagonal_fraction: 0.00369835156982249
+    median_diagonal_fraction: 0.003420520975515576
+    p95_diagonal_fraction: 0.00740694928194579
+    max_diagonal_fraction: 0.014037168991708567
+  - rotation_id: 16
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 3
+    - 7
+    - 4
+    - 1
+    - 2
+    - 6
+    - 5
+    mean_diagonal_fraction: 0.003716910717951164
+    median_diagonal_fraction: 0.003430831176225583
+    p95_diagonal_fraction: 0.007451846603009373
+    max_diagonal_fraction: 0.014369690228083053
+  - rotation_id: 17
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 0
+    - 1
+    - 2
+    - 7
+    - 4
+    - 5
+    - 6
+    mean_diagonal_fraction: 0.003695274755783867
+    median_diagonal_fraction: 0.0033985616470844004
+    p95_diagonal_fraction: 0.0074540754876949306
+    max_diagonal_fraction: 0.013861676960376277
+  - rotation_id: 18
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 3
+    - 2
+    - 6
+    - 4
+    - 0
+    - 1
+    - 5
+    mean_diagonal_fraction: 0.0037333728709958622
+    median_diagonal_fraction: 0.003448416017421648
+    p95_diagonal_fraction: 0.007483764343161593
+    max_diagonal_fraction: 0.014534386894160672
+  - rotation_id: 19
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 4
+    - 5
+    - 1
+    - 3
+    - 7
+    - 6
+    - 2
+    mean_diagonal_fraction: 0.003716910717951164
+    median_diagonal_fraction: 0.003430831176225583
+    p95_diagonal_fraction: 0.007451846603009373
+    max_diagonal_fraction: 0.014369690228083053
+  - rotation_id: 20
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 7
+    - 6
+    - 5
+    - 0
+    - 3
+    - 2
+    - 1
+    mean_diagonal_fraction: 0.003701950364172147
+    median_diagonal_fraction: 0.0034177601975753217
+    p95_diagonal_fraction: 0.0074522429058714
+    max_diagonal_fraction: 0.013592137007688226
+  - rotation_id: 21
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    mean_diagonal_fraction: 0.00370030192144711
+    median_diagonal_fraction: 0.003406868346100269
+    p95_diagonal_fraction: 0.007408058413061407
+    max_diagonal_fraction: 0.013658141796696412
+  - rotation_id: 22
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 2
+    - 6
+    - 7
+    - 0
+    - 1
+    - 5
+    - 4
+    mean_diagonal_fraction: 0.003689085829971448
+    median_diagonal_fraction: 0.003397421607765733
+    p95_diagonal_fraction: 0.007415329380122242
+    max_diagonal_fraction: 0.013654322646290212
+  - rotation_id: 23
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 5
+    - 1
+    - 0
+    - 7
+    - 6
+    - 2
+    - 3
+    mean_diagonal_fraction: 0.003689085829971448
+    median_diagonal_fraction: 0.003397421607765733
+    p95_diagonal_fraction: 0.007415329380122242
+    max_diagonal_fraction: 0.013654322646290212
+- class_id: 9
+  name: brick_complete_10
+  mesh: data/bricks_corrected/brick_complete_10.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 2.6500015258789062
+  - 2.6499996185302734
+  - 2.6500000953674316
+  raw_threshold_candidate_count: 24
+  candidate_count: 24
+  selected_rotation_ids:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 20
+  - 21
+  - 22
+  - 23
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.004477113644213155
+    median_diagonal_fraction: 0.0041514098023078885
+    p95_diagonal_fraction: 0.008877603558718757
+    max_diagonal_fraction: 0.019087055455398634
+  - rotation_id: 2
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 7
+    - 3
+    - 2
+    - 5
+    - 4
+    - 0
+    - 1
+    mean_diagonal_fraction: 0.0046460433864360185
+    median_diagonal_fraction: 0.004297084202499385
+    p95_diagonal_fraction: 0.009042211711779114
+    max_diagonal_fraction: 0.018486459825699176
+  - rotation_id: 3
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 0
+    - 4
+    - 5
+    - 2
+    - 3
+    - 7
+    - 6
+    mean_diagonal_fraction: 0.004654258393223582
+    median_diagonal_fraction: 0.004315620770505824
+    p95_diagonal_fraction: 0.009023301585354925
+    max_diagonal_fraction: 0.01799201302600858
+  - rotation_id: 4
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 4
+    - 7
+    - 6
+    - 1
+    - 0
+    - 3
+    - 2
+    mean_diagonal_fraction: 0.004744124690694267
+    median_diagonal_fraction: 0.004439624269012621
+    p95_diagonal_fraction: 0.009126611255257502
+    max_diagonal_fraction: 0.019027501735810585
+  - rotation_id: 5
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 5
+    - 4
+    - 7
+    - 2
+    - 1
+    - 0
+    - 3
+    mean_diagonal_fraction: 0.004779944477892734
+    median_diagonal_fraction: 0.004483634667723709
+    p95_diagonal_fraction: 0.009146798294161011
+    max_diagonal_fraction: 0.017703133653430896
+  - rotation_id: 6
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 6
+    - 7
+    - 3
+    - 1
+    - 5
+    - 4
+    - 0
+    mean_diagonal_fraction: 0.004657095705807709
+    median_diagonal_fraction: 0.004308227500835203
+    p95_diagonal_fraction: 0.00901079161814228
+    max_diagonal_fraction: 0.016369790492507988
+  - rotation_id: 7
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 1
+    - 0
+    - 4
+    - 6
+    - 2
+    - 3
+    - 7
+    mean_diagonal_fraction: 0.004661134960028848
+    median_diagonal_fraction: 0.004297436079012311
+    p95_diagonal_fraction: 0.009016030779062337
+    max_diagonal_fraction: 0.01625979255097174
+  - rotation_id: 8
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 2
+    - 3
+    - 0
+    - 5
+    - 6
+    - 7
+    - 4
+    mean_diagonal_fraction: 0.0044642588751855694
+    median_diagonal_fraction: 0.004130863378091347
+    p95_diagonal_fraction: 0.008877913426634396
+    max_diagonal_fraction: 0.01730801964915847
+  - rotation_id: 9
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 1
+    - 5
+    - 6
+    - 3
+    - 0
+    - 4
+    - 7
+    mean_diagonal_fraction: 0.004661134960028848
+    median_diagonal_fraction: 0.004297436079012311
+    p95_diagonal_fraction: 0.009016030779062337
+    max_diagonal_fraction: 0.01625979255097174
+  - rotation_id: 10
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 2
+    - 1
+    - 5
+    - 7
+    - 3
+    - 0
+    - 4
+    mean_diagonal_fraction: 0.004694023150727109
+    median_diagonal_fraction: 0.004325893227947617
+    p95_diagonal_fraction: 0.009135371780607367
+    max_diagonal_fraction: 0.0192382976840574
+  - rotation_id: 11
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 5
+    - 6
+    - 2
+    - 0
+    - 4
+    - 7
+    - 3
+    mean_diagonal_fraction: 0.004659034800570438
+    median_diagonal_fraction: 0.004302206762486152
+    p95_diagonal_fraction: 0.00905655933228426
+    max_diagonal_fraction: 0.017687962874741676
+  - rotation_id: 12
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 6
+    - 2
+    - 1
+    - 4
+    - 7
+    - 3
+    - 0
+    mean_diagonal_fraction: 0.004678358658757163
+    median_diagonal_fraction: 0.00432597320057267
+    p95_diagonal_fraction: 0.009060464451692668
+    max_diagonal_fraction: 0.019590904387550505
+  - rotation_id: 13
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 4
+    - 0
+    - 3
+    - 6
+    - 5
+    - 1
+    - 2
+    mean_diagonal_fraction: 0.004657095705807709
+    median_diagonal_fraction: 0.004308227500835203
+    p95_diagonal_fraction: 0.00901079161814228
+    max_diagonal_fraction: 0.01636979049250799
+  - rotation_id: 14
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 7
+    - 4
+    - 0
+    - 2
+    - 6
+    - 5
+    - 1
+    mean_diagonal_fraction: 0.0046604199761933396
+    median_diagonal_fraction: 0.004305484395146594
+    p95_diagonal_fraction: 0.009054739838271451
+    max_diagonal_fraction: 0.017905198720746304
+  - rotation_id: 15
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 0
+    - 3
+    - 7
+    - 5
+    - 1
+    - 2
+    - 6
+    mean_diagonal_fraction: 0.004659034800570438
+    median_diagonal_fraction: 0.004302206762486152
+    p95_diagonal_fraction: 0.00905655933228426
+    max_diagonal_fraction: 0.017687962874741676
+  - rotation_id: 16
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 3
+    - 7
+    - 4
+    - 1
+    - 2
+    - 6
+    - 5
+    mean_diagonal_fraction: 0.004662307931342897
+    median_diagonal_fraction: 0.004293577744254792
+    p95_diagonal_fraction: 0.00906226540601784
+    max_diagonal_fraction: 0.01638624596615204
+  - rotation_id: 17
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 0
+    - 1
+    - 2
+    - 7
+    - 4
+    - 5
+    - 6
+    mean_diagonal_fraction: 0.004464258875185571
+    median_diagonal_fraction: 0.004130863378091347
+    p95_diagonal_fraction: 0.008877913426634396
+    max_diagonal_fraction: 0.01730801964915847
+  - rotation_id: 18
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 3
+    - 2
+    - 6
+    - 4
+    - 0
+    - 1
+    - 5
+    mean_diagonal_fraction: 0.004678358658757163
+    median_diagonal_fraction: 0.00432597320057267
+    p95_diagonal_fraction: 0.009060464451692668
+    max_diagonal_fraction: 0.019590904387550505
+  - rotation_id: 19
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 4
+    - 5
+    - 1
+    - 3
+    - 7
+    - 6
+    - 2
+    mean_diagonal_fraction: 0.004662307931342896
+    median_diagonal_fraction: 0.004293577744254792
+    p95_diagonal_fraction: 0.00906226540601784
+    max_diagonal_fraction: 0.01638624596615204
+  - rotation_id: 20
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 7
+    - 6
+    - 5
+    - 0
+    - 3
+    - 2
+    - 1
+    mean_diagonal_fraction: 0.004746246600218024
+    median_diagonal_fraction: 0.004463623224418298
+    p95_diagonal_fraction: 0.009097167153058921
+    max_diagonal_fraction: 0.019112016301305667
+  - rotation_id: 21
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    mean_diagonal_fraction: 0.004713933594411444
+    median_diagonal_fraction: 0.004404393066715478
+    p95_diagonal_fraction: 0.009086767145384917
+    max_diagonal_fraction: 0.019220213024581618
+  - rotation_id: 22
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 2
+    - 6
+    - 7
+    - 0
+    - 1
+    - 5
+    - 4
+    mean_diagonal_fraction: 0.004637418947067289
+    median_diagonal_fraction: 0.004274440542394698
+    p95_diagonal_fraction: 0.008995112094427472
+    max_diagonal_fraction: 0.01836901873840926
+  - rotation_id: 23
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 5
+    - 1
+    - 0
+    - 7
+    - 6
+    - 2
+    - 3
+    mean_diagonal_fraction: 0.004637418947067287
+    median_diagonal_fraction: 0.004274440542394698
+    p95_diagonal_fraction: 0.008995112094427472
+    max_diagonal_fraction: 0.01836901873840926
+- class_id: 10
+  name: brick_complete_11
+  mesh: data/bricks_corrected/brick_complete_11.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 3.2185258865356445
+  - 5.000000476837158
+  - 3.6000003814697266
+  raw_threshold_candidate_count: 2
+  candidate_count: 2
+  selected_rotation_ids:
+  - 0
+  - 21
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 21
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    mean_diagonal_fraction: 0.0031436203282476085
+    median_diagonal_fraction: 0.0028992766439143104
+    p95_diagonal_fraction: 0.006339382204764154
+    max_diagonal_fraction: 0.019531393883945796
+- class_id: 11
+  name: brick_complete_12
+  mesh: data/bricks_corrected/brick_complete_12.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 5.172029972076416
+  - 3.4837636947631836
+  - 5.0
+  raw_threshold_candidate_count: 1
+  candidate_count: 1
+  selected_rotation_ids:
+  - 0
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+- class_id: 12
+  name: brick_complete_13
+  mesh: data/bricks_corrected/brick_complete_13.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 3.5
+  - 5.0
+  - 3.6000001430511475
+  raw_threshold_candidate_count: 8
+  candidate_count: 8
+  selected_rotation_ids:
+  - 0
+  - 1
+  - 4
+  - 10
+  - 11
+  - 14
+  - 15
+  - 21
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.0022575931412555164
+    median_diagonal_fraction: 0.002133469553431604
+    p95_diagonal_fraction: 0.004404024362400899
+    max_diagonal_fraction: 0.007958509631255894
+  - rotation_id: 4
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 4
+    - 7
+    - 6
+    - 1
+    - 0
+    - 3
+    - 2
+    mean_diagonal_fraction: 0.0022902808514412617
+    median_diagonal_fraction: 0.0021708909845659635
+    p95_diagonal_fraction: 0.00440268928342409
+    max_diagonal_fraction: 0.007773914820458477
+  - rotation_id: 10
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 2
+    - 1
+    - 5
+    - 7
+    - 3
+    - 0
+    - 4
+    mean_diagonal_fraction: 0.00264209288661375
+    median_diagonal_fraction: 0.002299161218232625
+    p95_diagonal_fraction: 0.00626625963168312
+    max_diagonal_fraction: 0.0111639304486846
+  - rotation_id: 11
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 5
+    - 6
+    - 2
+    - 0
+    - 4
+    - 7
+    - 3
+    mean_diagonal_fraction: 0.0026248059141641745
+    median_diagonal_fraction: 0.002278557760608703
+    p95_diagonal_fraction: 0.006306559188135641
+    max_diagonal_fraction: 0.011772494041208763
+  - rotation_id: 14
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 7
+    - 4
+    - 0
+    - 2
+    - 6
+    - 5
+    - 1
+    mean_diagonal_fraction: 0.002626247241628155
+    median_diagonal_fraction: 0.0022799985967490903
+    p95_diagonal_fraction: 0.006385903936293671
+    max_diagonal_fraction: 0.010454043151101565
+  - rotation_id: 15
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 0
+    - 3
+    - 7
+    - 5
+    - 1
+    - 2
+    - 6
+    mean_diagonal_fraction: 0.002624805914164174
+    median_diagonal_fraction: 0.002278557760608703
+    p95_diagonal_fraction: 0.006306559188135641
+    max_diagonal_fraction: 0.011772494041208763
+  - rotation_id: 21
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    mean_diagonal_fraction: 0.002290903322122372
+    median_diagonal_fraction: 0.002162229871179675
+    p95_diagonal_fraction: 0.0044330702189697944
+    max_diagonal_fraction: 0.009017024496906549
+- class_id: 13
+  name: brick_complete_14
+  mesh: data/bricks_corrected/brick_complete_14.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 3.5
+  - 4.999999523162842
+  - 3.6000003814697266
+  raw_threshold_candidate_count: 8
+  candidate_count: 8
+  selected_rotation_ids:
+  - 0
+  - 1
+  - 4
+  - 10
+  - 11
+  - 14
+  - 15
+  - 21
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.0027428220791626354
+    median_diagonal_fraction: 0.0025346704861811437
+    p95_diagonal_fraction: 0.005501210134139935
+    max_diagonal_fraction: 0.011829907064574785
+  - rotation_id: 4
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 4
+    - 7
+    - 6
+    - 1
+    - 0
+    - 3
+    - 2
+    mean_diagonal_fraction: 0.002754793727298281
+    median_diagonal_fraction: 0.0025522713828725085
+    p95_diagonal_fraction: 0.0055165482699169295
+    max_diagonal_fraction: 0.011654997685687722
+  - rotation_id: 10
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 2
+    - 1
+    - 5
+    - 7
+    - 3
+    - 0
+    - 4
+    mean_diagonal_fraction: 0.0029571734348120696
+    median_diagonal_fraction: 0.0026492856620570944
+    p95_diagonal_fraction: 0.00634662784420502
+    max_diagonal_fraction: 0.012890037438971493
+  - rotation_id: 11
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 5
+    - 6
+    - 2
+    - 0
+    - 4
+    - 7
+    - 3
+    mean_diagonal_fraction: 0.0029385425045268944
+    median_diagonal_fraction: 0.0026179279544209914
+    p95_diagonal_fraction: 0.006256861446508451
+    max_diagonal_fraction: 0.013156556533594408
+  - rotation_id: 14
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 7
+    - 4
+    - 0
+    - 2
+    - 6
+    - 5
+    - 1
+    mean_diagonal_fraction: 0.0029342512699906684
+    median_diagonal_fraction: 0.002603200348223019
+    p95_diagonal_fraction: 0.006315116782484525
+    max_diagonal_fraction: 0.01175001362419697
+  - rotation_id: 15
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 0
+    - 3
+    - 7
+    - 5
+    - 1
+    - 2
+    - 6
+    mean_diagonal_fraction: 0.002938542504526895
+    median_diagonal_fraction: 0.0026179279544209914
+    p95_diagonal_fraction: 0.006256861446508451
+    max_diagonal_fraction: 0.013156556533594408
+  - rotation_id: 21
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    mean_diagonal_fraction: 0.002749800148699696
+    median_diagonal_fraction: 0.0025390352011466872
+    p95_diagonal_fraction: 0.005556398771655162
+    max_diagonal_fraction: 0.01145690968539273
+- class_id: 14
+  name: brick_complete_15
+  mesh: data/bricks_corrected/brick_complete_15.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 3.5
+  - 5.0
+  - 3.6000003814697266
+  raw_threshold_candidate_count: 2
+  candidate_count: 2
+  selected_rotation_ids:
+  - 0
+  - 1
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.0031948559083478756
+    median_diagonal_fraction: 0.0029739143519359164
+    p95_diagonal_fraction: 0.006237418075803433
+    max_diagonal_fraction: 0.012559558575431317
+- class_id: 15
+  name: brick_complete_16
+  mesh: data/bricks_corrected/brick_complete_16.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 3.5
+  - 5.0
+  - 3.5999999046325684
+  raw_threshold_candidate_count: 20
+  candidate_count: 12
+  selected_rotation_ids:
+  - 0
+  - 1
+  - 4
+  - 6
+  - 7
+  - 9
+  - 12
+  - 13
+  - 16
+  - 18
+  - 19
+  - 21
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.0031928118534503723
+    median_diagonal_fraction: 0.00294674087442974
+    p95_diagonal_fraction: 0.006411177361179626
+    max_diagonal_fraction: 0.013874448690557872
+  - rotation_id: 4
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 4
+    - 7
+    - 6
+    - 1
+    - 0
+    - 3
+    - 2
+    mean_diagonal_fraction: 0.003178469614024225
+    median_diagonal_fraction: 0.0029416279108752576
+    p95_diagonal_fraction: 0.006416330853129728
+    max_diagonal_fraction: 0.012099164674582495
+  - rotation_id: 6
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 6
+    - 7
+    - 3
+    - 1
+    - 5
+    - 4
+    - 0
+    mean_diagonal_fraction: 0.006788020050785485
+    median_diagonal_fraction: 0.003149127374936935
+    p95_diagonal_fraction: 0.02731753042802201
+    max_diagonal_fraction: 0.10610143752719128
+  - rotation_id: 7
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 1
+    - 0
+    - 4
+    - 6
+    - 2
+    - 3
+    - 7
+    mean_diagonal_fraction: 0.006776001175666754
+    median_diagonal_fraction: 0.003133277707183925
+    p95_diagonal_fraction: 0.027195353522869777
+    max_diagonal_fraction: 0.10609782250497303
+  - rotation_id: 9
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 1
+    - 5
+    - 6
+    - 3
+    - 0
+    - 4
+    - 7
+    mean_diagonal_fraction: 0.006776001175666752
+    median_diagonal_fraction: 0.0031332777071839246
+    p95_diagonal_fraction: 0.027195353522869774
+    max_diagonal_fraction: 0.10609782250497303
+  - rotation_id: 12
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 6
+    - 2
+    - 1
+    - 4
+    - 7
+    - 3
+    - 0
+    mean_diagonal_fraction: 0.006773078678927485
+    median_diagonal_fraction: 0.0031462385099881307
+    p95_diagonal_fraction: 0.027292600077575755
+    max_diagonal_fraction: 0.1062789709756246
+  - rotation_id: 13
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 4
+    - 0
+    - 3
+    - 6
+    - 5
+    - 1
+    - 2
+    mean_diagonal_fraction: 0.006788020050785482
+    median_diagonal_fraction: 0.0031491273749369355
+    p95_diagonal_fraction: 0.02731753042802201
+    max_diagonal_fraction: 0.10610143752719128
+  - rotation_id: 16
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 3
+    - 7
+    - 4
+    - 1
+    - 2
+    - 6
+    - 5
+    mean_diagonal_fraction: 0.00675469449693134
+    median_diagonal_fraction: 0.003136457484660622
+    p95_diagonal_fraction: 0.027164183782936197
+    max_diagonal_fraction: 0.10627989081654586
+  - rotation_id: 18
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 3
+    - 2
+    - 6
+    - 4
+    - 0
+    - 1
+    - 5
+    mean_diagonal_fraction: 0.006773078678927485
+    median_diagonal_fraction: 0.0031462385099881307
+    p95_diagonal_fraction: 0.027292600077575755
+    max_diagonal_fraction: 0.1062789709756246
+  - rotation_id: 19
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 4
+    - 5
+    - 1
+    - 3
+    - 7
+    - 6
+    - 2
+    mean_diagonal_fraction: 0.00675469449693134
+    median_diagonal_fraction: 0.003136457484660622
+    p95_diagonal_fraction: 0.027164183782936197
+    max_diagonal_fraction: 0.10627989081654586
+  - rotation_id: 21
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    mean_diagonal_fraction: 0.0031761474594186765
+    median_diagonal_fraction: 0.0029260839515110695
+    p95_diagonal_fraction: 0.006413385537756469
+    max_diagonal_fraction: 0.01329670050253128
+- class_id: 16
+  name: brick_complete_17
+  mesh: data/bricks_corrected/brick_complete_17.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 3.5
+  - 5.0
+  - 3.5999999046325684
+  raw_threshold_candidate_count: 4
+  candidate_count: 4
+  selected_rotation_ids:
+  - 0
+  - 1
+  - 4
+  - 21
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.004682402454318541
+    median_diagonal_fraction: 0.0035223435279751734
+    p95_diagonal_fraction: 0.01330253827461181
+    max_diagonal_fraction: 0.017387057739499213
+  - rotation_id: 4
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 4
+    - 7
+    - 6
+    - 1
+    - 0
+    - 3
+    - 2
+    mean_diagonal_fraction: 0.0032717243908496323
+    median_diagonal_fraction: 0.0030125557248391393
+    p95_diagonal_fraction: 0.006489300880741403
+    max_diagonal_fraction: 0.01276579676612398
+  - rotation_id: 21
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    mean_diagonal_fraction: 0.004659493792344419
+    median_diagonal_fraction: 0.0035141659072055933
+    p95_diagonal_fraction: 0.01313280717518343
+    max_diagonal_fraction: 0.01725273857540896
+- class_id: 17
+  name: brick_complete_18
+  mesh: data/bricks_corrected/brick_complete_18.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 3.5
+  - 5.0
+  - 3.5999999046325684
+  raw_threshold_candidate_count: 4
+  candidate_count: 4
+  selected_rotation_ids:
+  - 0
+  - 1
+  - 8
+  - 17
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.0033929037390927016
+    median_diagonal_fraction: 0.003162661844104034
+    p95_diagonal_fraction: 0.0067006148786073515
+    max_diagonal_fraction: 0.012608842059584804
+  - rotation_id: 8
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 2
+    - 3
+    - 0
+    - 5
+    - 6
+    - 7
+    - 4
+    mean_diagonal_fraction: 0.007118586558820286
+    median_diagonal_fraction: 0.00327631371569173
+    p95_diagonal_fraction: 0.02940707782597626
+    max_diagonal_fraction: 0.10621720134670358
+  - rotation_id: 17
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 0
+    - 1
+    - 2
+    - 7
+    - 4
+    - 5
+    - 6
+    mean_diagonal_fraction: 0.007118586558820285
+    median_diagonal_fraction: 0.00327631371569173
+    p95_diagonal_fraction: 0.02940707782597626
+    max_diagonal_fraction: 0.10621720134670358
+- class_id: 18
+  name: brick_complete_19
+  mesh: data/bricks_corrected/brick_complete_19.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 5.6108012199401855
+  - 5.0
+  - 3.6000001430511475
+  raw_threshold_candidate_count: 8
+  candidate_count: 8
+  selected_rotation_ids:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 21
+  - 22
+  - 23
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.003596191307963908
+    median_diagonal_fraction: 0.003322924813384722
+    p95_diagonal_fraction: 0.007241696437679757
+    max_diagonal_fraction: 0.013547737830302234
+  - rotation_id: 2
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 7
+    - 3
+    - 2
+    - 5
+    - 4
+    - 0
+    - 1
+    mean_diagonal_fraction: 0.00675180582632878
+    median_diagonal_fraction: 0.0035143002030944073
+    p95_diagonal_fraction: 0.02969417825623347
+    max_diagonal_fraction: 0.08474757441449278
+  - rotation_id: 3
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 0
+    - 4
+    - 5
+    - 2
+    - 3
+    - 7
+    - 6
+    mean_diagonal_fraction: 0.00674803016383775
+    median_diagonal_fraction: 0.003488529412991843
+    p95_diagonal_fraction: 0.029808944790762033
+    max_diagonal_fraction: 0.08475985636786083
+  - rotation_id: 4
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 4
+    - 7
+    - 6
+    - 1
+    - 0
+    - 3
+    - 2
+    mean_diagonal_fraction: 0.00359096264184851
+    median_diagonal_fraction: 0.003314109991757911
+    p95_diagonal_fraction: 0.007248794550442677
+    max_diagonal_fraction: 0.014237533443199505
+  - rotation_id: 21
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    mean_diagonal_fraction: 0.0036011638129381496
+    median_diagonal_fraction: 0.0033208915859733864
+    p95_diagonal_fraction: 0.007192454484656088
+    max_diagonal_fraction: 0.015187346870806692
+  - rotation_id: 22
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 2
+    - 6
+    - 7
+    - 0
+    - 1
+    - 5
+    - 4
+    mean_diagonal_fraction: 0.006754823193712091
+    median_diagonal_fraction: 0.003515364342851728
+    p95_diagonal_fraction: 0.029606204478614503
+    max_diagonal_fraction: 0.08461036092877461
+  - rotation_id: 23
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 5
+    - 1
+    - 0
+    - 7
+    - 6
+    - 2
+    - 3
+    mean_diagonal_fraction: 0.006754823193712091
+    median_diagonal_fraction: 0.003515364342851728
+    p95_diagonal_fraction: 0.029606204478614503
+    max_diagonal_fraction: 0.08461036092877461
+- class_id: 19
+  name: brick_complete_20
+  mesh: data/bricks_corrected/brick_complete_20.stl
+  sample_count: 20000
+  mesh_extents_model_unit:
+  - 5.0
+  - 5.0
+  - 5.0
+  raw_threshold_candidate_count: 24
+  candidate_count: 24
+  selected_rotation_ids:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 20
+  - 21
+  - 22
+  - 23
+  status: auto_candidates_need_human_review
+  candidates:
+  - rotation_id: 0
+    identity: true
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    mean_diagonal_fraction: 0.0
+    median_diagonal_fraction: 0.0
+    p95_diagonal_fraction: 0.0
+    max_diagonal_fraction: 0.0
+  - rotation_id: 1
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 3
+    - 0
+    - 1
+    - 6
+    - 7
+    - 4
+    - 5
+    mean_diagonal_fraction: 0.0021030718401741887
+    median_diagonal_fraction: 0.0019777516215443588
+    p95_diagonal_fraction: 0.004103390104806746
+    max_diagonal_fraction: 0.007680169662270541
+  - rotation_id: 2
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 7
+    - 3
+    - 2
+    - 5
+    - 4
+    - 0
+    - 1
+    mean_diagonal_fraction: 0.0020880103892333512
+    median_diagonal_fraction: 0.0019610431737494814
+    p95_diagonal_fraction: 0.00406142758429502
+    max_diagonal_fraction: 0.007290025858628084
+  - rotation_id: 3
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 0
+    - 4
+    - 5
+    - 2
+    - 3
+    - 7
+    - 6
+    mean_diagonal_fraction: 0.002097592525254638
+    median_diagonal_fraction: 0.0019579533986484087
+    p95_diagonal_fraction: 0.00408852664874094
+    max_diagonal_fraction: 0.0076599461484862874
+  - rotation_id: 4
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 4
+    - 7
+    - 6
+    - 1
+    - 0
+    - 3
+    - 2
+    mean_diagonal_fraction: 0.002090885406299209
+    median_diagonal_fraction: 0.001966100495026643
+    p95_diagonal_fraction: 0.004049432281513952
+    max_diagonal_fraction: 0.007427854047870765
+  - rotation_id: 5
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 5
+    - 4
+    - 7
+    - 2
+    - 1
+    - 0
+    - 3
+    mean_diagonal_fraction: 0.0020755493111445445
+    median_diagonal_fraction: 0.0019449392473040933
+    p95_diagonal_fraction: 0.004077611820432003
+    max_diagonal_fraction: 0.007266062896516658
+  - rotation_id: 6
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 6
+    - 7
+    - 3
+    - 1
+    - 5
+    - 4
+    - 0
+    mean_diagonal_fraction: 0.002089343773713041
+    median_diagonal_fraction: 0.0019647735273998685
+    p95_diagonal_fraction: 0.004070241382496403
+    max_diagonal_fraction: 0.007594374441965829
+  - rotation_id: 7
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 1
+    - 0
+    - 4
+    - 6
+    - 2
+    - 3
+    - 7
+    mean_diagonal_fraction: 0.0020965878656886675
+    median_diagonal_fraction: 0.0019676306514517404
+    p95_diagonal_fraction: 0.004067150538253776
+    max_diagonal_fraction: 0.007417211676503778
+  - rotation_id: 8
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 2
+    - 3
+    - 0
+    - 5
+    - 6
+    - 7
+    - 4
+    mean_diagonal_fraction: 0.0020881192385863445
+    median_diagonal_fraction: 0.0019615248136983744
+    p95_diagonal_fraction: 0.004071828638809369
+    max_diagonal_fraction: 0.007365596905112657
+  - rotation_id: 9
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 2
+    - 1
+    - 5
+    - 6
+    - 3
+    - 0
+    - 4
+    - 7
+    mean_diagonal_fraction: 0.0020965878656886675
+    median_diagonal_fraction: 0.0019676306514517404
+    p95_diagonal_fraction: 0.004067150538253777
+    max_diagonal_fraction: 0.00741721167650378
+  - rotation_id: 10
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - -1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 6
+    - 2
+    - 1
+    - 5
+    - 7
+    - 3
+    - 0
+    - 4
+    mean_diagonal_fraction: 0.002086507140428008
+    median_diagonal_fraction: 0.0019655625380788737
+    p95_diagonal_fraction: 0.004072490007174955
+    max_diagonal_fraction: 0.0074739348533432335
+  - rotation_id: 11
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 1
+    - 5
+    - 6
+    - 2
+    - 0
+    - 4
+    - 7
+    - 3
+    mean_diagonal_fraction: 0.0020961436565937828
+    median_diagonal_fraction: 0.001976934274532282
+    p95_diagonal_fraction: 0.004070455339941029
+    max_diagonal_fraction: 0.00762716447237911
+  - rotation_id: 12
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - -1
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 5
+    - 6
+    - 2
+    - 1
+    - 4
+    - 7
+    - 3
+    - 0
+    mean_diagonal_fraction: 0.002094363523723019
+    median_diagonal_fraction: 0.001977627131154589
+    p95_diagonal_fraction: 0.004073639831224512
+    max_diagonal_fraction: 0.007302283250009827
+  - rotation_id: 13
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 4
+    - 0
+    - 3
+    - 6
+    - 5
+    - 1
+    - 2
+    mean_diagonal_fraction: 0.002089343773713041
+    median_diagonal_fraction: 0.001964773527399869
+    p95_diagonal_fraction: 0.004070241382496403
+    max_diagonal_fraction: 0.007594374441965829
+  - rotation_id: 14
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - -1
+      - 0
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 7
+    - 4
+    - 0
+    - 2
+    - 6
+    - 5
+    - 1
+    mean_diagonal_fraction: 0.0020878763638875765
+    median_diagonal_fraction: 0.0019469886818075355
+    p95_diagonal_fraction: 0.0040807102524683045
+    max_diagonal_fraction: 0.007080135110057582
+  - rotation_id: 15
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 0
+    - 3
+    - 7
+    - 5
+    - 1
+    - 2
+    - 6
+    mean_diagonal_fraction: 0.002096143656593783
+    median_diagonal_fraction: 0.001976934274532282
+    p95_diagonal_fraction: 0.004070455339941029
+    max_diagonal_fraction: 0.00762716447237911
+  - rotation_id: 16
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 0
+      - 1
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 3
+    - 7
+    - 4
+    - 1
+    - 2
+    - 6
+    - 5
+    mean_diagonal_fraction: 0.0020816572308504215
+    median_diagonal_fraction: 0.0019574914238673683
+    p95_diagonal_fraction: 0.004042064891893174
+    max_diagonal_fraction: 0.007532855647877369
+  - rotation_id: 17
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - -1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 0
+    - 1
+    - 2
+    - 7
+    - 4
+    - 5
+    - 6
+    mean_diagonal_fraction: 0.002088119238586345
+    median_diagonal_fraction: 0.0019615248136983744
+    p95_diagonal_fraction: 0.004071828638809369
+    max_diagonal_fraction: 0.007365596905112657
+  - rotation_id: 18
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - -1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - -1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 3
+    - 2
+    - 6
+    - 4
+    - 0
+    - 1
+    - 5
+    mean_diagonal_fraction: 0.002094363523723019
+    median_diagonal_fraction: 0.001977627131154589
+    p95_diagonal_fraction: 0.004073639831224513
+    max_diagonal_fraction: 0.007302283250009827
+  - rotation_id: 19
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 1
+      - 0
+      - 0
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 0
+    - 4
+    - 5
+    - 1
+    - 3
+    - 7
+    - 6
+    - 2
+    mean_diagonal_fraction: 0.0020816572308504215
+    median_diagonal_fraction: 0.0019574914238673683
+    p95_diagonal_fraction: 0.004042064891893174
+    max_diagonal_fraction: 0.007532855647877369
+  - rotation_id: 20
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 0
+      - 1
+      - 0
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 7
+    - 6
+    - 5
+    - 0
+    - 3
+    - 2
+    - 1
+    mean_diagonal_fraction: 0.0020817602422337016
+    median_diagonal_fraction: 0.0019625175204709723
+    p95_diagonal_fraction: 0.004061035583844533
+    max_diagonal_fraction: 0.00751727173856025
+  - rotation_id: 21
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - -1
+      - 0
+    - - 0
+      - 0
+      - -1
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    - 0
+    mean_diagonal_fraction: 0.002080112439779945
+    median_diagonal_fraction: 0.0019471533425735974
+    p95_diagonal_fraction: 0.004071595247969019
+    max_diagonal_fraction: 0.007355736427921375
+  - rotation_id: 22
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - -1
+    - - 0
+      - 1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - -1.0
+      - 0.0
+    - - 0.0
+      - 1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 3
+    - 2
+    - 6
+    - 7
+    - 0
+    - 1
+    - 5
+    - 4
+    mean_diagonal_fraction: 0.0020826372028070897
+    median_diagonal_fraction: 0.0019587998710222476
+    p95_diagonal_fraction: 0.00404765329949868
+    max_diagonal_fraction: 0.007105196906166106
+  - rotation_id: 23
+    identity: false
+    raw_threshold_pass: true
+    rotation_matrix:
+    - - 1
+      - 0
+      - 0
+    - - 0
+      - 0
+      - 1
+    - - 0
+      - -1
+      - 0
+    transform_model_to_equivalent_model:
+    - - 1.0
+      - 0.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 1.0
+      - 0.0
+    - - 0.0
+      - -1.0
+      - 0.0
+      - 0.0
+    - - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+    box_corner_permutation:
+    - 4
+    - 5
+    - 1
+    - 0
+    - 7
+    - 6
+    - 2
+    - 3
+    mean_diagonal_fraction: 0.00208263720280709
+    median_diagonal_fraction: 0.0019587998710222476
+    p95_diagonal_fraction: 0.004047653299498679
+    max_diagonal_fraction: 0.007105196906166106

@@ -1,0 +1,524 @@
+{
+  "weights": "D:\\ASD_BrickRecognition\\final_results\\monocular_pose_best.pt",
+  "images": "D:\\ASD_BrickRecognition\\data\\demo_monocular_pose_v1\\yolo_pose\\images\\val",
+  "settings": {
+    "weights": ".\\final_results\\monocular_pose_best.pt",
+    "images": "data/demo_monocular_pose_v1/yolo_pose/images/val",
+    "raw": "data/demo_monocular_pose_v1/raw",
+    "output": ".\\final_results\\monocular_pose_symmetry_candidate_evaluation.json",
+    "conf": 0.1,
+    "nms_iou": 0.7,
+    "match_iou": 0.25,
+    "keypoint_conf": 0.1,
+    "max_reprojection_error": 12.0,
+    "pnp_method": "sqpnp",
+    "symmetry_candidates": "configs/symmetry_candidates.yaml",
+    "imgsz": 640,
+    "device": "0",
+    "max_images": 0
+  },
+  "counts": {
+    "images_evaluated": 400,
+    "ground_truth_instances": 582,
+    "predictions": 896,
+    "matched_instances": 428,
+    "pnp_nonidentity_symmetry_selected": 295,
+    "pnp_success": 413,
+    "pnp_failed": 15
+  },
+  "rates": {
+    "detection_match_recall": 0.7353951890034365,
+    "pnp_success_per_ground_truth": 0.7096219931271478,
+    "pnp_success_per_match": 0.9649532710280374,
+    "pose_within_2mm_5deg_per_pnp": 0.0,
+    "pose_within_5mm_10deg_per_pnp": 0.0
+  },
+  "translation_error_mm": {
+    "mean": 92.7719437588317,
+    "median": 81.56719407658443,
+    "p90": 166.54679997570196,
+    "max": 647.2414172739436
+  },
+  "rotation_error_deg_raw": {
+    "mean": 121.2619531815045,
+    "median": 128.5695833943088,
+    "p90": 167.17320933267465,
+    "max": 179.85628127014385
+  },
+  "rotation_error_deg_symmetry_candidate_aware": {
+    "mean": 69.8970139381394,
+    "median": 60.20843141865731,
+    "p90": 126.88938048261218,
+    "max": 172.24999288985939
+  },
+  "reprojection_rmse_px": {
+    "mean": 5.9527181669846065,
+    "median": 5.90155724666673,
+    "p90": 7.658911655433145,
+    "max": 16.578513281948652
+  },
+  "matched_keypoint_error_px": {
+    "mean": 127.38861444241613,
+    "median": 129.10327956579317,
+    "p90": 195.2361757930732,
+    "max": 319.2074993160541
+  },
+  "matched_keypoint_error_bbox_fraction": {
+    "mean": 0.48806749082898915,
+    "median": 0.4995381806450596,
+    "p90": 0.7153257301086782,
+    "max": 1.2508658833690944
+  },
+  "set_matched_keypoint_error_px": {
+    "mean": 109.3536779397799,
+    "median": 110.72960773119496,
+    "p90": 175.98693471555967,
+    "max": 311.0975168640152
+  },
+  "set_matched_keypoint_error_bbox_fraction": {
+    "mean": 0.414373758104174,
+    "median": 0.4297850590551348,
+    "p90": 0.6270178076697945,
+    "max": 0.8965356759605908
+  },
+  "rotation_metric_note": "Raw rotation error does not yet quotient object symmetries and can over-penalize symmetric bricks.",
+  "per_class": {
+    "0": {
+      "name": "brick_complete_01",
+      "ground_truth": 32,
+      "matched": 20,
+      "pnp_success": 17,
+      "translation_error_mm": {
+        "mean": 26.244479930349375,
+        "median": 16.328503285003983,
+        "p90": 58.879237886871486,
+        "max": 95.09421742379386
+      },
+      "rotation_error_deg": {
+        "mean": 106.58012087479206,
+        "median": 109.0645076775041,
+        "p90": 173.60439802321906,
+        "max": 178.57007839808594
+      }
+    },
+    "1": {
+      "name": "brick_complete_02",
+      "ground_truth": 30,
+      "matched": 19,
+      "pnp_success": 19,
+      "translation_error_mm": {
+        "mean": 59.86724703064909,
+        "median": 46.63599425490549,
+        "p90": 113.36231583531679,
+        "max": 131.93089169352885
+      },
+      "rotation_error_deg": {
+        "mean": 124.8386875804403,
+        "median": 134.67442998139938,
+        "p90": 170.0375134846619,
+        "max": 172.85305946377002
+      }
+    },
+    "2": {
+      "name": "brick_complete_03",
+      "ground_truth": 31,
+      "matched": 21,
+      "pnp_success": 21,
+      "translation_error_mm": {
+        "mean": 63.295341893488775,
+        "median": 43.77539850747152,
+        "p90": 89.73961251371459,
+        "max": 282.75759431335166
+      },
+      "rotation_error_deg": {
+        "mean": 128.4216713176394,
+        "median": 133.93629517748602,
+        "p90": 154.1785986929711,
+        "max": 179.24532418390876
+      }
+    },
+    "3": {
+      "name": "brick_complete_04",
+      "ground_truth": 31,
+      "matched": 25,
+      "pnp_success": 25,
+      "translation_error_mm": {
+        "mean": 46.086812697139486,
+        "median": 41.44547000571906,
+        "p90": 76.92608694812033,
+        "max": 109.35441239821304
+      },
+      "rotation_error_deg": {
+        "mean": 136.66746117156953,
+        "median": 149.15883002948976,
+        "p90": 177.31779667183346,
+        "max": 179.85628127014385
+      }
+    },
+    "4": {
+      "name": "brick_complete_05",
+      "ground_truth": 26,
+      "matched": 23,
+      "pnp_success": 13,
+      "translation_error_mm": {
+        "mean": 21.07085634430866,
+        "median": 14.442850411509404,
+        "p90": 38.83337305402979,
+        "max": 66.32674947773845
+      },
+      "rotation_error_deg": {
+        "mean": 106.3145963895153,
+        "median": 102.4106614720292,
+        "p90": 138.7334823812204,
+        "max": 172.24999288985939
+      }
+    },
+    "5": {
+      "name": "brick_complete_06",
+      "ground_truth": 27,
+      "matched": 7,
+      "pnp_success": 7,
+      "translation_error_mm": {
+        "mean": 91.1010713297154,
+        "median": 89.923416283145,
+        "p90": 114.37535679466771,
+        "max": 131.14235187316183
+      },
+      "rotation_error_deg": {
+        "mean": 140.4978253296738,
+        "median": 150.4354474498143,
+        "p90": 162.07841094908963,
+        "max": 162.33747738702434
+      }
+    },
+    "6": {
+      "name": "brick_complete_07",
+      "ground_truth": 31,
+      "matched": 24,
+      "pnp_success": 24,
+      "translation_error_mm": {
+        "mean": 66.93060938309634,
+        "median": 66.29661072151009,
+        "p90": 91.52722685101311,
+        "max": 123.23720806273013
+      },
+      "rotation_error_deg": {
+        "mean": 99.55670569119616,
+        "median": 96.71965865325953,
+        "p90": 150.40176140412927,
+        "max": 160.51632981431476
+      }
+    },
+    "7": {
+      "name": "brick_complete_08",
+      "ground_truth": 32,
+      "matched": 28,
+      "pnp_success": 28,
+      "translation_error_mm": {
+        "mean": 33.70859908032098,
+        "median": 28.500243821193656,
+        "p90": 59.43162105230083,
+        "max": 79.05104461929609
+      },
+      "rotation_error_deg": {
+        "mean": 126.9374764073789,
+        "median": 134.74509810263038,
+        "p90": 170.10300914308158,
+        "max": 174.4168096801704
+      }
+    },
+    "8": {
+      "name": "brick_complete_09",
+      "ground_truth": 26,
+      "matched": 20,
+      "pnp_success": 20,
+      "translation_error_mm": {
+        "mean": 95.09954241563592,
+        "median": 89.15993771516398,
+        "p90": 146.79635146746082,
+        "max": 240.0078770536035
+      },
+      "rotation_error_deg": {
+        "mean": 129.2442288427348,
+        "median": 132.63751284562562,
+        "p90": 172.6031459451972,
+        "max": 179.65950595642784
+      }
+    },
+    "9": {
+      "name": "brick_complete_10",
+      "ground_truth": 23,
+      "matched": 18,
+      "pnp_success": 18,
+      "translation_error_mm": {
+        "mean": 99.49650463734062,
+        "median": 117.19313504396695,
+        "p90": 142.57729816220973,
+        "max": 146.52698963424078
+      },
+      "rotation_error_deg": {
+        "mean": 127.1739839065963,
+        "median": 123.9280851283657,
+        "p90": 163.63602349699255,
+        "max": 173.86343780769894
+      }
+    },
+    "10": {
+      "name": "brick_complete_11",
+      "ground_truth": 33,
+      "matched": 24,
+      "pnp_success": 23,
+      "translation_error_mm": {
+        "mean": 151.87867040613082,
+        "median": 116.97675728018923,
+        "p90": 230.81910485931195,
+        "max": 647.2414172739436
+      },
+      "rotation_error_deg": {
+        "mean": 102.69780291806242,
+        "median": 101.23363842939654,
+        "p90": 163.8258377320726,
+        "max": 172.8492732383075
+      }
+    },
+    "11": {
+      "name": "brick_complete_12",
+      "ground_truth": 31,
+      "matched": 24,
+      "pnp_success": 24,
+      "translation_error_mm": {
+        "mean": 104.18342711113041,
+        "median": 91.46418271169563,
+        "p90": 195.78254137626175,
+        "max": 217.8506887549375
+      },
+      "rotation_error_deg": {
+        "mean": 125.54805159036512,
+        "median": 140.53549566694664,
+        "p90": 163.92783270666067,
+        "max": 171.15950195179568
+      }
+    },
+    "12": {
+      "name": "brick_complete_13",
+      "ground_truth": 28,
+      "matched": 20,
+      "pnp_success": 20,
+      "translation_error_mm": {
+        "mean": 121.89955996226817,
+        "median": 101.83263396449905,
+        "p90": 226.933045069779,
+        "max": 285.3796265463661
+      },
+      "rotation_error_deg": {
+        "mean": 117.71460048769964,
+        "median": 112.43255007774926,
+        "p90": 151.28441126698684,
+        "max": 176.25338406100354
+      }
+    },
+    "13": {
+      "name": "brick_complete_14",
+      "ground_truth": 33,
+      "matched": 27,
+      "pnp_success": 27,
+      "translation_error_mm": {
+        "mean": 124.37343943027525,
+        "median": 99.88722718648819,
+        "p90": 237.93325882676035,
+        "max": 392.64568438219624
+      },
+      "rotation_error_deg": {
+        "mean": 113.89376690595715,
+        "median": 127.78263889240066,
+        "p90": 160.4529326057902,
+        "max": 176.05365757242902
+      }
+    },
+    "14": {
+      "name": "brick_complete_15",
+      "ground_truth": 22,
+      "matched": 21,
+      "pnp_success": 20,
+      "translation_error_mm": {
+        "mean": 95.45333783937205,
+        "median": 84.94317916018036,
+        "p90": 134.5453132527414,
+        "max": 198.7978061176464
+      },
+      "rotation_error_deg": {
+        "mean": 120.44109506646225,
+        "median": 129.57242564922416,
+        "p90": 152.98487330150783,
+        "max": 164.65755178774285
+      }
+    },
+    "15": {
+      "name": "brick_complete_16",
+      "ground_truth": 28,
+      "matched": 9,
+      "pnp_success": 9,
+      "translation_error_mm": {
+        "mean": 113.92972049021215,
+        "median": 110.47596475033781,
+        "p90": 149.1387690946981,
+        "max": 236.15091326695483
+      },
+      "rotation_error_deg": {
+        "mean": 147.65333710146368,
+        "median": 150.66343154603152,
+        "p90": 174.5971715336034,
+        "max": 174.78998053289715
+      }
+    },
+    "16": {
+      "name": "brick_complete_17",
+      "ground_truth": 29,
+      "matched": 25,
+      "pnp_success": 25,
+      "translation_error_mm": {
+        "mean": 120.90279245176436,
+        "median": 125.0638634609927,
+        "p90": 184.75546679845422,
+        "max": 242.30958492643035
+      },
+      "rotation_error_deg": {
+        "mean": 134.91869847260716,
+        "median": 146.4462016723188,
+        "p90": 167.07162850797968,
+        "max": 172.00930004125075
+      }
+    },
+    "17": {
+      "name": "brick_complete_18",
+      "ground_truth": 20,
+      "matched": 13,
+      "pnp_success": 13,
+      "translation_error_mm": {
+        "mean": 135.7412654532043,
+        "median": 122.49892541445324,
+        "p90": 175.8039493569197,
+        "max": 286.6670127227635
+      },
+      "rotation_error_deg": {
+        "mean": 122.80491823823482,
+        "median": 132.44702481490424,
+        "p90": 149.99063155286535,
+        "max": 163.3534952249421
+      }
+    },
+    "18": {
+      "name": "brick_complete_19",
+      "ground_truth": 39,
+      "matched": 37,
+      "pnp_success": 37,
+      "translation_error_mm": {
+        "mean": 121.62864122749677,
+        "median": 113.22704785216236,
+        "p90": 168.7769028986222,
+        "max": 216.83768170375032
+      },
+      "rotation_error_deg": {
+        "mean": 117.39563794413378,
+        "median": 128.0331435028226,
+        "p90": 160.84278949604553,
+        "max": 173.23007335922998
+      }
+    },
+    "19": {
+      "name": "brick_complete_20",
+      "ground_truth": 30,
+      "matched": 23,
+      "pnp_success": 23,
+      "translation_error_mm": {
+        "mean": 134.06471726616815,
+        "median": 125.12988973223483,
+        "p90": 176.83167486499158,
+        "max": 312.7022799251392
+      },
+      "rotation_error_deg": {
+        "mean": 119.35862891195923,
+        "median": 126.46410383629946,
+        "p90": 158.89458506028518,
+        "max": 178.48184444177545
+      }
+    }
+  },
+  "failure_examples": [
+    {
+      "image": "brick_complete_01_0023.png",
+      "class_id": 0,
+      "reason": "solvePnPRansac could not find a valid pose"
+    },
+    {
+      "image": "brick_complete_01_0034.png",
+      "class_id": 0,
+      "reason": "solvePnPRansac could not find a valid pose"
+    },
+    {
+      "image": "brick_complete_01_0076.png",
+      "class_id": 0,
+      "reason": "solvePnPRansac could not find a valid pose"
+    },
+    {
+      "image": "brick_complete_01_0089.png",
+      "class_id": 4,
+      "reason": "solvePnPRansac could not find a valid pose"
+    },
+    {
+      "image": "brick_complete_05_0013.png",
+      "class_id": 4,
+      "reason": "solvePnPRansac could not find a valid pose"
+    },
+    {
+      "image": "brick_complete_05_0029.png",
+      "class_id": 4,
+      "reason": "solvePnPRansac could not find a valid pose"
+    },
+    {
+      "image": "brick_complete_05_0030.png",
+      "class_id": 4,
+      "reason": "solvePnPRansac could not find a valid pose"
+    },
+    {
+      "image": "brick_complete_05_0042.png",
+      "class_id": 4,
+      "reason": "solvePnPRansac could not find a valid pose"
+    },
+    {
+      "image": "brick_complete_05_0050.png",
+      "class_id": 4,
+      "reason": "solvePnPRansac could not find a valid pose"
+    },
+    {
+      "image": "brick_complete_05_0051.png",
+      "class_id": 4,
+      "reason": "solvePnPRansac could not find a valid pose"
+    },
+    {
+      "image": "brick_complete_05_0073.png",
+      "class_id": 4,
+      "reason": "solvePnPRansac could not find a valid pose"
+    },
+    {
+      "image": "brick_complete_06_0030.png",
+      "class_id": 4,
+      "reason": "solvePnPRansac could not find a valid pose"
+    },
+    {
+      "image": "brick_complete_11_0096.png",
+      "class_id": 10,
+      "reason": "solvePnPRansac could not find a valid pose"
+    },
+    {
+      "image": "brick_complete_15_0077.png",
+      "class_id": 14,
+      "reason": "solvePnPRansac could not find a valid pose"
+    },
+    {
+      "image": "brick_complete_19_0068.png",
+      "class_id": 4,
+      "reason": "solvePnPRansac could not find a valid pose"
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "instances": 582,
+  "failures": 0,
+  "visible_threshold": 0.8,
+  "translation_error_mm_all": {
+    "mean": 1.4275299144175042,
+    "median": 0.026756623374267246,
+    "p90": 2.651024320185001,
+    "max": 132.2044481697746
+  },
+  "translation_error_mm_low_occlusion": {
+    "mean": 0.07722543180000961,
+    "median": 0.01765732142895865,
+    "p90": 0.10801880638795344,
+    "max": 1.8179743834291604
+  },
+  "low_occlusion_instances": 407,
+  "normalized_bbox_fit_rmse": {
+    "mean": 0.012259839636587088,
+    "median": 0.0008804235338244165,
+    "p90": 0.04181397386285944,
+    "max": 0.2562335334190155
+  },
+  "per_class": {
+    "0": {
+      "name": "brick_complete_01",
+      "count": 32,
+      "translation_error_mm": {
+        "mean": 2.60436294650765,
+        "median": 0.040601696743821046,
+        "p90": 4.669746738252841,
+        "max": 50.3586204941413
+      }
+    },
+    "1": {
+      "name": "brick_complete_02",
+      "count": 30,
+      "translation_error_mm": {
+        "mean": 0.8394307332192535,
+        "median": 0.025870560243805817,
+        "p90": 3.324845100786206,
+        "max": 5.438877191272347
+      }
+    },
+    "2": {
+      "name": "brick_complete_03",
+      "count": 31,
+      "translation_error_mm": {
+        "mean": 0.4938371683704318,
+        "median": 0.07129600756039382,
+        "p90": 1.3498101582603395,
+        "max": 4.986578094446081
+      }
+    },
+    "3": {
+      "name": "brick_complete_04",
+      "count": 31,
+      "translation_error_mm": {
+        "mean": 4.89468977432542,
+        "median": 0.708776825132536,
+        "p90": 6.3028047880837095,
+        "max": 48.30304326831079
+      }
+    },
+    "4": {
+      "name": "brick_complete_05",
+      "count": 26,
+      "translation_error_mm": {
+        "mean": 0.33345760932476803,
+        "median": 0.013727013376568675,
+        "p90": 0.10749769301262818,
+        "max": 8.02084541907667
+      }
+    },
+    "5": {
+      "name": "brick_complete_06",
+      "count": 27,
+      "translation_error_mm": {
+        "mean": 2.6538756991451424,
+        "median": 0.47142743354198446,
+        "p90": 4.729318445299157,
+        "max": 36.81860133379266
+      }
+    },
+    "6": {
+      "name": "brick_complete_07",
+      "count": 31,
+      "translation_error_mm": {
+        "mean": 0.1399508368555142,
+        "median": 0.009815809989098777,
+        "p90": 0.16015808489509006,
+        "max": 3.254823013758174
+      }
+    },
+    "7": {
+      "name": "brick_complete_08",
+      "count": 32,
+      "translation_error_mm": {
+        "mean": 5.676121142342754,
+        "median": 0.019304652744482953,
+        "p90": 7.542230007546917,
+        "max": 132.2044481697746
+      }
+    },
+    "8": {
+      "name": "brick_complete_09",
+      "count": 26,
+      "translation_error_mm": {
+        "mean": 5.768638919775369,
+        "median": 0.020693889571344253,
+        "p90": 10.710079483095424,
+        "max": 68.44973873669475
+      }
+    },
+    "9": {
+      "name": "brick_complete_10",
+      "count": 23,
+      "translation_error_mm": {
+        "mean": 0.6447809615213561,
+        "median": 0.016284924684069866,
+        "p90": 1.737081608014949,
+        "max": 4.086704506594426
+      }
+    },
+    "10": {
+      "name": "brick_complete_11",
+      "count": 33,
+      "translation_error_mm": {
+        "mean": 0.6536861225954216,
+        "median": 0.023879247088146156,
+        "p90": 1.6285895138173088,
+        "max": 6.913650683644459
+      }
+    },
+    "11": {
+      "name": "brick_complete_12",
+      "count": 31,
+      "translation_error_mm": {
+        "mean": 0.2408225655215716,
+        "median": 0.0335033136153021,
+        "p90": 0.20490233835408084,
+        "max": 5.337980295455628
+      }
+    },
+    "12": {
+      "name": "brick_complete_13",
+      "count": 28,
+      "translation_error_mm": {
+        "mean": 0.4941700119338459,
+        "median": 0.04574420711856923,
+        "p90": 1.1270918829309653,
+        "max": 5.034323994325907
+      }
+    },
+    "13": {
+      "name": "brick_complete_14",
+      "count": 33,
+      "translation_error_mm": {
+        "mean": 0.6317462732599686,
+        "median": 0.033189508513560714,
+        "p90": 2.6423146067209187,
+        "max": 5.476387660437683
+      }
+    },
+    "14": {
+      "name": "brick_complete_15",
+      "count": 22,
+      "translation_error_mm": {
+        "mean": 0.2660471566300734,
+        "median": 0.020127640757845573,
+        "p90": 0.87012612738042,
+        "max": 2.8937698261031772
+      }
+    },
+    "15": {
+      "name": "brick_complete_16",
+      "count": 28,
+      "translation_error_mm": {
+        "mean": 0.46829453738487736,
+        "median": 0.040800976508134995,
+        "p90": 1.51680513046461,
+        "max": 3.0397382956118895
+      }
+    },
+    "16": {
+      "name": "brick_complete_17",
+      "count": 29,
+      "translation_error_mm": {
+        "mean": 0.522324954844963,
+        "median": 0.030504012391245713,
+        "p90": 0.2994993279676434,
+        "max": 8.725658376659577
+      }
+    },
+    "17": {
+      "name": "brick_complete_18",
+      "count": 20,
+      "translation_error_mm": {
+        "mean": 0.19601625468212966,
+        "median": 0.024397252349292194,
+        "p90": 0.5697716774702736,
+        "max": 1.8179743834291604
+      }
+    },
+    "18": {
+      "name": "brick_complete_19",
+      "count": 39,
+      "translation_error_mm": {
+        "mean": 0.07874476042651257,
+        "median": 0.022368542572525938,
+        "p90": 0.06805610833175393,
+        "max": 1.717339372638352
+      }
+    },
+    "19": {
+      "name": "brick_complete_20",
+      "count": 30,
+      "translation_error_mm": {
+        "mean": 0.6438820858209364,
+        "median": 0.01977783267573871,
+        "p90": 1.7796878190405763,
+        "max": 9.45056497957279
+      }
+    }
+  },
+  "interpretation": "Oracle-rotation diagnostic: measures mask-box translation recovery, not end-to-end pose accuracy."
+}

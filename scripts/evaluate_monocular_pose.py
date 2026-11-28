@@ -14,6 +14,7 @@ os.environ.setdefault("YOLO_CONFIG_DIR", str(ROOT / ".codex/ultralytics"))
 
 import cv2
 import numpy as np
+import yaml
 from scipy.optimize import linear_sum_assignment
 from ultralytics import YOLO
 
@@ -46,6 +47,33 @@ def rotation_error_degrees(estimated: np.ndarray, truth: np.ndarray) -> float:
     relative = estimated @ truth.T
     cosine = float(np.clip((np.trace(relative) - 1.0) / 2.0, -1.0, 1.0))
     return math.degrees(math.acos(cosine))
+
+
+def load_symmetry_candidates(path: Path, class_ids: set[int]) -> dict[int, list[dict]]:
+    identity = {
+        "rotation_id": 0,
+        "identity": True,
+        "rotation_matrix": np.eye(3, dtype=np.float64),
+        "box_corner_permutation": np.arange(8, dtype=int),
+    }
+    result = {class_id: [identity] for class_id in class_ids}
+    if not path.is_file():
+        return result
+    config = yaml.safe_load(path.read_text(encoding="utf-8"))
+    for model in config.get("models", []):
+        class_id = int(model["class_id"])
+        parsed = []
+        for candidate in model.get("candidates", []):
+            parsed.append(
+                {
+                    **candidate,
+                    "rotation_matrix": np.asarray(candidate["rotation_matrix"], dtype=np.float64),
+                    "box_corner_permutation": np.asarray(candidate["box_corner_permutation"], dtype=int),
+                }
+            )
+        if parsed:
+            result[class_id] = parsed
+    return result
 
 
 def summary(values: list[float]) -> dict[str, float | None]:
@@ -93,6 +121,7 @@ def main() -> None:
     parser.add_argument("--keypoint-conf", type=float, default=0.10)
     parser.add_argument("--max-reprojection-error", type=float, default=12.0)
     parser.add_argument("--pnp-method", choices=("epnp", "sqpnp"), default="sqpnp")
+    parser.add_argument("--symmetry-candidates", default="configs/symmetry_candidates.yaml")
     parser.add_argument("--imgsz", type=int, default=640)
     parser.add_argument("--device", default="cpu")
     parser.add_argument("--max-images", type=int, default=0)
@@ -111,12 +140,14 @@ def main() -> None:
         raise SystemExit(f"No validation images found under {images_dir}")
 
     catalog = load_pose_catalog()
+    symmetry_candidates = load_symmetry_candidates(root_path(args.symmetry_candidates), set(catalog))
     object_points = {class_id: model_box_keypoints(item) for class_id, item in catalog.items()}
     model = YOLO(str(weights))
     pnp_flag = cv2.SOLVEPNP_SQPNP if args.pnp_method == "sqpnp" else cv2.SOLVEPNP_EPNP
     totals = defaultdict(int)
     translation_errors_mm: list[float] = []
     rotation_errors_deg: list[float] = []
+    symmetry_aware_rotation_errors_deg: list[float] = []
     reprojection_errors_px: list[float] = []
     keypoint_errors_px: list[float] = []
     keypoint_errors_bbox_fraction: list[float] = []
@@ -224,29 +255,47 @@ def main() -> None:
                 totals["pnp_too_few_keypoints"] += 1
                 failures.append({"image": image_path.name, "class_id": class_id, "reason": "fewer_than_4_keypoints"})
                 continue
-            try:
-                estimated, _, reprojection_rmse = solve_pnp_pose(
-                    object_points[class_id][valid], pred["keypoints"][valid], intrinsics,
-                    reprojection_error_px=args.max_reprojection_error,
-                    flags=pnp_flag,
-                )
-            except ValueError as error:
+            solutions = []
+            last_error: ValueError | None = None
+            for symmetry in symmetry_candidates[class_id]:
+                permutation = symmetry["box_corner_permutation"]
+                try:
+                    estimate, inliers, rmse = solve_pnp_pose(
+                        object_points[class_id][permutation[valid]], pred["keypoints"][valid], intrinsics,
+                        reprojection_error_px=args.max_reprojection_error,
+                        flags=pnp_flag,
+                    )
+                    solutions.append((rmse, estimate, inliers, symmetry))
+                except ValueError as error:
+                    last_error = error
+            if not solutions:
                 totals["pnp_failed"] += 1
-                failures.append({"image": image_path.name, "class_id": class_id, "reason": str(error)})
+                failures.append({"image": image_path.name, "class_id": class_id, "reason": str(last_error or "no symmetry candidate produced a pose")})
                 continue
+            reprojection_rmse, estimated, _, chosen_symmetry = min(solutions, key=lambda item: item[0])
+            if not chosen_symmetry.get("identity", False):
+                totals["pnp_nonidentity_symmetry_selected"] += 1
             gt_transform = gt["transform"]
             translation_mm = float(np.linalg.norm(estimated[:3, 3] - gt_transform[:3, 3]) * 1000.0)
             rotation_deg = rotation_error_degrees(estimated[:3, :3], gt_transform[:3, :3])
+            symmetry_rotation_deg = min(
+                rotation_error_degrees(
+                    estimated[:3, :3],
+                    gt_transform[:3, :3] @ symmetry["rotation_matrix"],
+                )
+                for symmetry in symmetry_candidates[class_id]
+            )
             totals["pnp_success"] += 1
             per_class[class_id]["pnp_success"] += 1
             per_class[class_id]["translation_error_mm"].append(translation_mm)
             per_class[class_id]["rotation_error_deg"].append(rotation_deg)
             translation_errors_mm.append(translation_mm)
             rotation_errors_deg.append(rotation_deg)
+            symmetry_aware_rotation_errors_deg.append(symmetry_rotation_deg)
             reprojection_errors_px.append(float(reprojection_rmse))
-            if translation_mm <= 2.0 and rotation_deg <= 5.0:
+            if translation_mm <= 2.0 and symmetry_rotation_deg <= 5.0:
                 totals["pose_within_2mm_5deg"] += 1
-            if translation_mm <= 5.0 and rotation_deg <= 10.0:
+            if translation_mm <= 5.0 and symmetry_rotation_deg <= 10.0:
                 totals["pose_within_5mm_10deg"] += 1
 
     success = totals["pnp_success"]
@@ -274,6 +323,7 @@ def main() -> None:
         },
         "translation_error_mm": summary(translation_errors_mm),
         "rotation_error_deg_raw": summary(rotation_errors_deg),
+        "rotation_error_deg_symmetry_candidate_aware": summary(symmetry_aware_rotation_errors_deg),
         "reprojection_rmse_px": summary(reprojection_errors_px),
         "matched_keypoint_error_px": summary(keypoint_errors_px),
         "matched_keypoint_error_bbox_fraction": summary(keypoint_errors_bbox_fraction),
@@ -285,7 +335,7 @@ def main() -> None:
     }
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(json.dumps({"output": str(output), "counts": report["counts"], "rates": report["rates"], "matched_keypoint_error_px": report["matched_keypoint_error_px"], "set_matched_keypoint_error_px": report["set_matched_keypoint_error_px"], "translation_error_mm": report["translation_error_mm"], "rotation_error_deg_raw": report["rotation_error_deg_raw"]}, indent=2))
+    print(json.dumps({"output": str(output), "counts": report["counts"], "rates": report["rates"], "matched_keypoint_error_px": report["matched_keypoint_error_px"], "set_matched_keypoint_error_px": report["set_matched_keypoint_error_px"], "translation_error_mm": report["translation_error_mm"], "rotation_error_deg_raw": report["rotation_error_deg_raw"], "rotation_error_deg_symmetry_candidate_aware": report["rotation_error_deg_symmetry_candidate_aware"]}, indent=2))
 
 
 if __name__ == "__main__":
