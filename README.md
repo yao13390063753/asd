@@ -19,7 +19,7 @@ The first 3D foundation is implemented:
 - `scripts/validate_3d_assets.py` validates the 20-model catalog and generated RGB-D/pose data.
 - `schemas/pose_frame.schema.json` defines the future runtime contract for brick poses and assembly connections.
 
-The current 640px monocular checkpoint is an **engineering baseline, not a deployable 6D model**. On the 400-image synthetic holdout it reached Box mAP50 0.669 and Pose mAP50 0.569. The stricter keypoint-to-SQPnP evaluation matched 428/582 instances and solved 412 poses, but median keypoint error was 129.1px, median translation error 84.0mm, and raw median rotation error 128.1 degrees; no solved pose met 5mm/10deg. The report is `final_results/monocular_pose_v1_640_evaluation.json`. The next iteration needs symmetry/correspondence-aware supervision or render-and-compare pose refinement before real-camera deployment.
+The 640px keypoint-to-SQPnP checkpoint is an **engineering baseline, not a deployable 6D model**. On the 400-image synthetic holdout it reached Box mAP50 0.669 and Pose mAP50 0.569. The stricter evaluation matched 428/582 instances and solved 412 poses, but median keypoint error was 129.1px, median translation error 84.0mm, and raw median rotation error 128.1 degrees; no solved pose met 5mm/10deg. The report is `final_results/monocular_pose_v1_640_evaluation.json`. A newer mask/CAD route described below substantially improves metric translation, while rotation and real-camera generalization remain active work.
 
 The monocular baseline below now produces a 6D pose estimate, but it has **not** yet been validated on real webcam images. Symmetry and connector definitions are deliberately marked for human review instead of being guessed.
 
@@ -48,7 +48,7 @@ Evaluate the complete keypoint-to-PnP chain against the metric synthetic holdout
   --imgsz 640 --device 0
 ```
 
-The raw rotation metric does not yet account for equivalent rotations of symmetric bricks, so it can be pessimistic until `configs/pose_catalog.yaml` contains reviewed symmetry definitions.
+`scripts/evaluate_monocular_pose.py` also reports candidate-symmetry-aware rotation error using `configs/symmetry_candidates.yaml`. These symmetries are generated from CAD geometry and still require human review.
 
 Before metric webcam inference, calibrate the camera with a printed chessboard whose inner-corner count and square size match the command:
 
@@ -58,6 +58,42 @@ Before metric webcam inference, calibrate the camera with a printed chessboard w
 ```
 
 The generated `final_results/monocular_pose_smoke.pt` only proves the training pipeline runs; it is not an accuracy checkpoint. Real metric distance depends on correct camera calibration and verified STL scale.
+
+## Symmetry-aware mask/CAD pose route
+
+The active experimental route separates orientation from metric translation:
+
+```text
+RGB instance crop + known class -> class-conditioned rotation regressor
+instance mask + CAD mesh + camera intrinsics + predicted rotation -> metric translation
+rotation + translation -> model-to-camera 6D pose
+```
+
+Generate reviewable axis-aligned symmetry candidates, prepare isolated rotation crops, and train the shared rotation model:
+
+```powershell
+.\.venv\Scripts\python.exe .\scripts\analyze_model_symmetries.py
+.\run_prepare_rotation.ps1
+.\run_train_rotation.ps1 -Epochs 30 -Device 0
+```
+
+The latest v4 synthetic evaluation uses 582 occluded instances. Candidate-symmetry-aware rotation error is 37.95 degrees median (18.21% within 20 degrees). Combining predicted rotation with the ground-truth instance mask and class gives 0.87mm median translation error and 4.00mm at the 90th percentile; 17.87% of poses meet 5mm/20 degrees. The corresponding reports are `final_results/rotation_regressor_v4_occluded_evaluation.json` and `final_results/rotation_mask_pose_v4_evaluation.json`.
+
+These numbers are an intermediate feasibility result, not end-to-end webcam accuracy: evaluation still supplies the true class, visible-instance mask, and synthetic camera intrinsics. The automatically proposed symmetries cover only discrete axis-aligned rotations and need manual confirmation. The next engineering steps are to connect the existing instance segmenter, calibrate the real webcam, score multiple rotation hypotheses with CAD silhouettes, and then reconstruct inter-brick connections.
+
+Reproduce the two formal evaluations:
+
+```powershell
+.\.venv\Scripts\python.exe .\scripts\evaluate_rotation_regressor.py `
+  --checkpoint .\final_results\rotation_regressor_v4_occlusion_best.pt `
+  --data .\data\demo_rotation_v1 --split val --device 0 `
+  --output .\final_results\rotation_regressor_v4_occluded_evaluation.json
+
+.\.venv\Scripts\python.exe .\scripts\evaluate_rotation_mask_pose.py `
+  --checkpoint .\final_results\rotation_regressor_v4_occlusion_best.pt `
+  --data .\data\demo_rotation_v1 --raw .\data\demo_monocular_pose_v1\raw `
+  --split val --device 0 --output .\final_results\rotation_mask_pose_v4_evaluation.json
+```
 
 ## Quick start
 
@@ -115,10 +151,11 @@ To reproduce v4 training after unpacking the asset archive:
 - `scripts/`: synthetic rendering, dataset conversion, training, evaluation, and inference.
 - `configs/demo_classes.yaml`: the 20 user-confirmed class IDs/names.
 - `configs/pose_catalog.yaml`: metric CAD plus future symmetry/connector metadata.
+- `configs/symmetry_candidates.yaml`: automatically proposed discrete CAD symmetries; review is required.
 - `schemas/pose_frame.schema.json`: 3D runtime/API output contract.
 - `final_results/best.pt`: current best inference checkpoint.
 - `final_results/FINAL_REPORT.md`, `EXPERIMENT_LOG.md`: results, limits, and iteration notes.
 - `final_results/evaluation_v4_final_per_class.csv`: per-class synthetic holdout metrics.
-- `requirements.txt`, `run_demo.ps1`, `run_generate.ps1`, `run_generate_3d.ps1`, `run_prepare_monocular_pose.ps1`, `run_train_monocular_pose.ps1`, `run_train.ps1`: environment and entry points.
+- `requirements.txt`, `run_demo.ps1`, `run_generate.ps1`, `run_generate_3d.ps1`, `run_prepare_monocular_pose.ps1`, `run_train_monocular_pose.ps1`, `run_prepare_rotation.ps1`, `run_train_rotation.ps1`, `run_train.ps1`: environment and entry points.
 
 HSV color labels are heuristic. Reliable real-world 6D pose estimation, connector annotation, assembly reconstruction, and UE/Vision Pro integration are the next milestones.

@@ -1,0 +1,244 @@
+{
+  "checkpoint": "D:\\ASD_BrickRecognition\\final_results\\rotation_regressor_v3_best.pt",
+  "checkpoint_epoch": 20,
+  "dataset": "D:\\ASD_BrickRecognition\\data\\demo_rotation_v3",
+  "split": "val",
+  "instances": 1200,
+  "raw_rotation_error": {
+    "mean_deg": 118.15106686035791,
+    "median_deg": 131.5108871459961,
+    "p90_deg": 175.6186965942383,
+    "within_10deg": 0.008333333333333333,
+    "within_20deg": 0.050833333333333335
+  },
+  "symmetry_candidate_aware_rotation_error": {
+    "mean_deg": 44.16871279776096,
+    "median_deg": 35.80679893493652,
+    "p90_deg": 89.3220443725586,
+    "within_10deg": 0.06416666666666666,
+    "within_20deg": 0.23666666666666666
+  },
+  "symmetry_status": "auto_candidates_need_human_review",
+  "per_class": {
+    "0": {
+      "name": "brick_complete_01",
+      "count": 56,
+      "rotation_error": {
+        "mean_deg": 31.124107969658716,
+        "median_deg": 29.69185733795166,
+        "p90_deg": 48.89520454406738,
+        "within_10deg": 0.03571428571428571,
+        "within_20deg": 0.21428571428571427
+      }
+    },
+    "1": {
+      "name": "brick_complete_02",
+      "count": 67,
+      "rotation_error": {
+        "mean_deg": 29.16817699973263,
+        "median_deg": 25.362611770629883,
+        "p90_deg": 52.29277801513671,
+        "within_10deg": 0.07462686567164178,
+        "within_20deg": 0.29850746268656714
+      }
+    },
+    "2": {
+      "name": "brick_complete_03",
+      "count": 52,
+      "rotation_error": {
+        "mean_deg": 49.894433149924645,
+        "median_deg": 44.228153228759766,
+        "p90_deg": 97.28595886230468,
+        "within_10deg": 0.0,
+        "within_20deg": 0.09615384615384616
+      }
+    },
+    "3": {
+      "name": "brick_complete_04",
+      "count": 59,
+      "rotation_error": {
+        "mean_deg": 24.309739993790448,
+        "median_deg": 22.628890991210938,
+        "p90_deg": 42.756918334960936,
+        "within_10deg": 0.2033898305084746,
+        "within_20deg": 0.4576271186440678
+      }
+    },
+    "4": {
+      "name": "brick_complete_05",
+      "count": 70,
+      "rotation_error": {
+        "mean_deg": 82.31272224698748,
+        "median_deg": 76.08108901977539,
+        "p90_deg": 139.8922286987305,
+        "within_10deg": 0.0,
+        "within_20deg": 0.08571428571428572
+      }
+    },
+    "5": {
+      "name": "brick_complete_06",
+      "count": 67,
+      "rotation_error": {
+        "mean_deg": 31.11934034859956,
+        "median_deg": 31.048629760742188,
+        "p90_deg": 47.47276840209961,
+        "within_10deg": 0.07462686567164178,
+        "within_20deg": 0.22388059701492538
+      }
+    },
+    "6": {
+      "name": "brick_complete_07",
+      "count": 62,
+      "rotation_error": {
+        "mean_deg": 86.39038168999457,
+        "median_deg": 80.00282669067383,
+        "p90_deg": 157.56578063964844,
+        "within_10deg": 0.016129032258064516,
+        "within_20deg": 0.04838709677419355
+      }
+    },
+    "7": {
+      "name": "brick_complete_08",
+      "count": 56,
+      "rotation_error": {
+        "mean_deg": 26.6127285190991,
+        "median_deg": 25.32404136657715,
+        "p90_deg": 43.585886001586914,
+        "within_10deg": 0.125,
+        "within_20deg": 0.30357142857142855
+      }
+    },
+    "8": {
+      "name": "brick_complete_09",
+      "count": 53,
+      "rotation_error": {
+        "mean_deg": 20.878739581917817,
+        "median_deg": 16.968006134033203,
+        "p90_deg": 40.514338684082034,
+        "within_10deg": 0.22641509433962265,
+        "within_20deg": 0.6226415094339622
+      }
+    },
+    "9": {
+      "name": "brick_complete_10",
+      "count": 59,
+      "rotation_error": {
+        "mean_deg": 24.285125093945002,
+        "median_deg": 21.472238540649414,
+        "p90_deg": 45.77531127929688,
+        "within_10deg": 0.2033898305084746,
+        "within_20deg": 0.4576271186440678
+      }
+    },
+    "10": {
+      "name": "brick_complete_11",
+      "count": 59,
+      "rotation_error": {
+        "mean_deg": 42.39557252495976,
+        "median_deg": 32.83183288574219,
+        "p90_deg": 81.35476379394532,
+        "within_10deg": 0.03389830508474576,
+        "within_20deg": 0.2542372881355932
+      }
+    },
+    "11": {
+      "name": "brick_complete_12",
+      "count": 65,
+      "rotation_error": {
+        "mean_deg": 66.71712643549992,
+        "median_deg": 53.22442626953125,
+        "p90_deg": 125.64148254394532,
+        "within_10deg": 0.015384615384615385,
+        "within_20deg": 0.09230769230769231
+      }
+    },
+    "12": {
+      "name": "brick_complete_13",
+      "count": 65,
+      "rotation_error": {
+        "mean_deg": 42.9005867591271,
+        "median_deg": 37.809837341308594,
+        "p90_deg": 74.22189178466797,
+        "within_10deg": 0.03076923076923077,
+        "within_20deg": 0.12307692307692308
+      }
+    },
+    "13": {
+      "name": "brick_complete_14",
+      "count": 62,
+      "rotation_error": {
+        "mean_deg": 34.55992253365055,
+        "median_deg": 30.778098106384277,
+        "p90_deg": 57.35279235839844,
+        "within_10deg": 0.03225806451612903,
+        "within_20deg": 0.2903225806451613
+      }
+    },
+    "14": {
+      "name": "brick_complete_15",
+      "count": 51,
+      "rotation_error": {
+        "mean_deg": 63.29942366656135,
+        "median_deg": 55.5263671875,
+        "p90_deg": 134.83209228515625,
+        "within_10deg": 0.09803921568627451,
+        "within_20deg": 0.17647058823529413
+      }
+    },
+    "15": {
+      "name": "brick_complete_16",
+      "count": 60,
+      "rotation_error": {
+        "mean_deg": 46.07836469014486,
+        "median_deg": 47.75954627990723,
+        "p90_deg": 71.86553802490235,
+        "within_10deg": 0.0,
+        "within_20deg": 0.11666666666666667
+      }
+    },
+    "16": {
+      "name": "brick_complete_17",
+      "count": 61,
+      "rotation_error": {
+        "mean_deg": 40.8572633305534,
+        "median_deg": 37.58209991455078,
+        "p90_deg": 76.7602767944336,
+        "within_10deg": 0.08196721311475409,
+        "within_20deg": 0.2786885245901639
+      }
+    },
+    "17": {
+      "name": "brick_complete_18",
+      "count": 51,
+      "rotation_error": {
+        "mean_deg": 68.03518822613884,
+        "median_deg": 54.28095245361328,
+        "p90_deg": 145.3776092529297,
+        "within_10deg": 0.058823529411764705,
+        "within_20deg": 0.27450980392156865
+      }
+    },
+    "18": {
+      "name": "brick_complete_19",
+      "count": 63,
+      "rotation_error": {
+        "mean_deg": 36.00209940047491,
+        "median_deg": 31.83191680908203,
+        "p90_deg": 68.73716888427734,
+        "within_10deg": 0.015873015873015872,
+        "within_20deg": 0.23809523809523808
+      }
+    },
+    "19": {
+      "name": "brick_complete_20",
+      "count": 62,
+      "rotation_error": {
+        "mean_deg": 33.08477614002843,
+        "median_deg": 32.747554779052734,
+        "p90_deg": 46.446756744384764,
+        "within_10deg": 0.0,
+        "within_20deg": 0.16129032258064516
+      }
+    }
+  }
+}
