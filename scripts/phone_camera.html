@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light">
+  <title>ASD · 手机摄像头</title>
+  <style>
+    :root { --ink:#152a42; --muted:#596c80; --line:#dce4ed; --blue:#155ce4; --green:#087a58; --amber:#885815; --red:#b42332; --paper:#fff; --bg:#f2f5fa; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif; }
+    main { max-width:1320px; margin:auto; padding:26px max(18px,env(safe-area-inset-right)) 28px max(18px,env(safe-area-inset-left)); }
+    header { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:18px; }
+    .eyebrow { color:var(--blue); font-weight:700; font-size:12px; letter-spacing:.12em; margin:0 0 2px; }
+    h1 { font-size:clamp(24px,4vw,32px); line-height:1.25; margin:0; }
+    .intro { color:var(--muted); margin:10px 0 0; }
+    .badge { flex-shrink:0; display:inline-flex; align-items:center; gap:8px; border-radius:30px; background:#e8edf5; padding:8px 13px; font-size:13px; font-weight:600; }
+    .badge::before { content:""; width:8px; height:8px; border-radius:50%; background:currentColor; }
+    .badge[data-kind="good"] { color:var(--green); background:#e1f4eb; }
+    .badge[data-kind="warn"] { color:var(--amber); background:#fff0d6; }
+    .badge[data-kind="error"] { color:var(--red); background:#fde8eb; }
+    .notice { background:#eaf1ff; border:1px solid #cadbff; border-radius:12px; padding:13px 16px; margin:16px 0; font-size:14px; }
+    .notice[data-kind="error"] { background:#fff0f2; border-color:#f2c7cd; color:#8f1724; }
+    .notice[data-kind="warn"] { background:#fff7e8; border-color:#ebd5ab; }
+    .grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.35fr); gap:18px; margin-top:18px; }
+    .card { background:var(--paper); border:1px solid var(--line); border-radius:17px; overflow:hidden; box-shadow:0 6px 22px #1d365207; }
+    .cardhead { padding:17px 18px 12px; }
+    h2 { font-size:18px; margin:0 0 3px; }
+    .caption { margin:0; font-size:13px; color:var(--muted); }
+    .media { position:relative; background:#0f1b2c; min-height:260px; aspect-ratio:4/3; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+    video, .result { display:block; height:100%; width:100%; object-fit:contain; }
+    video:not([data-active="true"]) { visibility:hidden; }
+    .placeholder { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:8px; color:#c8d5e5; padding:24px; pointer-events:none; }
+    .placeholder strong { color:white; font-weight:600; }
+    .placeholder span { max-width:300px; font-size:13px; }
+    .stale { position:absolute; top:12px; left:12px; right:12px; padding:8px 12px; background:#8b501eee; color:white; border-radius:8px; font-size:13px; text-align:center; }
+    .controls { display:flex; flex-wrap:wrap; gap:9px; padding:16px 18px; }
+    button, .button { display:inline-flex; align-items:center; justify-content:center; border:1px solid var(--line); background:white; color:var(--ink); min-height:44px; border-radius:10px; padding:10px 14px; font:inherit; font-size:14px; font-weight:600; text-decoration:none; cursor:pointer; touch-action:manipulation; }
+    button.primary { background:var(--blue); border-color:var(--blue); color:white; }
+    button:disabled { opacity:.45; cursor:default; }
+    button:focus-visible, a:focus-visible, summary:focus-visible { outline:3px solid #73a1ff; outline-offset:3px; }
+    .metrics { display:grid; grid-template-columns:repeat(3,1fr); margin:0; padding:0 18px 16px; gap:10px; }
+    .metrics dt { color:var(--muted); font-size:12px; }
+    .metrics dd { margin:2px 0 0; font-size:15px; font-weight:600; font-variant-numeric:tabular-nums; }
+    .resultnote { padding:13px 18px 16px; color:var(--muted); font-size:13px; }
+    details { background:white; border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin-top:14px; font-size:14px; }
+    summary { cursor:pointer; font-weight:650; }
+    details p, details ol { margin:11px 0; }
+    details ol { padding-left:23px; }
+    details li { margin:7px 0; }
+    a { color:var(--blue); }
+    .fingerprint { font:12px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace; color:var(--muted); overflow-wrap:anywhere; margin-top:10px; }
+    .footer { color:var(--muted); margin:18px 2px 0; font-size:13px; }
+    [hidden] { display:none !important; }
+    @media(max-width:780px) { main { padding-top:18px; } header { align-items:flex-start; } .grid { grid-template-columns:1fr; } .badge { font-size:12px; padding:7px 10px; } .media { min-height:200px; max-height:70vh; } .controls .primary { flex:1 1 100%; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <p class="eyebrow">ASD BRICK RECOGNITION</p>
+      <h1>手机拍摄，电脑识别</h1>
+      <p class="intro">手机与电脑连接同一 Wi-Fi，使用后置摄像头从上方观察 05、06 号积木。</p>
+    </div>
+    <span class="badge" id="connection" role="status">正在连接电脑</span>
+  </header>
+
+  <div class="notice" id="notice" role="status">电脑端可以保持此页查看结果。只有点击“开启本机摄像头”，才会访问当前设备的摄像头。</div>
+
+  <details id="iphoneSetup">
+    <summary>iPhone 首次连接：Safari 与本机 HTTPS 证书</summary>
+    <p>请用 <strong>Safari</strong> 打开电脑给出的连接地址。摄像头需要可信的 HTTPS 连接；仅在证书警告页选择继续，不一定能启用摄像头。</p>
+    <ol>
+      <li>先核对这是你自己电脑上的 ASD 服务。下载下面的项目证书；它仅包含本机项目的公共 CA 证书，不包含 VPN、设备管理（MDM）或私钥。</li>
+      <li>在 iPhone 的<strong>设置 → 通用 → VPN 与设备管理</strong>中，安装“ASD Phone Camera Local”证书描述文件。</li>
+      <li>到<strong>设置 → 通用 → 关于本机 → 证书信任设置</strong>，启用该项目证书的完全信任。</li>
+      <li>返回 Safari 刷新本页，再点击“开启本机摄像头”，选择允许摄像头权限。</li>
+    </ol>
+    <a class="button" id="certificateLink" href="#">下载本项目 HTTPS 证书</a>
+    <p class="fingerprint" id="fingerprint">证书指纹：正在从电脑读取，可与电脑启动日志核对。</p>
+    <p>测试结束后可在“VPN 与设备管理”中删除此项目证书。操作说明见 <a href="https://support.apple.com/zh-cn/102390" target="_blank" rel="noopener noreferrer">Apple 官方证书信任说明</a>。</p>
+  </details>
+
+  <div class="grid">
+    <section class="card" aria-labelledby="captureTitle">
+      <div class="cardhead">
+        <h2 id="captureTitle">① 手机摄像头</h2>
+        <p class="caption" id="captureCaption">在手机上点击下方按钮；电脑端不需要开启摄像头。</p>
+      </div>
+      <div class="media">
+        <video id="preview" autoplay playsinline muted></video>
+        <div class="placeholder" id="localPlaceholder"><strong>摄像头尚未开启</strong><span>推荐后置摄像头、稳定光照，让两块积木完整进入画面。</span></div>
+      </div>
+      <div class="controls">
+        <button type="button" class="primary" id="start">开启本机摄像头</button>
+        <button type="button" id="stop" disabled>停止拍摄</button>
+        <button type="button" id="flip" disabled>切换到前置</button>
+      </div>
+      <dl class="metrics">
+        <div><dt>发送分辨率</dt><dd id="resolution">—</dd></div>
+        <div><dt>本机发送速度</dt><dd id="uploadFps">—</dd></div>
+        <div><dt>当前镜头</dt><dd id="cameraName">后置优先</dd></div>
+      </dl>
+    </section>
+
+    <section class="card" aria-labelledby="resultTitle">
+      <div class="cardhead">
+        <h2 id="resultTitle">② 电脑识别结果</h2>
+        <p class="caption" id="serverMessage">等待手机画面与电脑模型就绪。</p>
+      </div>
+      <div class="media">
+        <img id="result" class="result" alt="电脑返回的积木识别与虚拟 CAD 画面" hidden>
+        <div class="placeholder" id="resultPlaceholder"><strong id="resultPlaceholderTitle">等待识别结果</strong><span id="resultPlaceholderText">手机拍摄后，画面将由电脑处理并显示在这里。</span></div>
+        <div class="stale" id="stale" hidden>画面已过期，等待新的手机画面。</div>
+      </div>
+      <dl class="metrics" style="padding-top:15px;padding-bottom:0">
+        <div><dt>电脑已收帧数</dt><dd id="received">0</dd></div>
+        <div><dt>最近输入</dt><dd id="frameAge">—</dd></div>
+        <div><dt>最近结果</dt><dd id="resultAge">—</dd></div>
+      </dl>
+      <div class="resultnote">识别对象为 05、06 号积木。三维位置、朝向与扣合状态仍是未标定估计，不能作为准确位姿或插合验收结果。</div>
+    </section>
+  </div>
+  <p class="footer">画面通过当前局域网传到这台电脑处理，本页面不会录制或上传到外部服务。保持 Safari 前台且屏幕亮起；切到后台会停止拍摄，回来后可重新开启。</p>
+  <canvas id="captureCanvas" hidden></canvas>
+</main>
+<script>
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const token = new URLSearchParams(location.search).get('token') || '';
+  const video = $('preview');
+  const canvas = $('captureCanvas');
+  const context = canvas.getContext('2d', {alpha:false});
+  const authHeaders = {'X-Session-Token':token};
+  let generation = 0;
+  let wanted = false;
+  let starting = false;
+  let stream = null;
+  let facing = 'environment';
+  let uploadController = null;
+  let stopBarrier = Promise.resolve();
+  let pollController = null;
+  let polling = false;
+  let pageClosed = false;
+  let sentTimes = [];
+  let previousResultSeq = null;
+  let resultObjectUrl = null;
+  let lastStatus = null;
+  let lastStatusAt = 0;
+
+  const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+  const active = id => wanted && id === generation && !pageClosed && !document.hidden;
+  function notice(message, kind='info') {
+    $('notice').textContent = message;
+    $('notice').dataset.kind = kind;
+  }
+  function badge(message, kind='') {
+    $('connection').textContent = message;
+    $('connection').dataset.kind = kind;
+  }
+  function controls() {
+    $('start').disabled = wanted || starting || !token;
+    $('start').textContent = starting ? '正在请求摄像头…' : '开启本机摄像头';
+    $('stop').disabled = !wanted && !starting;
+    $('flip').disabled = !stream || starting;
+    $('flip').textContent = facing === 'environment' ? '切换到前置' : '切换到后置';
+  }
+  function apiUrl(path, includeToken=false) {
+    const url = new URL(path, location.origin);
+    if (includeToken) url.searchParams.set('token', token);
+    return url;
+  }
+  function releaseLocal() {
+    if (uploadController) uploadController.abort();
+    uploadController = null;
+    if (stream) stream.getTracks().forEach(track => track.stop());
+    stream = null;
+    video.pause();
+    video.srcObject = null;
+    video.dataset.active = 'false';
+    $('localPlaceholder').hidden = false;
+    sentTimes = [];
+    $('uploadFps').textContent = '—';
+    $('resolution').textContent = '—';
+    controls();
+  }
+  async function sendStop() {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 2500);
+    try {
+      await fetch(apiUrl('/api/stop'), {method:'POST', headers:authHeaders, cache:'no-store', signal:controller.signal});
+    } catch (_) { /* Local camera release must also work when the PC is offline. */ }
+    finally { clearTimeout(timer); }
+  }
+  function stopCapture(message='拍摄已停止。你可以重新开启，或继续查看其他手机传来的结果。') {
+    const ownedCapture = wanted || starting || Boolean(stream);
+    generation++;
+    wanted = false;
+    starting = false;
+    releaseLocal();
+    if (message) notice(message);
+    // A viewer never stops another device's camera feed.
+    if (ownedCapture) stopBarrier = stopBarrier.catch(() => {}).then(sendStop);
+    return stopBarrier;
+  }
+  function permissionMessage(error) {
+    switch (error && error.name) {
+      case 'NotAllowedError':
+      case 'SecurityError':
+        $('iphoneSetup').open = true;
+        return '摄像头未获许可。iPhone 请先按上方指引信任本机 HTTPS 证书，再在 Safari 的网站设置中允许摄像头，刷新重试。';
+      case 'NotFoundError': return '没有找到可用摄像头。请在有摄像头的手机上打开此页。';
+      case 'NotReadableError': return '摄像头可能正被其他应用占用。关闭相机或视频通话后再试。';
+      case 'OverconstrainedError': return '当前镜头不支持请求的拍摄参数，请切换镜头或刷新重试。';
+      default: return '摄像头启动失败：' + (error && error.message ? error.message : '请刷新并检查相机权限。');
+    }
+  }
+  async function startCapture() {
+    if (wanted || starting || !token) return;
+    if (!window.isSecureContext || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+      $('iphoneSetup').open = true;
+      notice('浏览器目前不能访问摄像头。iPhone 请用 Safari，并先完成上方 HTTPS 证书安装与完全信任，再刷新本页。', 'error');
+      return;
+    }
+    const id = ++generation;
+    wanted = true;
+    starting = true;
+    controls();
+    notice('正在请求当前设备的摄像头，请选择允许。');
+    try {
+      await stopBarrier;
+      if (!active(id)) return;
+      const acquired = await navigator.mediaDevices.getUserMedia({
+        audio:false,
+        video:{facingMode:{ideal:facing}, width:{ideal:1280}, resizeMode:{ideal:'none'}, frameRate:{ideal:15,max:30}}
+      });
+      if (!active(id)) { acquired.getTracks().forEach(track => track.stop()); return; }
+      stream = acquired;
+      const track = stream.getVideoTracks()[0];
+      const settings = track.getSettings ? track.getSettings() : {};
+      $('cameraName').textContent = settings.facingMode === 'user' ? '前置' : settings.facingMode === 'environment' ? '后置' : (facing === 'environment' ? '后置优先' : '前置优先');
+      track.addEventListener('ended', () => {
+        if (active(id) && stream === acquired) stopCapture('摄像头已被系统关闭，请重新开启。');
+      }, {once:true});
+      video.srcObject = acquired;
+      await video.play();
+      if (!active(id)) { acquired.getTracks().forEach(item => item.stop()); return; }
+      video.dataset.active = 'true';
+      $('localPlaceholder').hidden = true;
+      starting = false;
+      controls();
+      notice('摄像头已开启，正在向电脑发送画面。保持此页在前台；模型计算和识别结果在右侧（手机上为下方）显示。');
+      void captureLoop(id);
+    } catch (error) {
+      if (id !== generation) return;
+      const stopped = stopCapture(null);
+      const failedGeneration = generation;
+      await stopped;
+      if (generation === failedGeneration) notice(permissionMessage(error), 'error');
+    }
+  }
+  async function captureLoop(id) {
+    let failures = 0;
+    while (active(id)) {
+      const began = performance.now();
+      if (video.readyState < 2 || !video.videoWidth || !video.videoHeight) { await delay(100); continue; }
+      const scale = Math.min(1, 960 / Math.max(video.videoWidth, video.videoHeight));
+      const width = Math.max(1, Math.round(video.videoWidth * scale));
+      const height = Math.max(1, Math.round(video.videoHeight * scale));
+      if (canvas.width !== width || canvas.height !== height) { canvas.width = width; canvas.height = height; }
+      context.drawImage(video, 0, 0, width, height);
+      const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/jpeg', .75));
+      if (!active(id)) break;
+      if (!blob) { notice('浏览器暂时无法生成相机画面，正在重试。', 'warn'); await delay(500); continue; }
+      const controller = new AbortController();
+      uploadController = controller;
+      const timer = setTimeout(() => controller.abort(), 4000);
+      try {
+        const response = await fetch(apiUrl('/api/frame'), {
+          method:'POST', headers:{...authHeaders,'Content-Type':'image/jpeg'}, body:blob,
+          cache:'no-store', signal:controller.signal
+        });
+        if (!active(id)) break;
+        if (response.status === 401 || response.status === 403) {
+          await stopCapture(null);
+          notice('本次连接凭证已失效。请从电脑启动页面重新打开最新的手机地址。', 'error');
+          break;
+        }
+        if (!response.ok) throw new Error('电脑返回 HTTP ' + response.status);
+        await response.json();
+        if (!active(id)) break;
+        if (failures) notice('画面传输已恢复。请保持手机与电脑连接同一网络。');
+        failures = 0;
+        const now = performance.now();
+        sentTimes.push(now);
+        sentTimes = sentTimes.filter(time => now - time <= 2000);
+        $('uploadFps').textContent = sentTimes.length < 2 ? '发送中' : (((sentTimes.length - 1) * 1000) / Math.max(1, now - sentTimes[0])).toFixed(1) + ' 帧/秒';
+        $('resolution').textContent = width + ' × ' + height;
+      } catch (error) {
+        if (!active(id)) break;
+        failures++;
+        $('uploadFps').textContent = '重连中';
+        notice('画面暂时未能传到电脑，正在重试。请检查电脑程序仍在运行、两端在同一 Wi-Fi，且没有锁屏。', 'warn');
+      } finally {
+        clearTimeout(timer);
+        if (uploadController === controller) uploadController = null;
+      }
+      // Only one JPEG upload is in flight. Slow networks drop time, not queue frames.
+      const interval = failures ? Math.min(4000, 400 * (2 ** Math.min(failures - 1, 4))) : 100;
+      await delay(Math.max(0, interval - (performance.now() - began)));
+    }
+  }
+  function clearResult() {
+    $('result').hidden = true;
+    $('result').removeAttribute('src');
+    $('resultPlaceholder').hidden = false;
+    if (resultObjectUrl) URL.revokeObjectURL(resultObjectUrl);
+    resultObjectUrl = null;
+  }
+  const ageText = value => Number.isFinite(value) ? (value < 1 ? Math.round(value * 1000) + ' 毫秒前' : value.toFixed(1) + ' 秒前') : '—';
+  function refreshAges() {
+    if (!lastStatus) return;
+    const elapsed = (performance.now() - lastStatusAt) / 1000;
+    const inputAge = Number.isFinite(lastStatus.last_frame_age) ? lastStatus.last_frame_age + elapsed : null;
+    const outputAge = Number.isFinite(lastStatus.result_age) ? lastStatus.result_age + elapsed : null;
+    $('frameAge').textContent = ageText(inputAge);
+    $('resultAge').textContent = ageText(outputAge);
+    const stale = lastStatus.result_available === false || !Number.isFinite(inputAge) || inputAge > 2 || (Number.isFinite(outputAge) && outputAge > 2);
+    $('stale').hidden = !resultObjectUrl || !stale;
+    if (stale && resultObjectUrl) $('stale').textContent = '画面已过期：这里是最后一帧，不代表当前状态。';
+  }
+  function showStatus(status) {
+    lastStatus = status;
+    lastStatusAt = performance.now();
+    $('received').textContent = String(status.received_frames ?? 0);
+    $('serverMessage').textContent = status.message || '电脑服务已连接。';
+    if (status.certificate_sha256) $('fingerprint').textContent = '证书 SHA-256：' + status.certificate_sha256;
+    const fresh = Number.isFinite(status.last_frame_age) && status.last_frame_age <= 2;
+    if (status.state === 'error') badge('电脑处理异常', 'error');
+    else if (fresh) badge('画面已连接', 'good');
+    else if (Number.isFinite(status.last_frame_age)) badge('等待新画面', 'warn');
+    else badge('等待手机拍摄');
+    $('resultPlaceholderTitle').textContent = fresh ? '电脑正在处理画面' : '等待手机画面';
+    $('resultPlaceholderText').textContent = status.message || '在手机上开启摄像头后，识别结果会自动出现。';
+    refreshAges();
+  }
+  async function pollLoop() {
+    if (polling || !token) return;
+    polling = true;
+    try {
+      while (!pageClosed) {
+        const began = performance.now();
+        if (document.hidden) { await delay(700); continue; }
+        const controller = new AbortController();
+        pollController = controller;
+        const timer = setTimeout(() => controller.abort(), 4000);
+        try {
+          const response = await fetch(apiUrl('/api/status'), {headers:authHeaders, cache:'no-store', signal:controller.signal});
+          if (response.status === 401 || response.status === 403) {
+            badge('连接地址已失效', 'error');
+            clearResult();
+            notice('请使用电脑启动时显示的最新完整地址重新打开本页。', 'error');
+            if (wanted) await stopCapture(null);
+            break;
+          }
+          if (!response.ok) throw new Error('HTTP ' + response.status);
+          const status = await response.json();
+          if (pageClosed) break;
+          showStatus(status);
+          if (status.result_seq !== previousResultSeq) {
+            const resultUrl = apiUrl('/result.jpg');
+            resultUrl.searchParams.set('seq', String(status.result_seq));
+            const imageResponse = await fetch(resultUrl, {headers:authHeaders, cache:'no-store', signal:controller.signal});
+            if (imageResponse.status === 204 || imageResponse.status === 404) {
+              clearResult();
+              previousResultSeq = status.result_seq;
+            } else {
+              if (!imageResponse.ok) throw new Error('结果 HTTP ' + imageResponse.status);
+              const blob = await imageResponse.blob();
+              if (!blob.type.startsWith('image/')) throw new Error('电脑返回的结果格式不正确');
+              if (pageClosed) break;
+              const objectUrl = URL.createObjectURL(blob);
+              const old = resultObjectUrl;
+              resultObjectUrl = objectUrl;
+              $('result').src = objectUrl;
+              $('result').hidden = false;
+              $('resultPlaceholder').hidden = true;
+              if (old) URL.revokeObjectURL(old);
+              previousResultSeq = status.result_seq;
+              refreshAges();
+            }
+          }
+        } catch (error) {
+          if (!pageClosed) {
+            badge('电脑连接中断', 'warn');
+            $('serverMessage').textContent = '正在重新连接。请保持电脑程序开启，并检查 Wi-Fi 与本机证书。';
+            if (resultObjectUrl) { $('stale').hidden = false; $('stale').textContent = '连接中断：这里是最后一帧，不代表当前状态。'; }
+          }
+        } finally {
+          clearTimeout(timer);
+          if (pollController === controller) pollController = null;
+        }
+        // Polling and result downloads are sequential and bounded to 2.5 Hz.
+        await delay(Math.max(0, 400 - (performance.now() - began)));
+      }
+    } finally { polling = false; }
+  }
+  $('start').addEventListener('click', startCapture);
+  $('stop').addEventListener('click', () => { void stopCapture(); });
+  $('flip').addEventListener('click', async () => {
+    if (!stream || starting) return;
+    facing = facing === 'environment' ? 'user' : 'environment';
+    const stopped = stopCapture('正在切换镜头…');
+    const stoppedGeneration = generation;
+    await stopped;
+    if (generation === stoppedGeneration && !document.hidden && !pageClosed) void startCapture();
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden && (wanted || starting || stream)) void stopCapture('已切到后台，拍摄已停止。返回后请点击“开启本机摄像头”继续。');
+  });
+  window.addEventListener('pagehide', () => {
+    const ownedCapture = wanted || starting || Boolean(stream);
+    pageClosed = true;
+    generation++;
+    wanted = false;
+    starting = false;
+    releaseLocal();
+    if (pollController) pollController.abort();
+    if (ownedCapture) {
+      // The token stays on this same-origin request; no outside analytics or services.
+      const url = apiUrl('/api/stop', true);
+      if (navigator.sendBeacon) navigator.sendBeacon(url, new Blob([], {type:'text/plain'}));
+      else fetch(url, {method:'POST',keepalive:true}).catch(() => {});
+    }
+  });
+  window.addEventListener('pageshow', () => {
+    pageClosed = false;
+    previousResultSeq = null;
+    void pollLoop();
+  });
+  setInterval(refreshAges, 300);
+  if (/iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) $('iphoneSetup').open = true;
+  if (token) {
+    $('certificateLink').href = apiUrl('/phone-camera.mobileconfig', true).href;
+    void pollLoop();
+  } else {
+    notice('连接地址缺少本次会话凭证。请扫描电脑启动页的二维码，或复制电脑给出的完整手机地址。', 'error');
+    badge('缺少连接凭证', 'error');
+    $('certificateLink').removeAttribute('href');
+    $('certificateLink').setAttribute('aria-disabled','true');
+  }
+  controls();
+})();
+</script>
+</body>
+</html>

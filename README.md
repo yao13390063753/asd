@@ -2,6 +2,12 @@
 
 Known-brick recognition project built from 20 corrected CAD meshes. The baseline demo performs 2D instance segmentation; the experimental 3D track adds RGB-D ground truth, 6D pose estimates, and an output schema with placeholders for assembly connections.
 
+## 手机拍摄、电脑识别（2026-11-29）
+
+新增 `启动手机摄像头.bat`：iPhone 和电脑在同一个 Wi-Fi，手机扫码打开 Safari 采集后置摄像头，电脑运行现有 05 / 06 模型和 CAD 双栏界面，并返回结果供手机查看。首次需要按页面说明设置本项目的局域网 HTTPS 证书。完整步骤和限制见 [手机摄像头说明](PHONE_CAMERA_README.md)。
+
+这个入口默认使用 `pair05_real_best.pt`：已由两段私人视频抽出的 21 张训练图做小样本微调，另有 7 张验证与 9 张保留测试。结果和运行资产要求见 [实拍微调记录](REAL_FINETUNE_REPORT.md)。真实视频和权重不在 Git 中，旧合成运行包也不含新实拍权重，需向负责人另取。误检有所减少，05 遮挡和两块同时识别仍不稳定，3D / 插合没有得到准确性验证。下方“尚无真实数据”描述的是此前合成实验阶段。
+
 ## 最新交接：05 / 06 手部遮挡实验
 
 现在的演示主线是固定 05 / 06 两块积木：摄像头预测编号和轮廓，再估计位姿，右侧投影对应 STL。按用户约定，杆孔对齐后接触或浅插入即可作为“扣合 / 插合”的几何估计；仍需持续确认，画面重叠不算连接。

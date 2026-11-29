@@ -318,7 +318,7 @@ class PairSceneRenderer:
         text(24, 62, "青色 05 · 橙色 06     相机坐标 X 向右 / Y 向下 / Z 向前", 17, muted)
         draw.rounded_rectangle((812, 18, 1576, 58), radius=8,
                                fill=(61, 43, 23) if simulation else (18, 50, 58))
-        source_label = {"image": "图片推理", "video": "视频推理"}.get(info.get("source_kind"), "实时相机")
+        source_label = {"image": "图片推理", "video": "视频推理", "phone": "手机相机"}.get(info.get("source_kind"), "实时相机")
         if info.get("synthetic_input") and info.get("source_kind") in {"image", "video"}:
             source_label = "合成" + source_label
         text(828, 24, "仿真预演 · 使用已知位姿，不是识别结果" if simulation else source_label + " · 分割与三维位姿估计", 21,

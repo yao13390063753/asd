@@ -17,6 +17,7 @@ data/demo_3d*/
 data/demo_monocular_pose*/
 data/demo_rotation*/
 data/real_pair_demo/
+data/real_pair05*/
 data/pair05_finetune/
 data/pair05_occlusion*/
 data/synthetic/
@@ -49,3 +50,5 @@ final_results/pair05_demo/
 final_results/pair05_finetune/
 final_results/pair05_probe/inputs/
 final_results/pair05_occlusion/
+final_results/real_pair05*/
+final_results/phone_camera*/

@@ -1,0 +1,3 @@
+# Install after the existing pair05 runtime requirements; no global changes.
+cryptography==50.0.2
+qrcode==8.2
