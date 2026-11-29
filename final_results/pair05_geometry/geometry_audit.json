@@ -1,0 +1,285 @@
+{
+  "source": "bounded_inspection_of_supplied_stl_files",
+  "physical_measurement": false,
+  "physical_connection_validation": false,
+  "mesh_unit_to_meter_inherited": 0.001,
+  "physical_scale_verified": false,
+  "models": [
+    {
+      "path": "data\\bricks_corrected\\brick_complete_05.stl",
+      "sha256": "f5dc3276fa300df04ef64210b666489c52d886737395d6524eaf6ba61b68cfe3",
+      "bounds_raw": [
+        [
+          -1.510751724243164,
+          -0.9837636947631836,
+          -1.8461617231369019
+        ],
+        [
+          1.510751724243164,
+          0.9837636947631836,
+          1.8461617231369019
+        ]
+      ],
+      "extents_raw": [
+        3.021503448486328,
+        1.9675273895263672,
+        3.6923234462738037
+      ],
+      "vertices_after_in_memory_merge": 1777,
+      "faces": 3574,
+      "watertight_after_in_memory_merge": false
+    },
+    {
+      "path": "data\\bricks_corrected\\brick_complete_06.stl",
+      "sha256": "7401670e09d37c5b5feef87091a10e298cb8f042e59faa5f508c403523ff76c5",
+      "bounds_raw": [
+        [
+          -1.0,
+          -1.0,
+          -1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "extents_raw": [
+        2.0,
+        2.0,
+        2.0
+      ],
+      "vertices_after_in_memory_merge": 5237,
+      "faces": 10490,
+      "watertight_after_in_memory_merge": true
+    }
+  ],
+  "pin05": {
+    "axis_model": [
+      -0.4472136030682731,
+      0.0,
+      0.8944271872157583
+    ],
+    "center_raw": [
+      -0.4892482481648568,
+      -1.1192126742672197e-10,
+      0.15383830186580807
+    ],
+    "tip_raw": [
+      -1.294232732054888,
+      -1.1192126742672197e-10,
+      1.7638072355884524
+    ],
+    "radius_max_raw": 0.30000098046770984,
+    "full_shaft_length_raw": 3.6000001193688465,
+    "base_axial_max_from_pin_center_raw": -0.5636163479348656,
+    "exposed_pin_length_lower_bound_raw": 2.363616344283679
+  },
+  "socket06_sections": [
+    {
+      "axis": "x",
+      "sign": -1,
+      "position_raw": 0.9999,
+      "inner_radius_min_raw": 0.4426570740030731,
+      "inner_radius_max_raw": 0.4492481901036465
+    },
+    {
+      "axis": "x",
+      "sign": -1,
+      "position_raw": 0.95,
+      "inner_radius_min_raw": 0.33255442274595615,
+      "inner_radius_max_raw": 0.3392307660855903
+    },
+    {
+      "axis": "x",
+      "sign": -1,
+      "position_raw": 0.85,
+      "inner_radius_min_raw": 0.2938213348388672,
+      "inner_radius_max_raw": 0.30000001204362886
+    },
+    {
+      "axis": "x",
+      "sign": -1,
+      "position_raw": 0.5,
+      "inner_radius_min_raw": 0.2937473217994729,
+      "inner_radius_max_raw": 0.30011264061216886
+    },
+    {
+      "axis": "x",
+      "sign": 1,
+      "position_raw": 0.9999,
+      "inner_radius_min_raw": 0.293821058502777,
+      "inner_radius_max_raw": 0.30000001192092896
+    },
+    {
+      "axis": "x",
+      "sign": 1,
+      "position_raw": 0.95,
+      "inner_radius_min_raw": 0.29369814589775733,
+      "inner_radius_max_raw": 0.30000001192092896
+    },
+    {
+      "axis": "x",
+      "sign": 1,
+      "position_raw": 0.85,
+      "inner_radius_min_raw": 0.29354192223301834,
+      "inner_radius_max_raw": 0.30000001192092896
+    },
+    {
+      "axis": "x",
+      "sign": 1,
+      "position_raw": 0.5,
+      "inner_radius_min_raw": 0.2938213348388672,
+      "inner_radius_max_raw": 0.30000001192092896
+    },
+    {
+      "axis": "y",
+      "sign": -1,
+      "position_raw": 0.9999,
+      "inner_radius_min_raw": 0.4488312262548507,
+      "inner_radius_max_raw": 0.4489108520988843
+    },
+    {
+      "axis": "y",
+      "sign": -1,
+      "position_raw": 0.95,
+      "inner_radius_min_raw": 0.3387060906254507,
+      "inner_radius_max_raw": 0.339006779798021
+    },
+    {
+      "axis": "y",
+      "sign": -1,
+      "position_raw": 0.85,
+      "inner_radius_min_raw": 0.2999994783937203,
+      "inner_radius_max_raw": 0.300000840394794
+    },
+    {
+      "axis": "y",
+      "sign": -1,
+      "position_raw": 0.5,
+      "inner_radius_min_raw": 0.2996091991298234,
+      "inner_radius_max_raw": 0.30016996317576206
+    },
+    {
+      "axis": "y",
+      "sign": 1,
+      "position_raw": 0.9999,
+      "inner_radius_min_raw": 0.44883131814692356,
+      "inner_radius_max_raw": 0.4489109558686437
+    },
+    {
+      "axis": "y",
+      "sign": 1,
+      "position_raw": 0.95,
+      "inner_radius_min_raw": 0.3387060528929,
+      "inner_radius_max_raw": 0.33900673081241445
+    },
+    {
+      "axis": "y",
+      "sign": 1,
+      "position_raw": 0.85,
+      "inner_radius_min_raw": 0.2999994783937203,
+      "inner_radius_max_raw": 0.300000840394794
+    },
+    {
+      "axis": "y",
+      "sign": 1,
+      "position_raw": 0.5,
+      "inner_radius_min_raw": 0.2992912876818989,
+      "inner_radius_max_raw": 0.3000001907348633
+    },
+    {
+      "axis": "z",
+      "sign": -1,
+      "position_raw": 0.9999,
+      "inner_radius_min_raw": 0.44883119464118326,
+      "inner_radius_max_raw": 0.4489108853008076
+    },
+    {
+      "axis": "z",
+      "sign": -1,
+      "position_raw": 0.95,
+      "inner_radius_min_raw": 0.3387061656306629,
+      "inner_radius_max_raw": 0.339006846399734
+    },
+    {
+      "axis": "z",
+      "sign": -1,
+      "position_raw": 0.85,
+      "inner_radius_min_raw": 0.2999994628198201,
+      "inner_radius_max_raw": 0.30000082602967026
+    },
+    {
+      "axis": "z",
+      "sign": -1,
+      "position_raw": 0.5,
+      "inner_radius_min_raw": 0.29969362752837947,
+      "inner_radius_max_raw": 0.3000001907348633
+    },
+    {
+      "axis": "z",
+      "sign": 1,
+      "position_raw": 0.9999,
+      "inner_radius_min_raw": 0.4488312394168292,
+      "inner_radius_max_raw": 0.448910911244969
+    },
+    {
+      "axis": "z",
+      "sign": 1,
+      "position_raw": 0.95,
+      "inner_radius_min_raw": 0.33870619278474406,
+      "inner_radius_max_raw": 0.339006846399734
+    },
+    {
+      "axis": "z",
+      "sign": 1,
+      "position_raw": 0.85,
+      "inner_radius_min_raw": 0.2999994628198201,
+      "inner_radius_max_raw": 0.30000082602967026
+    },
+    {
+      "axis": "z",
+      "sign": 1,
+      "position_raw": 0.5,
+      "inner_radius_min_raw": 0.29969362752837947,
+      "inner_radius_max_raw": 0.3000001907348633
+    }
+  ],
+  "nominal_transform_model06_to_model05_m": [
+    [
+      -0.894427190999916,
+      0.0,
+      0.447213595499958,
+      -0.0009364618416000336
+    ],
+    [
+      0.0,
+      1.0000000000000002,
+      0.0,
+      0.0
+    ],
+    [
+      -0.447213595499958,
+      0.0,
+      -0.894427190999916,
+      0.0010482654882000672
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "mating_candidate_depth_m": 0.0018,
+  "findings": [
+    "05 contains an oblique cylindrical pin on a wedge/base; no nonidentity whole-mesh symmetry is assumed.",
+    "06 has three axis-aligned through-bores with six entrances, inner nominal radius about 0.30 raw units.",
+    "05 pin maximum radius is approximately 0.30 raw units: nominal zero clearance, not a proven mechanical fit.",
+    "The +X entrance is not flared like the other five; 24 cube rotations are not exact mesh symmetries.",
+    "The estimator enumerates actual connector frames and ignores circular-interface roll, not whole-object asymmetry.",
+    "At nominal depth 1.8 raw units, the near cube face is axially above all base vertices; this excludes base contact in that candidate orientation.",
+    "No exact triangle collision/solid contact validation was performed; 05 mesh is not watertight and bore tessellation can interfere with pin.",
+    "Depth interval 1.5 to 2.15 raw units is a demo assumption, not an annotated physical seating or latch condition."
+  ]
+}

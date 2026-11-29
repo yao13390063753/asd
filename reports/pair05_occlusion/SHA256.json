@@ -1,0 +1,14 @@
+{
+  "confusion_matrix.png": "3894b336144b99e29ad06edf6d636bde53e120dcc8bf608f52c15f46c55223c3",
+  "failure_01.jpg": "8394d2f911b3ed59116e76a9b6afc162e6986a67575f42d92ffa8a4851a23afe",
+  "failure_02.jpg": "8f8a91aac76296e7474e523c63341e155b2ac6055923c700d623974d3022d239",
+  "failure_03.jpg": "41512f7d8cdead6fcd135f2783ad1265f324f245ee762f3925197e0bab70de19",
+  "failure_04.jpg": "8933c864599c551db1c2e92fe41cf4777f21eb12c53975348fc05e1fb5f278d0",
+  "failure_montage.jpg": "daff5e9e7efce7276e435eb6673063c760d1bec0aafe47c7dd055b773d0f4f93",
+  "selected_summary.json": "66b41de77fdb504f2e74923920cca9300a541d06123809f20d5a22ef6974519d",
+  "success_montage.jpg": "bdc125b61cc8cf4f56926b1c0e699a372f09b074b128f48c44027af26fa267f9",
+  "training_config.json": "82c6a9d86350e11bdc541e1ec22cf216705c1e8a5cb5d550179415ec07595fb1",
+  "training_curves.png": "86b842ca54cff49e9af757f10484cd9154a4e2b72cb3fbac6b912476e3b3d430",
+  "training_results.csv": "0ef3c9dfcd067b86dc0a5398414858af19b14ded24fc94770526b38bdbab692a",
+  "visual_provenance.json": "468b1a6d296571f393e96a5200dc54c6cb9360ee3d477aa1a2112b93e6f409e7"
+}

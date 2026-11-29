@@ -16,6 +16,9 @@ data/demo_v4/
 data/demo_3d*/
 data/demo_monocular_pose*/
 data/demo_rotation*/
+data/real_pair_demo/
+data/pair05_finetune/
+data/pair05_occlusion*/
 data/synthetic/
 data/yolo_parts/
 
@@ -41,3 +44,8 @@ final_results/monocular_pose_*preflight*
 final_results/rotation_regressor_v*/
 final_results/silhouette_renderer_*failures/
 final_results/*smoke*
+final_results/cad_pose_preview/
+final_results/pair05_demo/
+final_results/pair05_finetune/
+final_results/pair05_probe/inputs/
+final_results/pair05_occlusion/

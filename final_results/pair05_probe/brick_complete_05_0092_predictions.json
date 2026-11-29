@@ -1,0 +1,157 @@
+{
+  "stem": "brick_complete_05_0092",
+  "source": {
+    "stem": "brick_complete_05_0092",
+    "archive_entry": "data/demo_monocular_pose_v1/raw/images/brick_complete_05_0092.png",
+    "metadata_entry": "data/demo_monocular_pose_v1/raw/meta/brick_complete_05_0092.json",
+    "synthetic_instances_1based": [
+      5,
+      6
+    ],
+    "primary_class_1based": 5,
+    "seed": 25207299,
+    "K": [
+      [
+        718.7317676493491,
+        0,
+        320.0
+      ],
+      [
+        0,
+        718.7317676493491,
+        320.0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "stats": {
+    "raw_detections": 2,
+    "region_detections": 2,
+    "region_rejected": 0,
+    "limit_rejected": 0,
+    "solved_poses": 2,
+    "rejected_poses": 0,
+    "class_rejected": 0,
+    "inference_ms": 184.12789999274537
+  },
+  "predictions": [
+    {
+      "track_id": 1,
+      "class_id": 4,
+      "class_confidence": 0.9342444539070129,
+      "color": null,
+      "box_xyxy": [
+        308.4219970703125,
+        188.43435668945312,
+        443.9796142578125,
+        357.1034240722656
+      ],
+      "detection_held": false,
+      "pose_status": "estimated",
+      "pose_pending": false,
+      "reason": "ok",
+      "pose_age_s": 0.0,
+      "raw_bbox_fit_error": 0.07576373952070406,
+      "translation_mm": [
+        1.3624337866694352,
+        -1.5023081183898386,
+        19.31641020626659
+      ],
+      "euler_xyz_deg": [
+        78.94347506726045,
+        28.106696617167998,
+        -82.54919505301643
+      ],
+      "transform_model_m_to_camera_m": [
+        [
+          0.1143825575709343,
+          0.25011587142944336,
+          -0.9614357352256775,
+          0.0013624337866694352
+        ],
+        [
+          -0.8746241331100464,
+          -0.4335976243019104,
+          -0.21685421466827393,
+          -0.0015023081183898387
+        ],
+        [
+          -0.47111496329307556,
+          0.8656991720199585,
+          0.1691613644361496,
+          0.01931641020626659
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "track_id": 2,
+      "class_id": 6,
+      "class_confidence": 0.3826504647731781,
+      "color": null,
+      "box_xyxy": [
+        230.4689483642578,
+        232.896484375,
+        365.42510986328125,
+        380.439697265625
+      ],
+      "detection_held": false,
+      "pose_status": "estimated",
+      "pose_pending": false,
+      "reason": "ok",
+      "pose_age_s": 0.0,
+      "raw_bbox_fit_error": 0.02357504995550832,
+      "translation_mm": [
+        -0.5155403042568778,
+        -0.39938066139331896,
+        20.854724029071093
+      ],
+      "euler_xyz_deg": [
+        121.22360006721497,
+        -44.01431062228215,
+        75.7679883912462
+      ],
+      "transform_model_m_to_camera_m": [
+        [
+          0.17680630087852478,
+          0.3563879430294037,
+          0.917456865310669,
+          -0.0005155403042568778
+        ],
+        [
+          0.6970937252044678,
+          -0.7033974528312683,
+          0.13889677822589874,
+          -0.000399380661393319
+        ],
+        [
+          0.6948379874229431,
+          0.6149955987930298,
+          -0.37280088663101196,
+          0.020854724029071094
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "predicted_classes_1based": [
+    5,
+    7
+  ],
+  "pose_count": 2,
+  "note": "Render labels only describe source composition; no matching/accuracy metric is claimed."
+}

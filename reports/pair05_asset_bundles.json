@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "bundles": [
+    {
+      "filename": "pair05_runtime_assets.zip",
+      "project_relative_path": "collaboration_data/pair05_runtime_assets.zip",
+      "bytes": 63931179,
+      "sha256": "48074d4c94d126b18f63b1a7c2d3ef6db37116a2fc316521bc7374ed3591f965",
+      "payload_files": 34,
+      "payload_bytes": 76768918
+    },
+    {
+      "filename": "pair05_synthetic_reproduction.zip",
+      "project_relative_path": "collaboration_data/pair05_synthetic_reproduction.zip",
+      "bytes": 299946784,
+      "sha256": "d9e6c47ba2baab55c8829d4f689f8b26a4256c137fdfda3b5b046895f977e360",
+      "payload_files": 4049,
+      "payload_bytes": 315286857
+    }
+  ],
+  "selected_segmentation": "final_results/pair05_occlusion_best.pt",
+  "selected_segmentation_sha256": "f22f2289f6c65d32f4b945c411df5cba06727c11470ee3aae0b8acd4a944836d",
+  "archive_upload_performed": false,
+  "bundled_visual_assets_synthetic_only": true,
+  "contains_real_camera_frames": false,
+  "physical_accuracy_verified": false,
+  "verification": {
+    "archive_sha256_sidecars_match": true,
+    "embedded_and_external_manifests_match": true,
+    "payload_file_counts_and_sizes_match": true,
+    "payload_sha256_all_verified_during_packaging": true,
+    "runtime_meshes": 20,
+    "selected_checkpoint_sha256_verified": true,
+    "replay_source": "synthetic_procedural_hand_replay",
+    "replay_frames": 144,
+    "replay_sha256": "1f520b25c1ddd1acfecbb3a9dfc8adc65459e01ea2c583fa0bef31dcc2957c84",
+    "new_dataset_scene_counts": {
+      "train": 320,
+      "val": 80,
+      "test": 80
+    },
+    "new_scene_metadata_sha256_checked": 480,
+    "image_mask_label_samples_checked": 9,
+    "portable_dataset_yamls_checked": 3,
+    "mixed_train_image_paths_resolved": 520,
+    "old_dataset_scene_counts": {
+      "train": 267,
+      "val": 80,
+      "probe": 6
+    },
+    "old_validation_raw_mask_metadata_pairs": 80,
+    "synthetic_public_report_files": 13,
+    "public_report_sha256_all_checked": true,
+    "training_plot_files": 11,
+    "pilot_and_initial_replay_excluded": true
+  },
+  "extraction": "Extract both archives into the matching source checkout root; no extra asd/ nesting. Runtime archive required; reproduction archive optional."
+}

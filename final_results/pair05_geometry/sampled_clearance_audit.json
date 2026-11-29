@@ -1,0 +1,14 @@
+{
+  "method": "bounded_surface_samples_nearest_oriented_triangle_normal_not_solid_boolean",
+  "sample_seed": 11,
+  "total_surface_samples": 1800,
+  "samples_inside_cube_aabb": 180,
+  "socket_watertight": true,
+  "socket_winding_consistent": true,
+  "max_estimated_surface_penetration_raw": 0.0004944724385699877,
+  "p95_estimated_surface_penetration_raw": 0.00015751669319005997,
+  "pin_radius_raw": 0.3,
+  "nominal_depth_raw": 1.8,
+  "large_sampled_penetrations_gt_0_01raw": 0,
+  "limitations": "Not exhaustive collision certification; zero nominal clearance and nonwatertight05 remain."
+}

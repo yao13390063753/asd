@@ -1,0 +1,71 @@
+schema_version: '1.0'
+status: inferred_geometry_demo_unvalidated
+pair_class_ids: [4, 5]
+coordinate_convention: model_m_to_camera_m_opencv
+physical_scale_verified: false
+mesh_unit_to_meter: 0.001
+operational_definition:
+  id: aligned_contact_or_insertion_demo_v2
+  source: explicit_user_instruction
+  user_wording: '扣在一起就当插上了'
+  interpretation: aligned_pin_socket_contact_or_shallow_insertion_counts_for_this_demo
+  full_insertion_required: false
+  arbitrary_body_contact_or_bbox_overlap_counts: false
+  contact_depth_tolerance_m: 0.00005
+notes:
+  - Connector candidates were inferred from the supplied STL meshes, not physical measurements.
+  - Inherited scale makes the cube 2 mm wide; actual printed scale is unknown.
+  - Pin and bore have equal nominal radius; tessellation can cause small interference.
+  - Tolerances are for noisy demonstration estimates, not collision-free mechanical assembly.
+  - The user accepts aligned pin/socket mating contact as inserted; full insertion is not required.
+  - Connected means sustained estimated aligned contact or insertion, not verified latch or seating.
+  - The small negative depth allowance is demo pose/contact tolerance, not acceptance of a visible gap.
+  - No pose, class, mask, or tracking confidence is converted into physical connection confidence.
+models:
+  '4':
+    name: brick_complete_05
+    mesh: data/bricks_corrected/brick_complete_05.stl
+    bounds_model_m: [[-0.001510751724, -0.000983763695, -0.001846161723], [0.001510751724, 0.000983763695, 0.001846161723]]
+    whole_mesh_symmetry: identity_only
+    connector:
+      id: pin_tip
+      kind: cylindrical_pin
+      origin_model_m: [-0.001294232718, 0.0, 0.001763807241]
+      axis_model: [-0.4472135955, 0.0, 0.8944271910]
+      radius_m: 0.0003
+      exposed_length_lower_bound_m: 0.0023636
+      twist_equivalence: circular_interface_only_not_whole_object
+  '5':
+    name: brick_complete_06
+    mesh: data/bricks_corrected/brick_complete_06.stl
+    bounds_model_m: [[-0.001, -0.001, -0.001], [0.001, 0.001, 0.001]]
+    whole_mesh_symmetry: unverified_do_not_use_24_candidates_as_exact
+    connector_equivalence: six_axis_aligned_bore_entrances_have_matching_nominal_radius
+    bore_radius_m: 0.0003
+    nominal_bore_length_m: 0.002
+    connectors:
+      - {id: x_minus, origin_model_m: [-0.001, 0.0, 0.0], inward_axis_model: [1.0, 0.0, 0.0]}
+      - {id: x_plus, origin_model_m: [0.001, 0.0, 0.0], inward_axis_model: [-1.0, 0.0, 0.0], note: no_matching_flared_entrance}
+      - {id: y_minus, origin_model_m: [0.0, -0.001, 0.0], inward_axis_model: [0.0, 1.0, 0.0]}
+      - {id: y_plus, origin_model_m: [0.0, 0.001, 0.0], inward_axis_model: [0.0, -1.0, 0.0]}
+      - {id: z_minus, origin_model_m: [0.0, 0.0, -0.001], inward_axis_model: [0.0, 0.0, 1.0]}
+      - {id: z_plus, origin_model_m: [0.0, 0.0, 0.001], inward_axis_model: [0.0, 0.0, -1.0]}
+mating_candidate:
+  pin_connector: pin_tip
+  nominal_socket_connector: z_plus
+  insertion_depth_m: 0.0018
+  derivation: align_pin_axis_with_socket_inward_axis_and_place_tip_at_entry_plus_depth
+thresholds:
+  min_class_confidence: 0.35
+  max_pose_age_s: 0.15
+  max_sample_gap_s: 0.6
+  connected_axis_angle_deg: 12.0
+  connected_radial_error_m: 0.00012
+  connected_depth_min_m: -0.00005
+  connected_depth_max_m: 0.00215
+  candidate_axis_angle_deg: 32.0
+  candidate_radial_error_m: 0.00045
+  candidate_depth_min_m: -0.0006
+  candidate_depth_max_m: 0.00225
+  confirmation_duration_s: 0.5
+  confirmation_min_samples: 3

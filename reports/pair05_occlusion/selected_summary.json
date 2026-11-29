@@ -1,0 +1,1063 @@
+{
+  "schema_version": 1,
+  "synthetic_only": true,
+  "selected_checkpoint": "final_results/pair05_occlusion_best.pt",
+  "selected_checkpoint_sha256": "f22f2289f6c65d32f4b945c411df5cba06727c11470ee3aae0b8acd4a944836d",
+  "baseline_checkpoint": "final_results/pair05_best.pt",
+  "protocol": {
+    "confidence": 0.35,
+    "nms_iou": 0.7,
+    "visible_mask_iou": 0.5,
+    "classes_0based": [
+      4,
+      5
+    ],
+    "prediction": "YOLO.predict ordinary best-class NMS, retina masks; no ground-truth input to predictor",
+    "matching": "Classwise greedy descending visible-mask IoU, one-to-one, threshold >= .5",
+    "occlusion_bands": "Visibility >= .85: low; [.5,.85): moderate; [.15,.5): heavy; < .15: extreme. Frame band uses minimum target visibility.",
+    "minimum_visible_pixels": 24,
+    "excluded_targets": "Zero visible pixels and 1..23 pixels excluded from TP/FN to align training labels; counts reported separately. Moderate/heavy/extreme targets with >=24 pixels remain evaluated.",
+    "both_detected": "Denominator: both classes 05 and 06 have >=24 visible pixels. Numerator: each has a same-class visible-mask match."
+  },
+  "selection_checks": {
+    "overall_f1_gain_at_least_.01": true,
+    "both_detected_drop_at_most_.02": true,
+    "hand_only_fp_increase_at_most_.10": true,
+    "old_clean_f1_drop_at_most_.03": true
+  },
+  "validation": {
+    "baseline": {
+      "sha256": "d54d10c777ed06425ef64f1d43a46a6e287c03d0333b4a9e77a816ec548dfc92",
+      "frames": 80,
+      "elapsed_s": 2.594000000040978,
+      "per_class_1based": {
+        "5": {
+          "tp": 27,
+          "fp": 70,
+          "fn": 31,
+          "precision": 0.27835051546391754,
+          "recall": 0.46551724137931033,
+          "f1": 0.3483870967741935
+        },
+        "6": {
+          "tp": 30,
+          "fp": 10,
+          "fn": 24,
+          "precision": 0.75,
+          "recall": 0.5555555555555556,
+          "f1": 0.6382978723404256
+        }
+      },
+      "overall": {
+        "tp": 57,
+        "fp": 80,
+        "fn": 55,
+        "precision": 0.41605839416058393,
+        "recall": 0.5089285714285714,
+        "f1": 0.45783132530120474
+      },
+      "frame_occlusion_bands": {
+        "low_occlusion": {
+          "tp": 18,
+          "fp": 8,
+          "fn": 10,
+          "precision": 0.6923076923076923,
+          "recall": 0.6428571428571429,
+          "f1": 0.6666666666666666,
+          "frames": 16
+        },
+        "moderate_occlusion": {
+          "tp": 35,
+          "fp": 29,
+          "fn": 27,
+          "precision": 0.546875,
+          "recall": 0.5645161290322581,
+          "f1": 0.5555555555555557,
+          "frames": 32
+        },
+        "extreme_occlusion": {
+          "tp": 0,
+          "fp": 8,
+          "fn": 4,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "frames": 6
+        },
+        "no_visible_target": {
+          "tp": 0,
+          "fp": 15,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "frames": 16
+        },
+        "heavy_occlusion": {
+          "tp": 4,
+          "fp": 20,
+          "fn": 14,
+          "precision": 0.16666666666666666,
+          "recall": 0.2222222222222222,
+          "f1": 0.1904761904761905,
+          "frames": 10
+        }
+      },
+      "instance_visibility_recall": {
+        "low_occlusion/class6": {
+          "tp": 24,
+          "fn": 9,
+          "recall": 0.7272727272727273
+        },
+        "low_occlusion/class5": {
+          "tp": 22,
+          "fn": 5,
+          "recall": 0.8148148148148148
+        },
+        "moderate_occlusion/class6": {
+          "tp": 6,
+          "fn": 9,
+          "recall": 0.4
+        },
+        "heavy_occlusion/class5": {
+          "tp": 0,
+          "fn": 9,
+          "recall": 0.0
+        },
+        "moderate_occlusion/class5": {
+          "tp": 5,
+          "fn": 16,
+          "recall": 0.23809523809523808
+        },
+        "heavy_occlusion/class6": {
+          "tp": 0,
+          "fn": 5,
+          "recall": 0.0
+        },
+        "extreme_occlusion/class5": {
+          "tp": 0,
+          "fn": 1,
+          "recall": 0.0
+        },
+        "extreme_occlusion/class6": {
+          "tp": 0,
+          "fn": 1,
+          "recall": 0.0
+        }
+      },
+      "states": {
+        "separated": {
+          "tp": 13,
+          "fp": 15,
+          "fn": 9,
+          "precision": 0.4642857142857143,
+          "recall": 0.5909090909090909,
+          "f1": 0.52,
+          "frames": 16
+        },
+        "contact_mated": {
+          "tp": 18,
+          "fp": 15,
+          "fn": 13,
+          "precision": 0.5454545454545454,
+          "recall": 0.5806451612903226,
+          "f1": 0.5625,
+          "frames": 16
+        },
+        "inserted": {
+          "tp": 14,
+          "fp": 15,
+          "fn": 14,
+          "precision": 0.4827586206896552,
+          "recall": 0.5,
+          "f1": 0.49122807017543857,
+          "frames": 16
+        },
+        "near_aligned": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 7,
+          "precision": 0.5,
+          "recall": 0.5333333333333333,
+          "f1": 0.5161290322580646,
+          "frames": 8
+        },
+        "near_misaligned": {
+          "tp": 4,
+          "fp": 12,
+          "fn": 12,
+          "precision": 0.25,
+          "recall": 0.25,
+          "f1": 0.25,
+          "frames": 8
+        },
+        "hand_only": {
+          "tp": 0,
+          "fp": 15,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "frames": 8
+        },
+        "background": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "frames": 8
+        }
+      },
+      "target_exclusions": {
+        "zero_visible_pixels": 7,
+        "one_to_23_visible_pixels": 0
+      },
+      "hand_only": {
+        "frames": 8,
+        "false_positives": 15,
+        "frames_with_false_positives": 7,
+        "false_positives_per_frame": 1.875,
+        "frames_with_false_positive_rate": 0.875
+      },
+      "both_detected": {
+        "both_visible_frames": 50,
+        "both_matched_frames": 14,
+        "rate": 0.28
+      }
+    },
+    "selected": {
+      "sha256": "f22f2289f6c65d32f4b945c411df5cba06727c11470ee3aae0b8acd4a944836d",
+      "frames": 80,
+      "elapsed_s": 2.077999999979511,
+      "per_class_1based": {
+        "5": {
+          "tp": 48,
+          "fp": 5,
+          "fn": 10,
+          "precision": 0.9056603773584906,
+          "recall": 0.8275862068965517,
+          "f1": 0.8648648648648648
+        },
+        "6": {
+          "tp": 50,
+          "fp": 5,
+          "fn": 4,
+          "precision": 0.9090909090909091,
+          "recall": 0.9259259259259259,
+          "f1": 0.9174311926605504
+        }
+      },
+      "overall": {
+        "tp": 98,
+        "fp": 10,
+        "fn": 14,
+        "precision": 0.9074074074074074,
+        "recall": 0.875,
+        "f1": 0.8909090909090909
+      },
+      "frame_occlusion_bands": {
+        "low_occlusion": {
+          "tp": 28,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.9655172413793104,
+          "recall": 1.0,
+          "f1": 0.9824561403508771,
+          "frames": 16
+        },
+        "moderate_occlusion": {
+          "tp": 61,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.9682539682539683,
+          "recall": 0.9838709677419355,
+          "f1": 0.976,
+          "frames": 32
+        },
+        "extreme_occlusion": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.5,
+          "recall": 0.25,
+          "f1": 0.3333333333333333,
+          "frames": 6
+        },
+        "no_visible_target": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "frames": 16
+        },
+        "heavy_occlusion": {
+          "tp": 8,
+          "fp": 5,
+          "fn": 10,
+          "precision": 0.6153846153846154,
+          "recall": 0.4444444444444444,
+          "f1": 0.5161290322580646,
+          "frames": 10
+        }
+      },
+      "instance_visibility_recall": {
+        "low_occlusion/class6": {
+          "tp": 33,
+          "fn": 0,
+          "recall": 1.0
+        },
+        "low_occlusion/class5": {
+          "tp": 27,
+          "fn": 0,
+          "recall": 1.0
+        },
+        "moderate_occlusion/class6": {
+          "tp": 15,
+          "fn": 0,
+          "recall": 1.0
+        },
+        "heavy_occlusion/class5": {
+          "tp": 2,
+          "fn": 7,
+          "recall": 0.2222222222222222
+        },
+        "moderate_occlusion/class5": {
+          "tp": 19,
+          "fn": 2,
+          "recall": 0.9047619047619048
+        },
+        "heavy_occlusion/class6": {
+          "tp": 2,
+          "fn": 3,
+          "recall": 0.4
+        },
+        "extreme_occlusion/class5": {
+          "tp": 0,
+          "fn": 1,
+          "recall": 0.0
+        },
+        "extreme_occlusion/class6": {
+          "tp": 0,
+          "fn": 1,
+          "recall": 0.0
+        }
+      },
+      "states": {
+        "separated": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.9545454545454546,
+          "f1": 0.9767441860465117,
+          "frames": 16
+        },
+        "contact_mated": {
+          "tp": 27,
+          "fp": 2,
+          "fn": 4,
+          "precision": 0.9310344827586207,
+          "recall": 0.8709677419354839,
+          "f1": 0.9,
+          "frames": 16
+        },
+        "inserted": {
+          "tp": 24,
+          "fp": 2,
+          "fn": 4,
+          "precision": 0.9230769230769231,
+          "recall": 0.8571428571428571,
+          "f1": 0.888888888888889,
+          "frames": 16
+        },
+        "near_aligned": {
+          "tp": 13,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.8666666666666667,
+          "recall": 0.8666666666666667,
+          "f1": 0.8666666666666667,
+          "frames": 8
+        },
+        "near_misaligned": {
+          "tp": 13,
+          "fp": 3,
+          "fn": 3,
+          "precision": 0.8125,
+          "recall": 0.8125,
+          "f1": 0.8125,
+          "frames": 8
+        },
+        "hand_only": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "frames": 8
+        },
+        "background": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "frames": 8
+        }
+      },
+      "target_exclusions": {
+        "zero_visible_pixels": 7,
+        "one_to_23_visible_pixels": 0
+      },
+      "hand_only": {
+        "frames": 8,
+        "false_positives": 1,
+        "frames_with_false_positives": 1,
+        "false_positives_per_frame": 0.125,
+        "frames_with_false_positive_rate": 0.125
+      },
+      "both_detected": {
+        "both_visible_frames": 50,
+        "both_matched_frames": 42,
+        "rate": 0.84
+      }
+    }
+  },
+  "old_validation": {
+    "baseline": {
+      "sha256": "d54d10c777ed06425ef64f1d43a46a6e287c03d0333b4a9e77a816ec548dfc92",
+      "frames": 80,
+      "elapsed_s": 1.797000000020489,
+      "per_class_1based": {
+        "5": {
+          "tp": 33,
+          "fp": 5,
+          "fn": 3,
+          "precision": 0.868421052631579,
+          "recall": 0.9166666666666666,
+          "f1": 0.8918918918918918
+        },
+        "6": {
+          "tp": 19,
+          "fp": 6,
+          "fn": 10,
+          "precision": 0.76,
+          "recall": 0.6551724137931034,
+          "f1": 0.7037037037037037
+        }
+      },
+      "overall": {
+        "tp": 52,
+        "fp": 11,
+        "fn": 13,
+        "precision": 0.8253968253968254,
+        "recall": 0.8,
+        "f1": 0.8125
+      },
+      "frame_occlusion_bands": {
+        "old_scene": {
+          "tp": 52,
+          "fp": 11,
+          "fn": 13,
+          "precision": 0.8253968253968254,
+          "recall": 0.8,
+          "f1": 0.8125,
+          "frames": 80
+        }
+      },
+      "instance_visibility_recall": {
+        "not_measured/class5": {
+          "tp": 33,
+          "fn": 3,
+          "recall": 0.9166666666666666
+        },
+        "not_measured/class6": {
+          "tp": 19,
+          "fn": 10,
+          "recall": 0.6551724137931034
+        }
+      },
+      "states": {
+        "old_scene": {
+          "tp": 52,
+          "fp": 11,
+          "fn": 13,
+          "precision": 0.8253968253968254,
+          "recall": 0.8,
+          "f1": 0.8125,
+          "frames": 80
+        }
+      },
+      "target_exclusions": {
+        "zero_visible_pixels": 0,
+        "one_to_23_visible_pixels": 0
+      },
+      "hand_only": {
+        "frames": 0,
+        "false_positives": 0,
+        "frames_with_false_positives": 0,
+        "false_positives_per_frame": 0.0,
+        "frames_with_false_positive_rate": 0.0
+      },
+      "both_detected": {
+        "both_visible_frames": 1,
+        "both_matched_frames": 0,
+        "rate": 0.0
+      }
+    },
+    "selected": {
+      "sha256": "f22f2289f6c65d32f4b945c411df5cba06727c11470ee3aae0b8acd4a944836d",
+      "frames": 80,
+      "elapsed_s": 1.5,
+      "per_class_1based": {
+        "5": {
+          "tp": 30,
+          "fp": 1,
+          "fn": 6,
+          "precision": 0.967741935483871,
+          "recall": 0.8333333333333334,
+          "f1": 0.8955223880597015
+        },
+        "6": {
+          "tp": 23,
+          "fp": 6,
+          "fn": 6,
+          "precision": 0.7931034482758621,
+          "recall": 0.7931034482758621,
+          "f1": 0.7931034482758621
+        }
+      },
+      "overall": {
+        "tp": 53,
+        "fp": 7,
+        "fn": 12,
+        "precision": 0.8833333333333333,
+        "recall": 0.8153846153846154,
+        "f1": 0.848
+      },
+      "frame_occlusion_bands": {
+        "old_scene": {
+          "tp": 53,
+          "fp": 7,
+          "fn": 12,
+          "precision": 0.8833333333333333,
+          "recall": 0.8153846153846154,
+          "f1": 0.848,
+          "frames": 80
+        }
+      },
+      "instance_visibility_recall": {
+        "not_measured/class5": {
+          "tp": 30,
+          "fn": 6,
+          "recall": 0.8333333333333334
+        },
+        "not_measured/class6": {
+          "tp": 23,
+          "fn": 6,
+          "recall": 0.7931034482758621
+        }
+      },
+      "states": {
+        "old_scene": {
+          "tp": 53,
+          "fp": 7,
+          "fn": 12,
+          "precision": 0.8833333333333333,
+          "recall": 0.8153846153846154,
+          "f1": 0.848,
+          "frames": 80
+        }
+      },
+      "target_exclusions": {
+        "zero_visible_pixels": 0,
+        "one_to_23_visible_pixels": 0
+      },
+      "hand_only": {
+        "frames": 0,
+        "false_positives": 0,
+        "frames_with_false_positives": 0,
+        "false_positives_per_frame": 0.0,
+        "frames_with_false_positive_rate": 0.0
+      },
+      "both_detected": {
+        "both_visible_frames": 1,
+        "both_matched_frames": 0,
+        "rate": 0.0
+      }
+    }
+  },
+  "test": {
+    "baseline": {
+      "sha256": "d54d10c777ed06425ef64f1d43a46a6e287c03d0333b4a9e77a816ec548dfc92",
+      "frames": 80,
+      "elapsed_s": 2.344000000040978,
+      "per_class_1based": {
+        "5": {
+          "tp": 29,
+          "fp": 58,
+          "fn": 31,
+          "precision": 0.3333333333333333,
+          "recall": 0.48333333333333334,
+          "f1": 0.39455782312925164
+        },
+        "6": {
+          "tp": 31,
+          "fp": 9,
+          "fn": 26,
+          "precision": 0.775,
+          "recall": 0.543859649122807,
+          "f1": 0.6391752577319588
+        }
+      },
+      "overall": {
+        "tp": 60,
+        "fp": 67,
+        "fn": 57,
+        "precision": 0.47244094488188976,
+        "recall": 0.5128205128205128,
+        "f1": 0.4918032786885246
+      },
+      "frame_occlusion_bands": {
+        "low_occlusion": {
+          "tp": 34,
+          "fp": 15,
+          "fn": 8,
+          "precision": 0.6938775510204082,
+          "recall": 0.8095238095238095,
+          "f1": 0.7472527472527472,
+          "frames": 23
+        },
+        "moderate_occlusion": {
+          "tp": 19,
+          "fp": 31,
+          "fn": 28,
+          "precision": 0.38,
+          "recall": 0.40425531914893614,
+          "f1": 0.3917525773195877,
+          "frames": 24
+        },
+        "heavy_occlusion": {
+          "tp": 7,
+          "fp": 13,
+          "fn": 16,
+          "precision": 0.35,
+          "recall": 0.30434782608695654,
+          "f1": 0.3255813953488372,
+          "frames": 12
+        },
+        "extreme_occlusion": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "frames": 5
+        },
+        "no_visible_target": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "frames": 16
+        }
+      },
+      "instance_visibility_recall": {
+        "low_occlusion/class5": {
+          "tp": 26,
+          "fn": 6,
+          "recall": 0.8125
+        },
+        "moderate_occlusion/class6": {
+          "tp": 6,
+          "fn": 5,
+          "recall": 0.5454545454545454
+        },
+        "heavy_occlusion/class5": {
+          "tp": 0,
+          "fn": 7,
+          "recall": 0.0
+        },
+        "heavy_occlusion/class6": {
+          "tp": 0,
+          "fn": 8,
+          "recall": 0.0
+        },
+        "low_occlusion/class6": {
+          "tp": 25,
+          "fn": 11,
+          "recall": 0.6944444444444444
+        },
+        "extreme_occlusion/class5": {
+          "tp": 0,
+          "fn": 1,
+          "recall": 0.0
+        },
+        "moderate_occlusion/class5": {
+          "tp": 3,
+          "fn": 17,
+          "recall": 0.15
+        },
+        "extreme_occlusion/class6": {
+          "tp": 0,
+          "fn": 2,
+          "recall": 0.0
+        }
+      },
+      "states": {
+        "separated": {
+          "tp": 14,
+          "fp": 12,
+          "fn": 11,
+          "precision": 0.5384615384615384,
+          "recall": 0.56,
+          "f1": 0.5490196078431373,
+          "frames": 16
+        },
+        "contact_mated": {
+          "tp": 10,
+          "fp": 29,
+          "fn": 21,
+          "precision": 0.2564102564102564,
+          "recall": 0.3225806451612903,
+          "f1": 0.2857142857142857,
+          "frames": 16
+        },
+        "inserted": {
+          "tp": 16,
+          "fp": 12,
+          "fn": 13,
+          "precision": 0.5714285714285714,
+          "recall": 0.5517241379310345,
+          "f1": 0.5614035087719299,
+          "frames": 16
+        },
+        "near_aligned": {
+          "tp": 8,
+          "fp": 2,
+          "fn": 8,
+          "precision": 0.8,
+          "recall": 0.5,
+          "f1": 0.6153846153846154,
+          "frames": 8
+        },
+        "near_misaligned": {
+          "tp": 12,
+          "fp": 7,
+          "fn": 4,
+          "precision": 0.631578947368421,
+          "recall": 0.75,
+          "f1": 0.6857142857142857,
+          "frames": 8
+        },
+        "hand_only": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "frames": 8
+        },
+        "background": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "frames": 8
+        }
+      },
+      "target_exclusions": {
+        "zero_visible_pixels": 3,
+        "one_to_23_visible_pixels": 1
+      },
+      "hand_only": {
+        "frames": 8,
+        "false_positives": 5,
+        "frames_with_false_positives": 4,
+        "false_positives_per_frame": 0.625,
+        "frames_with_false_positive_rate": 0.5
+      },
+      "both_detected": {
+        "both_visible_frames": 54,
+        "both_matched_frames": 18,
+        "rate": 0.3333333333333333
+      }
+    },
+    "selected": {
+      "sha256": "f22f2289f6c65d32f4b945c411df5cba06727c11470ee3aae0b8acd4a944836d",
+      "frames": 80,
+      "elapsed_s": 2.172000000020489,
+      "per_class_1based": {
+        "5": {
+          "tp": 56,
+          "fp": 4,
+          "fn": 4,
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1": 0.9333333333333333
+        },
+        "6": {
+          "tp": 53,
+          "fp": 6,
+          "fn": 4,
+          "precision": 0.8983050847457628,
+          "recall": 0.9298245614035088,
+          "f1": 0.9137931034482759
+        }
+      },
+      "overall": {
+        "tp": 109,
+        "fp": 10,
+        "fn": 8,
+        "precision": 0.9159663865546218,
+        "recall": 0.9316239316239316,
+        "f1": 0.9237288135593219
+      },
+      "frame_occlusion_bands": {
+        "low_occlusion": {
+          "tp": 42,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.9767441860465116,
+          "recall": 1.0,
+          "f1": 0.988235294117647,
+          "frames": 23
+        },
+        "moderate_occlusion": {
+          "tp": 47,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "frames": 24
+        },
+        "heavy_occlusion": {
+          "tp": 18,
+          "fp": 8,
+          "fn": 5,
+          "precision": 0.6923076923076923,
+          "recall": 0.782608695652174,
+          "f1": 0.7346938775510203,
+          "frames": 12
+        },
+        "extreme_occlusion": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 3,
+          "precision": 0.6666666666666666,
+          "recall": 0.4,
+          "f1": 0.5,
+          "frames": 5
+        },
+        "no_visible_target": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "frames": 16
+        }
+      },
+      "instance_visibility_recall": {
+        "low_occlusion/class5": {
+          "tp": 32,
+          "fn": 0,
+          "recall": 1.0
+        },
+        "moderate_occlusion/class6": {
+          "tp": 10,
+          "fn": 1,
+          "recall": 0.9090909090909091
+        },
+        "heavy_occlusion/class5": {
+          "tp": 4,
+          "fn": 3,
+          "recall": 0.5714285714285714
+        },
+        "heavy_occlusion/class6": {
+          "tp": 7,
+          "fn": 1,
+          "recall": 0.875
+        },
+        "low_occlusion/class6": {
+          "tp": 36,
+          "fn": 0,
+          "recall": 1.0
+        },
+        "extreme_occlusion/class5": {
+          "tp": 0,
+          "fn": 1,
+          "recall": 0.0
+        },
+        "moderate_occlusion/class5": {
+          "tp": 20,
+          "fn": 0,
+          "recall": 1.0
+        },
+        "extreme_occlusion/class6": {
+          "tp": 0,
+          "fn": 2,
+          "recall": 0.0
+        }
+      },
+      "states": {
+        "separated": {
+          "tp": 23,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.92,
+          "recall": 0.92,
+          "f1": 0.92,
+          "frames": 16
+        },
+        "contact_mated": {
+          "tp": 30,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1.0,
+          "recall": 0.967741935483871,
+          "f1": 0.9836065573770492,
+          "frames": 16
+        },
+        "inserted": {
+          "tp": 28,
+          "fp": 3,
+          "fn": 1,
+          "precision": 0.9032258064516129,
+          "recall": 0.9655172413793104,
+          "f1": 0.9333333333333333,
+          "frames": 16
+        },
+        "near_aligned": {
+          "tp": 14,
+          "fp": 1,
+          "fn": 2,
+          "precision": 0.9333333333333333,
+          "recall": 0.875,
+          "f1": 0.9032258064516129,
+          "frames": 8
+        },
+        "near_misaligned": {
+          "tp": 14,
+          "fp": 4,
+          "fn": 2,
+          "precision": 0.7777777777777778,
+          "recall": 0.875,
+          "f1": 0.823529411764706,
+          "frames": 8
+        },
+        "hand_only": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "frames": 8
+        },
+        "background": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "frames": 8
+        }
+      },
+      "target_exclusions": {
+        "zero_visible_pixels": 3,
+        "one_to_23_visible_pixels": 1
+      },
+      "hand_only": {
+        "frames": 8,
+        "false_positives": 0,
+        "frames_with_false_positives": 0,
+        "false_positives_per_frame": 0.0,
+        "frames_with_false_positive_rate": 0.0
+      },
+      "both_detected": {
+        "both_visible_frames": 54,
+        "both_matched_frames": 50,
+        "rate": 0.9259259259259259
+      }
+    }
+  },
+  "training": {
+    "epochs_reached": 14,
+    "time_limit_triggered": true,
+    "training_call_elapsed_s": 435.90600000001723,
+    "timing_note": "Batch updates are bounded; final validation/plots may add wrap-up time.",
+    "observed_batches": [
+      8
+    ],
+    "baseline_sha256": "d54d10c777ed06425ef64f1d43a46a6e287c03d0333b4a9e77a816ec548dfc92"
+  },
+  "source_report_hashes": {
+    "evaluation_selection.json": "18a688e8299e72f23f04d3794ef8efa665218d8870769217c2d70a71da6e7397",
+    "evaluation_final_test.json": "2fc83fd0d8fd2e922674f694713acc0f8fbd4d24bfd32254402fad39cfcb8935"
+  },
+  "confusion_matrix": {
+    "rows": [
+      "05",
+      "06",
+      "unmatched_prediction"
+    ],
+    "columns": [
+      "05",
+      "06",
+      "unmatched_gt"
+    ],
+    "counts": [
+      [
+        55,
+        3,
+        2
+      ],
+      [
+        1,
+        53,
+        3
+      ],
+      [
+        4,
+        3,
+        0
+      ]
+    ],
+    "matching": "Greedy descending maskIoU>=.5 ignoring class; official TP/FP/FN remains classwise."
+  },
+  "visual_reproduction": {
+    "matches_fixed_test_counts": true,
+    "actual_counts": {
+      "tp": 109,
+      "fp": 10,
+      "fn": 8,
+      "precision": 0.9159663865546218,
+      "recall": 0.9316239316239316,
+      "f1": 0.9237288135593219
+    }
+  },
+  "limitations": [
+    "Procedural stylized CG hands; no real-camera accuracy claim.",
+    "Segmentation only; rotation/connection accuracy was not evaluated.",
+    "Heavy/extreme occlusion still causes misses; small subgroups have limited evidence.",
+    "Old-clean class05 recall fell from33/36 to30/36 while precision increased; aggregate old-clean F1 improved.",
+    "Training curves are standard YOLO validation metrics, distinct from fixed-threshold selection metrics.",
+    "Sixteen small/disconnected polygon approximations had IoU<.98; raw visible masks define evaluation."
+  ]
+}

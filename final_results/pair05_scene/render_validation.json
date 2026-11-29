@@ -1,0 +1,26 @@
+{
+  "mesh_faces": {
+    "4": 3574,
+    "5": 10490
+  },
+  "canvas_ms": [
+    219.30329996393993,
+    127.6367999962531,
+    129.4253999949433,
+    131.69769995147362,
+    130.53169997874647,
+    136.01750001544133,
+    131.31850003264844,
+    135.3884999989532
+  ],
+  "median_canvas_ms": 131.50809999206103,
+  "median_canvas_fps": 7.604094349020088,
+  "last_virtual_render": {
+    "objects_drawn": 2,
+    "faces_drawn": 14064,
+    "held_objects": 2,
+    "render_ms": 86.6078999824822
+  },
+  "mode": "simulation_truth",
+  "note": "Known-pose rendering smoke only; no camera, detector or connection accuracy claim"
+}

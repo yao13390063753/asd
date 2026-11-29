@@ -1,0 +1,44 @@
+{
+  "actual_faces": {
+    "4": 3574,
+    "5": 10490
+  },
+  "verified_closed_culling": {
+    "4": false,
+    "5": true
+  },
+  "moving_two_scene_canvas_ms": [
+    261.16739999270067,
+    106.12130002118647,
+    122.14980000862852,
+    168.98780001793057,
+    114.74129999987781,
+    102.12209995370358,
+    120.77699997462332,
+    107.29860002174973,
+    114.56059996271506,
+    123.93830000655726
+  ],
+  "moving_virtual_ms": [
+    65.37000002572313,
+    66.66710000718012,
+    69.31669998448342,
+    117.28829995263368,
+    76.58020005328581,
+    52.26409999886528,
+    68.92749998951331,
+    60.288699984084815,
+    63.85239999508485,
+    62.75510002160445
+  ],
+  "median_full_loop_ms": 117.75914998725057,
+  "median_full_loop_fps": 8.49190912220636,
+  "last_virtual_render": {
+    "objects_drawn": 2,
+    "faces_drawn": 9007,
+    "held_objects": 0,
+    "render_ms": 1.4587999903596938,
+    "reused_same_pose_scene": true
+  },
+  "note": "Both scene render and full UI; both poses change each frame (asserted); second same-pose render reuses exact cache (asserted). No model inference."
+}

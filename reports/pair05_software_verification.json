@@ -1,0 +1,47 @@
+{
+  "unique_tests_covered": 111,
+  "cpu": {
+    "tests_discovered": 111,
+    "tests_run": 108,
+    "passed": 108,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "excluded_opengl_tests": [
+      "test_pair05_occlusion_data.OcclusionDepthRenderTests.test_background_has_no_object_or_hand_labels",
+      "test_pair05_occlusion_data.OcclusionDepthRenderTests.test_hand_only_cannot_become_false_bricks_at_antialiased_edges",
+      "test_pair05_occlusion_data.OcclusionDepthRenderTests.test_visible_masks_are_subsets_of_amodal_and_exclude_hand"
+    ],
+    "elapsed_s": 21.12,
+    "successful": true,
+    "log": "final_results\\logs\\pair05_cpu_unit_suite.log",
+    "gpu_access_disabled": true
+  },
+  "additional_render_suite": {
+    "tests_passed": 7,
+    "overlap_with_cpu": 4,
+    "new_opengl_tests_passed": 3
+  },
+  "pip_check": "No broken requirements found.",
+  "replay": {
+    "all_frames_decoded": 144,
+    "actual_runtime_completed_frames": 144,
+    "model_source": "actual_model_predictions",
+    "selected_checkpoint_sha256": "f22f2289f6c65d32f4b945c411df5cba06727c11470ee3aae0b8acd4a944836d",
+    "final_scene_connection_failure_recorded": true
+  },
+  "real_camera_accuracy_verified": false,
+  "interactive_camera_switch": {
+    "window_responding": true,
+    "source": "camera 0",
+    "backend": "DSHOW",
+    "resolution": [
+      640,
+      480
+    ],
+    "synthetic_intrinsics_discarded": true,
+    "calibrated": false,
+    "real_frames_saved": false,
+    "accuracy_evaluation": false
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "format": "asd_pair05_dual_view_v1",
+  "mode": "camera_estimate",
+  "source_kind": "video",
+  "synthetic_input": true,
+  "pose_source": "actual_model_predictions",
+  "physical_accuracy_verified": false,
+  "physical_connection_verified": false,
+  "class_ids_1based": [
+    5,
+    6
+  ],
+  "frame_id": 143,
+  "stage": "合成手部遮挡样例；运行实际模型预测",
+  "segmentation_weights": "final_results/pair05_occlusion_best.pt",
+  "rotation_weights": "final_results/rotation_regressor_v4_occlusion_best.pt",
+  "calibrated": true,
+  "camera_matrix": [
+    [
+      720.0,
+      0.0,
+      320.0
+    ],
+    [
+      0.0,
+      720.0,
+      320.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "stats": {
+    "raw_detections": 2,
+    "region_detections": 2,
+    "region_rejected": 0,
+    "limit_rejected": 0,
+    "solved_poses": 2,
+    "rejected_poses": 0,
+    "class_rejected": 0,
+    "inference_ms": 126.60239997785538
+  },
+  "assembly": {
+    "state": "separated",
+    "estimated": true,
+    "physical_connection_confirmed": false,
+    "reason": "outside_mating_geometry",
+    "metrics": {
+      "pin_connector": "pin_tip",
+      "socket_connector": "z_minus",
+      "axis_angle_deg": 11.240746869168198,
+      "radial_error_m": 0.010277970049299744,
+      "radial_tip_error_m": 0.008373615654113183,
+      "radial_entry_error_m": 0.010277970049299744,
+      "insertion_depth_m": 0.01677058300905568,
+      "pin_tip_camera_m": [
+        -0.0009286377675896869,
+        -0.0011058236418438907,
+        0.03585612124273865
+      ],
+      "socket_entry_camera_m": [
+        -0.0012573417431083788,
+        -0.0008813623442477376,
+        0.017115484436198546
+      ],
+      "pin_axis_camera": [
+        -0.5276304426897926,
+        -0.043578275206288805,
+        0.8483554729196933
+      ],
+      "socket_inward_axis_camera": [
+        -0.3974240251212678,
+        -0.18061083643267434,
+        0.8996854214414974
+      ]
+    },
+    "pair_class_ids": [
+      4,
+      5
+    ],
+    "pair_track_ids": [
+      5,
+      6
+    ],
+    "confirmation_progress": 0.0,
+    "confirmation_samples": 0,
+    "geometry_status": "inferred_geometry_demo_unvalidated",
+    "connection_rule_id": "aligned_contact_or_insertion_demo_v2",
+    "physical_scale_verified": false,
+    "pose_adjustment_applied": false
+  },
+  "tracks": [
+    {
+      "box": [
+        276.2493082318564,
+        261.1947858917747,
+        376.35420821856957,
+        338.52341272825413
+      ],
+      "class_id": 4,
+      "confidence": 0.7473954558372498,
+      "pose": [
+        [
+          0.44159981883575183,
+          0.8177702317783394,
+          -0.36910885900846574,
+          0.00029393204444679586
+        ],
+        [
+          -0.8469755535537649,
+          0.24423420008565835,
+          -0.4722097696286101,
+          -0.00136912010365745
+        ],
+        [
+          -0.29601014100382533,
+          0.5211539572015795,
+          0.8004851827642953,
+          0.03406111367171884
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "fit_error": 0.05640518698334194,
+      "reason": "ok",
+      "track_id": 5,
+      "detection_held": false,
+      "pose_held": false,
+      "pose_age_s": 0.0,
+      "pose_pending": false,
+      "internal_track_id": 7,
+      "identity_basis": "one_expected_instance_per_class"
+    },
+    {
+      "box": [
+        197.72685097255254,
+        232.42083991496384,
+        310.56355365895547,
+        326.27971103448215
+      ],
+      "class_id": 5,
+      "confidence": 0.9415751695632935,
+      "pose": [
+        [
+          -0.11511000858439292,
+          0.9103866157973468,
+          -0.3974240251212678,
+          -0.0016547657682296467
+        ],
+        [
+          -0.9628824160419793,
+          -0.20059225545923065,
+          -0.18061083643267434,
+          -0.001061973180680412
+        ],
+        [
+          -0.24414587283299052,
+          0.36188246598206697,
+          0.8996854214414974,
+          0.018015169857640043
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "fit_error": 0.010974824048999503,
+      "reason": "ok",
+      "track_id": 6,
+      "detection_held": false,
+      "pose_held": false,
+      "pose_age_s": 0.0,
+      "pose_pending": false,
+      "internal_track_id": 10,
+      "identity_basis": "one_expected_instance_per_class"
+    }
+  ],
+  "note": "Simulation truth is not inference. Live poses/connection are unvalidated geometric estimates; CAD scale unverified.",
+  "integration_check": {
+    "completed_frames": 144,
+    "final_scene_ground_truth": "inserted",
+    "final_scene_predicted_state": "separated",
+    "connection_succeeded_on_final_frame": false,
+    "note": "Observed integration failure, not a population-level accuracy estimate; no ground truth fed into runtime."
+  }
+}

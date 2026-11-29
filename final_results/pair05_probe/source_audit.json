@@ -1,0 +1,187 @@
+{
+  "archive": "D:\\A0\\ASD_BrickRecognition\\data.zip",
+  "raw_scene_count": 2000,
+  "scenes_containing_05_or_06": 273,
+  "scenes_containing_both": [
+    {
+      "entry": "data/demo_monocular_pose_v1/raw/meta/brick_complete_05_0028.json",
+      "instance_classes_1based": [
+        5,
+        6
+      ]
+    },
+    {
+      "entry": "data/demo_monocular_pose_v1/raw/meta/brick_complete_05_0092.json",
+      "instance_classes_1based": [
+        5,
+        6
+      ]
+    },
+    {
+      "entry": "data/demo_monocular_pose_v1/raw/meta/brick_complete_06_0020.json",
+      "instance_classes_1based": [
+        6,
+        2,
+        5
+      ]
+    },
+    {
+      "entry": "data/demo_monocular_pose_v1/raw/meta/brick_complete_06_0030.json",
+      "instance_classes_1based": [
+        6,
+        5
+      ]
+    },
+    {
+      "entry": "data/demo_monocular_pose_v1/raw/meta/brick_complete_06_0052.json",
+      "instance_classes_1based": [
+        6,
+        5
+      ]
+    },
+    {
+      "entry": "data/demo_monocular_pose_v1/raw/meta/brick_complete_06_0079.json",
+      "instance_classes_1based": [
+        6,
+        5,
+        9
+      ]
+    }
+  ],
+  "packages": {
+    "opencv-python": "5.1.0.95",
+    "Pillow": "12.3.0",
+    "pyrender": "0.1.45",
+    "trimesh": "5.2.2",
+    "pyglet": "2.1.19",
+    "PyOpenGL": "3.1.0",
+    "ultralytics": "8.4.219",
+    "torch": "2.9.1+cu128"
+  },
+  "existing_recorded_metrics": {
+    "segmentation_csv": "D:\\A0\\ASD_BrickRecognition\\asd\\final_results\\evaluation_v4_final_per_class.csv",
+    "segmentation_classes": {
+      "4": {
+        "class_id": "4",
+        "class_name": "brick_complete_05",
+        "box_precision": "0.9998837326660198",
+        "box_recall": "0.875",
+        "box_map50": "0.9056812824139556",
+        "box_map50_95": "0.8047383309759548",
+        "mask_precision": "0.9998837326660198",
+        "mask_recall": "0.875",
+        "mask_map50": "0.9056812824139556",
+        "mask_map50_95": "0.8576331918906176"
+      },
+      "5": {
+        "class_id": "5",
+        "class_name": "brick_complete_06",
+        "box_precision": "0.7047276803758831",
+        "box_recall": "0.13333333333333333",
+        "box_map50": "0.46774677467746767",
+        "box_map50_95": "0.43870887088708865",
+        "mask_precision": "0.7047276803758831",
+        "mask_recall": "0.13333333333333333",
+        "mask_map50": "0.46774677467746767",
+        "mask_map50_95": "0.4264126412641264"
+      }
+    },
+    "oracle_pose_json": "D:\\A0\\ASD_BrickRecognition\\asd\\final_results\\rotation_mask_pose_v4_evaluation.json",
+    "oracle_inputs": [
+      "class_id",
+      "instance_mask",
+      "camera_intrinsics"
+    ],
+    "pose_classes": {
+      "4": {
+        "name": "brick_complete_05",
+        "count": 26,
+        "rotation_error_deg": {
+          "mean": 67.587967139024,
+          "median": 49.458940505981445,
+          "p90": 133.5196990966797,
+          "max": 152.042724609375
+        },
+        "translation_error_mm": {
+          "mean": 1.7301115061624281,
+          "median": 1.0274402504920714,
+          "p90": 3.970813697200019,
+          "max": 9.402088767361628
+        }
+      },
+      "5": {
+        "name": "brick_complete_06",
+        "count": 27,
+        "rotation_error_deg": {
+          "mean": 37.04532443152534,
+          "median": 41.075687408447266,
+          "p90": 50.0926155090332,
+          "max": 52.91505432128906
+        },
+        "translation_error_mm": {
+          "mean": 3.6357076437936025,
+          "median": 0.7747638951602823,
+          "p90": 4.300303813410066,
+          "max": 56.001456663973094
+        }
+      }
+    },
+    "rotation_symmetry_status": "auto_candidates_need_human_review",
+    "rotation_classes": {
+      "4": {
+        "name": "brick_complete_05",
+        "count": 26,
+        "rotation_error": {
+          "mean_deg": 67.587967139024,
+          "median_deg": 49.458940505981445,
+          "p90_deg": 133.5196990966797,
+          "within_10deg": 0.0,
+          "within_20deg": 0.0
+        }
+      },
+      "5": {
+        "name": "brick_complete_06",
+        "count": 27,
+        "rotation_error": {
+          "mean_deg": 37.04532443152534,
+          "median_deg": 41.075687408447266,
+          "p90_deg": 50.0926155090332,
+          "within_10deg": 0.0,
+          "within_20deg": 0.14814814814814814
+        }
+      }
+    }
+  },
+  "generation_audit": {
+    "script": "scripts/generate_synthetic.py",
+    "raw_resolution": [
+      640,
+      640
+    ],
+    "camera_focal_px": 718.7317676493491,
+    "camera_principal_point_px": [
+      320,
+      320
+    ],
+    "multi_object_metadata": "instances is authoritative; primary_class/filename names only the primary object, not all visible instances.",
+    "placement": "Independent random rotations and xy placements. Grounded using rotated minimum z. No connector mating, collision rejection, or connection-state labels.",
+    "rendering": "pyrender PerspectiveCamera, random lights/materials/backgrounds. White dominant; minority colors independent of class.",
+    "units": "mesh_unit_to_meter=0.001 inherited from catalog; physical scale remains unverified.",
+    "availability": "All packages found. Rendering context checked separately."
+  },
+  "visual_inspection": [
+    "Two pair scenes overlap/occlude and may interpenetrate; appearance cannot establish physical connection.",
+    "05 is the triangular/sloped piece with a shaft; 06 is the cube-like piece with holes.",
+    "06 single objects were predicted as03 in both examples; wrong-class poses were still accepted.",
+    "Correct class05 labels do not validate predicted rotation."
+  ],
+  "inference_note": "runtime_report.json is a fresh full-frame prediction using image+K only. Historical oracle pose metrics are not end-to-end camera accuracy.",
+  "render_context_check": {
+    "ok": true,
+    "elapsed_s": 0.8987668000045232,
+    "vendor": "NVIDIA Corporation",
+    "renderer": "NVIDIA GeForce RTX 4060 Laptop GPU/PCIe/SSE2",
+    "version": "4.6.0 NVIDIA 566.26",
+    "note": "Created and deleted 64x64 offscreen context only; no additional samples or labels generated."
+  }
+}

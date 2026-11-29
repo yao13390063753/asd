@@ -1,0 +1,101 @@
+{
+  "stem": "brick_complete_05_0000",
+  "source": {
+    "stem": "brick_complete_05_0000",
+    "archive_entry": "data/demo_monocular_pose_v1/raw/images/brick_complete_05_0000.png",
+    "metadata_entry": "data/demo_monocular_pose_v1/raw/meta/brick_complete_05_0000.json",
+    "synthetic_instances_1based": [
+      5
+    ],
+    "primary_class_1based": 5,
+    "seed": 22714703,
+    "K": [
+      [
+        718.7317676493491,
+        0,
+        320.0
+      ],
+      [
+        0,
+        718.7317676493491,
+        320.0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "stats": {
+    "raw_detections": 1,
+    "region_detections": 1,
+    "region_rejected": 0,
+    "limit_rejected": 0,
+    "solved_poses": 1,
+    "rejected_poses": 0,
+    "class_rejected": 0,
+    "inference_ms": 2052.3167000501417
+  },
+  "predictions": [
+    {
+      "track_id": 1,
+      "class_id": 4,
+      "class_confidence": 0.9632179141044617,
+      "color": null,
+      "box_xyxy": [
+        185.15248107910156,
+        183.90093994140625,
+        459.875,
+        426.501220703125
+      ],
+      "detection_held": false,
+      "pose_status": "estimated",
+      "pose_pending": false,
+      "reason": "ok",
+      "pose_age_s": 0.0,
+      "raw_bbox_fit_error": 0.036870026475755664,
+      "translation_mm": [
+        -0.0996585465935702,
+        -0.9496547806683743,
+        11.39025623450942
+      ],
+      "euler_xyz_deg": [
+        91.16086201855077,
+        -33.477594114107205,
+        -38.41980043659767
+      ],
+      "transform_model_m_to_camera_m": [
+        [
+          0.6535009145736694,
+          -0.4446762204170227,
+          -0.612535297870636,
+          -9.96585465935702e-05
+        ],
+        [
+          -0.5183262228965759,
+          0.3268379271030426,
+          -0.7902624607086182,
+          -0.0009496547806683743
+        ],
+        [
+          0.5516108274459839,
+          0.8339303731918335,
+          -0.016898462548851967,
+          0.01139025623450942
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "predicted_classes_1based": [
+    5
+  ],
+  "pose_count": 1,
+  "note": "Render labels only describe source composition; no matching/accuracy metric is claimed."
+}

@@ -1,0 +1,31 @@
+{
+  "synthetic_only": true,
+  "source_dataset": "data/pair05_occlusion_v1",
+  "source_split": "test",
+  "selection_frozen_before_test": true,
+  "model_sha256": "f22f2289f6c65d32f4b945c411df5cba06727c11470ee3aae0b8acd4a944836d",
+  "source_report_sha256": "2fc83fd0d8fd2e922674f694713acc0f8fbd4d24bfd32254402fad39cfcb8935",
+  "case_choice": "Post-evaluation visualization only: errors first with band coverage; successes require both matches and no FP/FN. No model/threshold changes.",
+  "files": {
+    "failure_01.jpg": "test_2026417885",
+    "failure_02.jpg": "test_2026476708",
+    "failure_03.jpg": "test_2026434834",
+    "failure_04.jpg": "test_2026452780"
+  },
+  "montages": {
+    "failure_montage.jpg": [
+      "test_2026417885",
+      "test_2026476708",
+      "test_2026434834",
+      "test_2026452780"
+    ],
+    "success_montage.jpg": [
+      "test_2026438822",
+      "test_2026413897",
+      "test_2026415891",
+      "test_2026416888"
+    ]
+  },
+  "gt_overlay_note": "GT masks are shown only for diagnostic comparison; predictor receives image pixels only.",
+  "visual_example_limit": 8
+}

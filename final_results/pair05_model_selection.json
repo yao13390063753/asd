@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-29",
+  "selected_weights": "final_results/pair05_best.pt",
+  "selected_sha256": "d54d10c777ed06425ef64f1d43a46a6e287c03d0333b4a9e77a816ec548dfc92",
+  "source_weights": "final_results/pair05_finetune/train/weights/best.pt",
+  "scope": "fixed_one_05_and_one_06_only",
+  "reason": "Higher actual-predict mask F1 on 80 synthetic validation images at confidence 0.35; original 20-class model preserved",
+  "baseline": {
+    "tp": 34,
+    "fp": 4,
+    "fn": 31,
+    "precision": 0.8947368421052632,
+    "recall": 0.5230769230769231,
+    "f1": 0.6601941747572816
+  },
+  "candidate": {
+    "tp": 52,
+    "fp": 11,
+    "fn": 13,
+    "precision": 0.8253968253968254,
+    "recall": 0.8,
+    "f1": 0.8125
+  },
+  "real_camera_accuracy_verified": false,
+  "physical_pose_or_connection_verified": false,
+  "known_failure": "06 missed in both overlapping two-object probe images",
+  "report": "final_results/PAIR05_DEMO_REPORT.md"
+}
